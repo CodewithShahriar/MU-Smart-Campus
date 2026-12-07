@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="public/brand-logo.png" alt="MU Smart Campus Logo" width="88" />
+<img src="public/brand-logo.png" alt="MU Smart Campus logo" width="88" />
 
 # MU Smart Campus
 
-**Digital Routine, Live Room Availability & Campus Analytics Portal for Metropolitan University, Sylhet**
+**A campus schedule, room availability, and utilization portal for Metropolitan University, Sylhet**
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![TanStack Start](https://img.shields.io/badge/TanStack_Start-1.168-FF4154?style=flat-square)](https://tanstack.com/start)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.2-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Vite](https://img.shields.io/badge/Vite-8.0-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
 
 </div>
 
@@ -18,162 +18,143 @@
 
 ## Overview
 
-**MU Smart Campus** is a modern, responsive web portal built for students and faculty of **Metropolitan University, Sylhet**. It centralizes the **Autumn Term 2026** academic schedule across all 8 departments (`CSE`, `EEE`, `SWE`, `BBA`, `ENG`, `ECO`, `LAW`, `DSC`), provides real-time classroom availability with floor and room-type filtering, and offers utilization analytics alongside faculty-side schedule and booking management.
+MU Smart Campus is a responsive web application that brings university routine information, room availability, course offers, and utilization summaries into one interface. Students can explore campus information without signing in. A faculty demo workspace provides tools for reviewing and locally managing routines, room bookings, and course offers.
 
----
+The bundled schedule represents the Autumn Term 2026 and includes data for CSE, EEE, SWE, BBA, ENG, ECO, LAW, and DSC. The application is designed as an academic and demonstration project; faculty changes are stored in the current browser and are not shared across users.
 
-## Portal Preview
+## Screenshots
 
-### Landing Portal
-Clean entry experience with a blended Metropolitan University campus backdrop, frosted glass role cards, 3D illustrations, light/dark theme toggle, and smooth right-to-left View Transitions.
+### Landing page
 
-**Light Mode**
+| Light theme | Dark theme |
+| --- | --- |
+| ![Landing page in light theme](docs/screenshots/landing-portal.jpg) | ![Landing page in dark theme](docs/screenshots/landing-portal-dark.jpg) |
 
-![Landing Portal - Light Mode](docs/screenshots/landing-portal.jpg)
+### Student dashboard
 
-**Dark Mode**
+![Student dashboard](docs/screenshots/student-dashboard.jpg)
 
-![Landing Portal - Dark Mode](docs/screenshots/landing-portal-dark.jpg)
+## Features
 
-### Student Dashboard
-Real-time overview of total scheduled classes, courses, departments, active rooms, live running classes for the current slot, and instant navigation to Routine, Rooms, Courses, and Analytics.
+### Student portal
 
-![Student Dashboard](docs/screenshots/student-dashboard.jpg)
+- **Overview dashboard** with schedule context, current-slot information, and campus summary metrics.
+- **Routine explorer** with search and filters for department, batch, section, day, time, faculty, course, and room.
+- **Room availability** by day and time slot, with available, occupied, and booked states, room search, and room details.
+- **Course offer browser** for exploring the bundled course data.
+- **Utilization analytics** with charts and summaries of schedule and room usage.
 
----
+### Faculty demo workspace
 
-## Key Features
+- **Faculty dashboard and routine views** for navigating the schedule.
+- **Routine management** with editable entries and room/faculty conflict warnings.
+- **Room booking** for selecting a room, day, and time, and reviewing local reservations.
+- **Course offer management** with local edits and import support.
 
-### Student Portal (Open Access)
-- **Live Overview Dashboard**: Displays today's schedule context, current time slot, active classes happening right now, and campus-wide KPIs.
-- **Central Routine Explorer**:
-  - Instant search across courses, faculty, rooms, and batches.
-  - Department & day quick-filter pills with live class counts.
-  - Multi-filter bar by **Department**, **Batch**, **Day**, **Time Slot**, **Faculty**, **Course**, and **Room**.
-  - Clean desktop table view and responsive mobile card view with live slot indicators.
-- **Real-Time Room Availability**:
-  - Live **Available**, **Occupied**, and **Booked** status for every room by day and time slot.
-  - Filter by **Room Type** (`Classroom`, `Lab`, `Extension`) and **Floor** (`Ground (GL)`, `Floor 1 (1xx)` – `Floor 5 (5xx)`, `Extension (E)`).
-  - Tap any room card to view its full-day slot-by-slot schedule modal.
-- **Course Offers**: Browse batch-, section-, and semester-wise course offerings.
-- **Utilization Analytics**: Interactive Recharts visualizations for day-wise class load, busiest time slots, department-wise distribution, and most/least used rooms.
+### Interface
 
-### Faculty Portal (Protected)
-- **Faculty Dashboard**: Quick summary of campus classes, reservations, and management shortcuts.
-- **Routine Management**: Add, edit, and manage class routine entries.
-- **Course Offer Management**: Create and update batch/semester course lists.
-- **Conflict-Aware Room Booking**: Reserve available classrooms for specific days and time slots with automatic conflict checks.
+- Responsive layouts for desktop and mobile.
+- Light and dark themes.
+- Route and page transitions, reusable UI components, and accessible controls built on Radix UI primitives.
 
-### UX & Performance
-- **Smooth Transitions**: Preloaded routes with `View Transitions API` right-to-left slide from the landing page and blur-rise tab transitions inside the Student Portal.
-- **Mobile-First Responsiveness**: Adaptive layouts, 2-column mobile filter grids, bottom-friendly navigation, and responsive modals.
-- **Light & Dark Mode**: Full theme support with light mode as the default for first-time visitors.
+## Application routes
 
----
+| Route | Description |
+| --- | --- |
+| `/` | Landing page and portal entry points |
+| `/student` | Student overview |
+| `/student/routine` | Search and filter the class routine |
+| `/student/rooms` | Check room status by day and time |
+| `/student/course-offer` | Browse course offers |
+| `/student/analytics` | View utilization summaries |
+| `/faculty/login` | Demo faculty sign-in |
+| `/faculty` | Faculty dashboard |
+| `/faculty/routine` | Faculty routine view |
+| `/faculty/manage` | Edit routine entries |
+| `/faculty/book` | Manage room bookings |
+| `/faculty/course-offer` | Manage course offers |
 
-## Tech Stack
+## Technology
 
-| Layer | Technology |
-| :--- | :--- |
-| **Framework** | React 19, TypeScript 5.8, TanStack Start & TanStack Router |
-| **State & Data** | Zustand, TanStack Query, PapaParse (CSV parsing) |
-| **Styling & UI** | Tailwind CSS v4, Radix UI primitives, Lucide React icons |
-| **Charts** | Recharts |
-| **Build & Server** | Vite 8, Nitro |
-| **Code Quality** | ESLint 9, Prettier 3 |
+| Area | Tools |
+| --- | --- |
+| Application | React 19, TypeScript, TanStack Start, TanStack Router |
+| Styling and components | Tailwind CSS 4, Radix UI, Lucide React |
+| State and data | Zustand, PapaParse, browser local storage |
+| Charts | Recharts |
+| Build and development | Vite, Nitro |
+| Code quality | ESLint, Prettier |
 
----
+## Getting started
 
-## Project Structure
+### Requirements
 
-```text
-MU Smart Campus/
-├── docs/
-│   └── screenshots/          # Portal preview images used in documentation
-├── public/
-│   ├── brand-logo.png        # Portal brand icon
-│   └── data/
-│       ├── routine.csv       # Central Autumn 2026 class schedule
-│       ├── rooms.csv         # Campus room inventory & capacities
-│       └── course_offers.csv # Department/batch course offerings
-└── src/
-    ├── components/
-    │   ├── analytics/        # Utilization charts and KPI views
-    │   ├── course/           # Course offer explorer & editor
-    │   ├── layout/           # StudentShell & FacultyShell navigation layouts
-    │   ├── routine/          # RoutineExplorer table, cards, and filters
-    │   └── ui/               # Reusable UI primitives, motion & doodle bg
-    ├── lib/
-    │   └── data/             # Store, CSV parsers, types, and utilities
-    └── routes/
-        ├── index.tsx         # Landing portal
-        ├── student/          # Student overview, routine, courses, rooms, analytics
-        └── faculty/          # Faculty login, dashboard, manage, course-offer, book
+- Node.js 20 or newer recommended (Node.js 18+ is documented by the project).
+- npm. A Bun lockfile is also included.
+
+### Install and run
+
+```bash
+git clone https://github.com/CodewithShahriar/MU-Smart-Campus.git
+cd MU-Smart-Campus
+npm install
+npm run dev
 ```
 
----
+Open the local URL printed by Vite, usually `http://localhost:5173`.
 
-## Getting Started
+## Available commands
 
-### Prerequisites
-
-- **Node.js** `18+` (recommended `20+`)
-- **npm**
-
-### Installation & Local Development
-
-1. **Clone the repository**
-
-   ```bash
-   git clone https://github.com/CodewithShahriar/MU-Smart-Campus.git
-   cd MU-Smart-Campus
-   ```
-
-2. **Install dependencies**
-
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server**
-
-   ```bash
-   npm run dev
-   ```
-
-4. **Open in your browser**
-
-   ```text
-   http://localhost:5173
-   ```
-
----
-
-## Available Scripts
-
-| Command | Description |
-| :--- | :--- |
-| `npm run dev` | Start the Vite development server |
-| `npm run build` | Build client and SSR production bundles |
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create a production build |
 | `npm run preview` | Preview the production build locally |
-| `npm run lint` | Run ESLint across the codebase |
-| `npm run format` | Format files with Prettier |
+| `npm run lint` | Run ESLint |
+| `npm run format` | Format project files with Prettier |
 
----
+## Data and persistence
 
-## Data Sources & Demo Notes
+The application loads its initial datasets from these static files:
 
-- Schedule, room inventory, and course offerings are loaded from `public/data/routine.csv`, `public/data/rooms.csv`, and `public/data/course_offers.csv`.
-- Faculty edits and room reservations are persisted locally in the browser (`localStorage`) for demonstration and development.
-- Demo faculty sign-in credentials:
-  - **Email**: `admin@gmail.com`
-  - **Password**: `123456`
+- `public/data/routine.csv` — class schedule
+- `public/data/rooms.csv` — room inventory and capacities
+- `public/data/course_offers.csv` — course offer source data
 
----
+Routine and room data are parsed in the browser. Faculty demo edits, bookings, and course-offer changes are saved in browser local storage. They are specific to that browser and can be lost when its site data is cleared. Updating the CSV files changes the bundled starting data; it does not provide a shared editing service.
 
-## License
+The current routine and room parsers expect the column formats used by the supplied CSV files. Keep their headers and structure consistent when updating the data.
 
-Intended for academic, internal campus, and demonstration use at Metropolitan University, Sylhet.
+## Demo and deployment limitations
+
+This project is a front-end prototype, not an authoritative campus management service. Faculty sign-in is a client-side demo mechanism, and local-storage data is not synchronized between users or devices. Conflict checks are advisory and do not provide server-enforced booking guarantees. The application currently has no shared database, institutional authentication, server-side authorization, or audit history.
+
+Before using the system for operational campus scheduling, connect it to institution-approved authentication and a shared backend, and enforce permissions and booking conflicts on the server.
+
+## Project structure
+
+```text
+public/
+  data/                 Bundled routine, room, and course-offer CSV files
+src/
+  components/
+    analytics/          Utilization charts and summaries
+    course/             Course-offer interfaces
+    layout/             Student and faculty page shells
+    routine/            Routine explorer components
+    ui/                 Shared interface components
+  lib/
+    data/               Data types, parsers, store, and initialization
+  routes/
+    student/            Student portal routes
+    faculty/            Faculty demo routes
+docs/
+  screenshots/          README preview images
+```
+
+## License and use
+
+This project is intended for academic, internal campus, and demonstration use at Metropolitan University, Sylhet. No separate open-source license is currently specified in the repository.
 
 <div align="center">
   <sub>Developed by <a href="https://github.com/CodewithShahriar">Code with Shahriar</a></sub>
