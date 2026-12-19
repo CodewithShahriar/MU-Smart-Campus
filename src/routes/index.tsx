@@ -102,7 +102,7 @@ function Landing() {
           </div>
         </header>
 
-        <div className="flex-1 flex flex-col justify-center lg:grid lg:grid-cols-[0.9fr_1.15fr] lg:items-center gap-6 sm:gap-8 lg:gap-10 py-6 sm:py-8 lg:py-10">
+        <div className="flex-1 flex flex-col justify-center lg:grid lg:grid-cols-[0.9fr_1.15fr] lg:items-center gap-6 sm:gap-8 lg:gap-10 pt-52 pb-6 sm:py-8 lg:py-10">
           <div className="space-y-4 sm:space-y-5 animate-fade-up">
             <div className="inline-flex items-center gap-2 rounded-full border border-blue-200/80 bg-white/75 dark:bg-slate-900/75 dark:border-blue-400/20 backdrop-blur-md px-3.5 py-1.5 text-xs font-medium text-primary shadow-xs">
               <GraduationCap className="size-3.5" />
