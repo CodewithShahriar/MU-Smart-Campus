@@ -106,6 +106,8 @@ Migration `0001` also creates the broader academic model: `departments`, `studen
 
 Migrations are in `db/migrations` and should be applied in numeric order (`0001`–`0006`) to the target Supabase project.
 
+For full field definitions, foreign keys, constraints, indexes, RLS policies, and database functions, see the [Database Schema Guide](docs/DATABASE_SCHEMA.md).
+
 ## 7. Technology
 
 | Area | Tools |

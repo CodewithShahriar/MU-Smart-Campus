@@ -117,7 +117,7 @@ The API covers authentication, campus data, routine edits, room bookings, admin 
 
 | Guide | Contents |
 | --- | --- |
-| [Database schema](#database-schema) | Tables, roles, schedule conflicts, and audit records |
+| [Database schema](docs/DATABASE_SCHEMA.md) | Detailed fields, relationships, constraints, RLS, functions, and indexes |
 | [API endpoints](#api-endpoints) | HTTP routes, methods, and supported operations |
 | [Supabase setup](#configure-supabase) | Environment keys, migrations, data import, and user roles |
 | [Testing methodology and results](TEST_RESULTS.md) | Automated coverage, live conflict smoke test, and observed results |
