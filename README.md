@@ -86,7 +86,7 @@ Shared campus records are stored in Supabase. PostgreSQL triggers reject routine
 | Validation and feedback | Zod, Sonner |
 | Charts | Recharts |
 | CI | GitHub Actions, Node.js 24, npm |
-| Automated tests | Node.js built-in test runner |
+| Automated tests | Node.js test runner, Jest, Supertest |
 
 ## Architecture
 
@@ -187,7 +187,7 @@ Open the local address shown by Vite, usually `http://localhost:5173`.
 | Command | Purpose |
 | --- | --- |
 | `npm run dev` | Start the development server |
-| `npm test` | Run CSV, conflict, migration-contract, and booking-flow tests |
+| `npm test` | Run Node.js unit tests and Jest + Supertest API route tests |
 | `npm run build` | Create the production build |
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run ESLint |
@@ -197,14 +197,15 @@ GitHub Actions runs `npm ci`, `npm test`, and `npm run build` for pushes and pul
 
 ## Test and observed results
 
-The current automated suite covers:
+The automated suite currently covers:
 
 - Room/faculty conflicts across normalized day/time values, non-conflicting slots, and unassigned faculty labels.
 - CSV headers, quoted commas, the supplied free-text course-offer format, and empty input.
 - Booking API request payloads, successful saved responses, server `409` rejection, and malformed responses.
 - Presence of PostgreSQL conflict triggers, transaction locks, conflict SQLSTATE, and audited booking RPCs in migration `0006`.
+- HTTP integration requests through the actual TanStack API route handlers for campus data, admin, classroom codes, auth, and public routine/room endpoints. Supabase clients are mocked in these tests.
 
-Latest local verification for this repository snapshot: `npm test` — 10 tests passed; `npm run build` — production build completed successfully. The CI workflow is checked in; its GitHub-hosted run will appear in the badge above after this commit is pushed. The SQL contract test does not replace running migrations against the target Supabase project or a live database integration test.
+Latest local verification for this repository snapshot: `npm test` — 10 unit tests and 26 Jest + Supertest endpoint tests passed; `npm run build` — production build completed successfully. See [TEST_RESULTS.md](TEST_RESULTS.md) for the full check-mark summary. The SQL contract test does not replace running migrations against the target Supabase project or a live database integration test.
 
 ## Project structure
 

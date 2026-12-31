@@ -115,7 +115,7 @@ Migrations are in `db/migrations` and should be applied in numeric order (`0001`
 | Data and auth | Supabase Auth, Postgres, server-side Supabase client |
 | Client state and parsing | Zustand, PapaParse, project course-offer CSV parser |
 | Validation and charts | Zod, Recharts |
-| Automation | Node.js test runner, GitHub Actions |
+| Automation | Node.js test runner, Jest, Supertest, GitHub Actions |
 
 ## 8. Screenshots
 
@@ -131,7 +131,7 @@ Migrations are in `db/migrations` and should be applied in numeric order (`0001`
 
 ## 9. Automated tests and observed results
 
-The checked-in Node test suite runs with `npm test`. It covers course-offer CSV parsing, the UI schedule-conflict helper, the server migration contract, and the booking client flow.
+The automated test suite runs with `npm test`. Node.js tests cover course-offer CSV parsing, the UI schedule-conflict helper, the server migration contract, and the booking client flow. Jest + Supertest send HTTP requests through the actual TanStack route handlers for API boundary checks, with Supabase clients mocked.
 
 | Area | Observed checks |
 | --- | --- |
@@ -139,9 +139,11 @@ The checked-in Node test suite runs with `npm test`. It covers course-offer CSV 
 | Server migration contract | Triggers on routine and booking tables, advisory transaction lock, SQLSTATE `23P01`, audited booking RPC |
 | CSV parsing | Header CSV, quoted comma field, supplied free-text offer layout, empty input |
 | Booking flow | POST action/payload, successful saved record, server 409 error, malformed success response |
-| Local verification | `npm test`: 10 passed; `npm run build`: successful production build |
+| Unit tests | `npm test`: 10 passed |
+| API route integration | Jest + Supertest: 26 passed across campus data, admin, classroom-code, auth, and public data routes |
+| Local verification | Combined test result: 36 passed; `npm run build`: successful production build |
 
-GitHub Actions workflow `.github/workflows/ci.yml` runs `npm ci`, `npm test`, and `npm run build` for pushes and pull requests targeting `main`. The CI badge in README links to the workflow result. Migration contract tests check the migration source; they do not connect to a live Supabase database.
+GitHub Actions workflow `.github/workflows/ci.yml` runs `npm ci`, `npm test`, and `npm run build` for pushes and pull requests targeting `main`. The CI badge in README links to the workflow result. The complete check-mark output is in [TEST_RESULTS.md](TEST_RESULTS.md). Migration contract tests check the migration source; Jest + Supertest tests mock Supabase and do not connect to a live database.
 
 ## 10. Setup and operation
 
