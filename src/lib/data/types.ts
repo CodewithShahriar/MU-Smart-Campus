@@ -28,6 +28,15 @@ export type Booking = {
   createdAt: number;
 };
 
+export type RoomBlock = {
+  id: string;
+  roomNumber: string;
+  day: string | null;
+  timeSlot: string | null;
+  reason: string;
+  createdAt: string;
+};
+
 export const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"] as const;
 export const TIME_SLOTS = [
   "09:00 AM - 10:30 AM",

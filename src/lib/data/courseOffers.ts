@@ -13,26 +13,11 @@ export type CourseOffer = {
   note?: string;
 };
 
-const LOCAL_KEY = "course_offers_local_v1";
-const REMOVED_GROUPS_KEY = "course_offers_removed_groups_v1";
-
 function groupKey(offer: Pick<CourseOffer, "batch" | "section" | "semester">) {
   return [offer.batch, offer.section, offer.semester].map((value) => value?.trim() || "").join("|");
 }
 
-function getRemovedGroups() {
-  try {
-    return new Set<string>(JSON.parse(localStorage.getItem(REMOVED_GROUPS_KEY) || "[]"));
-  } catch {
-    return new Set<string>();
-  }
-}
-
-function saveRemovedGroups(groups: Set<string>) {
-  localStorage.setItem(REMOVED_GROUPS_KEY, JSON.stringify([...groups]));
-}
-
-function parseCSV(text: string): CourseOffer[] {
+export function parseCourseOfferText(text: string): CourseOffer[] {
   const lines = text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
   if (lines.length === 0) return [];
 
@@ -112,83 +97,79 @@ export function useCourseOffers() {
     async function load() {
       setLoading(true);
       try {
-        const res = await fetch("/data/course_offers.csv");
-        if (!res.ok) throw new Error("no csv");
-        const txt = await res.text();
-        const parsed = parseCSV(txt);
-        const local = localStorage.getItem(LOCAL_KEY);
-        const localArr: CourseOffer[] = local ? JSON.parse(local) : [];
-        const localGroups = new Set(localArr.map(groupKey));
-        const removedGroups = getRemovedGroups();
-        const merged = [...localArr, ...parsed.filter((offer) => !localGroups.has(groupKey(offer)) && !removedGroups.has(groupKey(offer)))];
-        if (mounted) setOffers(merged);
+        const res = await fetch("/api/campus-data", { cache: "no-store" });
+        if (!res.ok) throw new Error("Campus data is unavailable");
+        const { data } = await res.json();
+        if (mounted) setOffers(data.offers);
       } catch (err) {
-        // fallback to local only
-        const local = localStorage.getItem(LOCAL_KEY);
-        const localArr: CourseOffer[] = local ? JSON.parse(local) : [];
-        if (mounted) setOffers(localArr);
+        console.error(err);
       } finally {
         if (mounted) setLoading(false);
       }
     }
     load();
-    return () => { mounted = false; };
+    const timer = window.setInterval(load, 30_000);
+    return () => { mounted = false; window.clearInterval(timer); };
   }, []);
 
-  function persistLocal(next: CourseOffer[]) {
-    localStorage.setItem(LOCAL_KEY, JSON.stringify(next));
+  async function persistRemote(next: CourseOffer[]) {
+    const previous = offers;
     setOffers(next);
+    try {
+      const response = await fetch("/api/campus-data", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action: "offers.save", offers: next }) });
+      if (!response.ok) {
+        const result = await response.json().catch(() => ({}));
+        throw new Error(result.error || "Course offers could not be saved");
+      }
+    } catch (error) {
+      setOffers(previous);
+      throw error;
+    }
   }
 
   function addOffer(o: Partial<CourseOffer>) {
     const next = [{ id: `user-${Date.now()}`, code: o.code || "", title: o.title || "", dept: o.dept || "", credits: o.credits || "", semester: o.semester || "", instructor: o.instructor || "", batch: o.batch || "", section: o.section || "", note: o.note || "" }, ...offers];
-    persistLocal(next);
+    void persistRemote(next).catch((error) => console.error(error));
   }
 
   function updateOffer(id: string, patch: Partial<CourseOffer>) {
     const next = offers.map((o) => (o.id === id ? { ...o, ...patch } : o));
-    persistLocal(next);
+    void persistRemote(next).catch((error) => console.error(error));
   }
 
   function replaceOfferGroup(
     group: Pick<CourseOffer, "batch" | "section" | "semester">,
     courses: Array<Pick<CourseOffer, "code" | "title" | "credits">>,
-  ) {
+  ): Promise<void> {
     const key = groupKey(group);
     const createdAt = Date.now();
     const replacement = courses.map((course, index) => ({
       id: `group-${createdAt}-${index}`,
       code: course.code.trim(),
       title: course.title.trim(),
-      credits: course.credits.trim(),
+      credits: (course.credits || "").trim(),
       batch: group.batch?.trim() || "",
       section: group.section?.trim() || "",
       semester: group.semester?.trim() || "",
     }));
-    const removedGroups = getRemovedGroups();
-    removedGroups.delete(key);
-    saveRemovedGroups(removedGroups);
-    persistLocal([...replacement, ...offers.filter((offer) => groupKey(offer) !== key)]);
+    return persistRemote([...replacement, ...offers.filter((offer) => groupKey(offer) !== key)]);
   }
 
-  function removeOfferGroup(group: Pick<CourseOffer, "batch" | "section" | "semester">) {
+  function removeOfferGroup(group: Pick<CourseOffer, "batch" | "section" | "semester">): Promise<void> {
     const key = groupKey(group);
-    const removedGroups = getRemovedGroups();
-    removedGroups.add(key);
-    saveRemovedGroups(removedGroups);
-    persistLocal(offers.filter((offer) => groupKey(offer) !== key));
+    return persistRemote(offers.filter((offer) => groupKey(offer) !== key));
   }
 
   function removeOffer(id: string) {
     const next = offers.filter((o) => o.id !== id);
-    persistLocal(next);
+    void persistRemote(next).catch((error) => console.error(error));
   }
 
   function importFromCSV(text: string) {
-    const parsed = parseCSV(text);
+    const parsed = parseCourseOfferText(text);
     // Put imported at beginning and persist as local
     const next = [...parsed, ...offers];
-    persistLocal(next);
+    void persistRemote(next).catch((error) => console.error(error));
   }
 
   return { offers, loading, addOffer, updateOffer, removeOffer, importFromCSV, replaceOfferGroup, removeOfferGroup };

@@ -20,6 +20,7 @@ export const Route = createFileRoute("/faculty/book")({
 function BookPage() {
   const rooms = useData((s) => s.rooms);
   const bookings = useData((s) => s.bookings);
+  const roomBlocks = useData((s) => s.roomBlocks);
   const addBooking = useData((s) => s.addBooking);
   const removeBooking = useData((s) => s.removeBooking);
   const routine = useMergedRoutine();
@@ -29,39 +30,43 @@ function BookPage() {
   const [course, setCourse] = useState("");
   const [faculty, setFaculty] = useState("");
   const [room, setRoom] = useState("");
-  const [status, setStatus] = useState<"all" | "available" | "occupied" | "booked">("available");
+  const [status, setStatus] = useState<"all" | "available" | "occupied" | "booked" | "blocked">("available");
 
   const availability = useMemo(() => {
     const occupied = new Set(
       routine.filter((r) => r.day === day && r.time === slot && r.room).map((r) => r.room)
     );
     const booked = new Set(bookings.filter((b) => b.day === day && b.time === slot).map((b) => b.room));
+    const blocked = new Set(roomBlocks.filter((b) => (!b.day || b.day === day) && (!b.timeSlot || b.timeSlot === slot)).map((b) => b.roomNumber));
     const seen = new Set<string>();
     return rooms.filter((r) => { if (seen.has(r.number)) return false; seen.add(r.number); return true; })
       .map((r) => ({
         ...r,
-        status: booked.has(r.number) ? "booked" : occupied.has(r.number) ? "occupied" : "available",
+        status: blocked.has(r.number) ? "blocked" : booked.has(r.number) ? "booked" : occupied.has(r.number) ? "occupied" : "available",
       }));
-  }, [rooms, routine, bookings, day, slot]);
+  }, [rooms, routine, bookings, roomBlocks, day, slot]);
 
   const available = availability.filter((r) => r.status === "available");
   const visible = status === "all" ? availability : availability.filter((r) => r.status === status);
   const selectedRoom = availability.find((r) => r.number === room);
   const selectedBookings = bookings.filter((booking) => booking.day === day && booking.time === slot);
 
-  const submit = () => {
+  const submit = async () => {
     if (!course || !faculty || !room) return toast.error("Fill in all fields");
     if (!selectedRoom) return toast.error("Select a valid room");
     if (selectedRoom.status !== "available") return toast.error(`Room ${room} is ${selectedRoom.status}`);
-    addBooking({ day, time: slot, room, course, faculty });
+    try {
+      await addBooking({ day, time: slot, room, course, faculty });
     toast.success(`Room ${room} reserved for ${day} · ${slot}`);
-    setCourse(""); setFaculty(""); setRoom("");
+      setCourse(""); setFaculty(""); setRoom("");
+    } catch (error) {
+      toast.error(error instanceof Error ? error.message : "Booking failed");
+    }
   };
 
   const cancelBooking = (id: string, roomNumber: string) => {
     if (!window.confirm(`Remove the reservation for room ${roomNumber}?`)) return;
-    removeBooking(id);
-    toast.success(`Room ${roomNumber} reservation removed`);
+    void removeBooking(id).then(() => toast.success(`Room ${roomNumber} reservation removed`)).catch((error) => toast.error(error instanceof Error ? error.message : "Could not remove booking"));
   };
 
   return (
@@ -102,7 +107,7 @@ function BookPage() {
               <CalendarPlus className="size-4" /> Reserve Room
             </button>
             <div className="text-xs text-muted-foreground">
-              {available.length} available · {availability.filter(r => r.status === "occupied").length} occupied · {availability.filter(r => r.status === "booked").length} booked
+              {available.length} available · {availability.filter(r => r.status === "occupied").length} occupied · {availability.filter(r => r.status === "booked").length} booked · {availability.filter(r => r.status === "blocked").length} unavailable
             </div>
           </div>
 
@@ -114,6 +119,7 @@ function BookPage() {
                   ["available", `Available (${available.length})`],
                   ["occupied", `Occupied (${availability.filter((r) => r.status === "occupied").length})`],
                   ["booked", `Booked (${availability.filter((r) => r.status === "booked").length})`],
+                  ["blocked", `Unavailable (${availability.filter((r) => r.status === "blocked").length})`],
                   ["all", `All (${availability.length})`],
                 ] as const).map(([k, label]) => (
                   <button
@@ -142,6 +148,7 @@ function BookPage() {
                     r.status === "available" && "border-success/40 bg-success/5 hover:bg-success/15 hover:-translate-y-0.5",
                     r.status === "occupied" && "border-destructive/30 bg-destructive/5 opacity-70 cursor-not-allowed",
                     r.status === "booked" && "border-warning/50 bg-warning/10 opacity-80 cursor-not-allowed",
+                    r.status === "blocked" && "border-destructive/50 bg-destructive/10 opacity-80 cursor-not-allowed",
                     room === r.number && "ring-2 ring-primary",
                   )}
                 >

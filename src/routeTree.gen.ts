@@ -10,22 +10,52 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as ApiAdminRouteImport } from './routes/api/admin'
+import { Route as ApiCampusDataRouteImport } from './routes/api/campus-data'
+import { Route as ApiClassroomCodesRouteImport } from './routes/api/classroom-codes'
 import { Route as FacultyIndexRouteImport } from './routes/faculty/index'
 import { Route as FacultyAnalyticsRouteImport } from './routes/faculty/analytics'
 import { Route as FacultyBookRouteImport } from './routes/faculty/book'
+import { Route as FacultyClassroomCodesRouteImport } from './routes/faculty/classroom-codes'
 import { Route as FacultyCourseOfferRouteImport } from './routes/faculty/course-offer'
 import { Route as FacultyLoginRouteImport } from './routes/faculty/login'
 import { Route as FacultyManageRouteImport } from './routes/faculty/manage'
 import { Route as FacultyRoutineRouteImport } from './routes/faculty/routine'
 import { Route as StudentIndexRouteImport } from './routes/student/index'
-import { Route as StudentAnalyticsRouteImport } from './routes/student/analytics'
+import { Route as StudentClassroomCodesRouteImport } from './routes/student/classroom-codes'
 import { Route as StudentCourseOfferRouteImport } from './routes/student/course-offer'
 import { Route as StudentRoomsRouteImport } from './routes/student/rooms'
 import { Route as StudentRoutineRouteImport } from './routes/student/routine'
+import { Route as ApiAuthLoginRouteImport } from './routes/api/auth/login'
+import { Route as ApiAuthLogoutRouteImport } from './routes/api/auth/logout'
+import { Route as ApiAuthMeRouteImport } from './routes/api/auth/me'
+import { Route as ApiPublicRoomsRouteImport } from './routes/api/public/rooms'
+import { Route as ApiPublicRoutineRouteImport } from './routes/api/public/routine'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminRoute = ApiAdminRouteImport.update({
+  id: '/api/admin',
+  path: '/api/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiCampusDataRoute = ApiCampusDataRouteImport.update({
+  id: '/api/campus-data',
+  path: '/api/campus-data',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiClassroomCodesRoute = ApiClassroomCodesRouteImport.update({
+  id: '/api/classroom-codes',
+  path: '/api/classroom-codes',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FacultyIndexRoute = FacultyIndexRouteImport.update({
@@ -41,6 +71,11 @@ const FacultyAnalyticsRoute = FacultyAnalyticsRouteImport.update({
 const FacultyBookRoute = FacultyBookRouteImport.update({
   id: '/faculty/book',
   path: '/faculty/book',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FacultyClassroomCodesRoute = FacultyClassroomCodesRouteImport.update({
+  id: '/faculty/classroom-codes',
+  path: '/faculty/classroom-codes',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FacultyCourseOfferRoute = FacultyCourseOfferRouteImport.update({
@@ -68,9 +103,9 @@ const StudentIndexRoute = StudentIndexRouteImport.update({
   path: '/student/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const StudentAnalyticsRoute = StudentAnalyticsRouteImport.update({
-  id: '/student/analytics',
-  path: '/student/analytics',
+const StudentClassroomCodesRoute = StudentClassroomCodesRouteImport.update({
+  id: '/student/classroom-codes',
+  path: '/student/classroom-codes',
   getParentRoute: () => rootRouteImport,
 } as any)
 const StudentCourseOfferRoute = StudentCourseOfferRouteImport.update({
@@ -88,115 +123,210 @@ const StudentRoutineRoute = StudentRoutineRouteImport.update({
   path: '/student/routine',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiAuthLoginRoute = ApiAuthLoginRouteImport.update({
+  id: '/api/auth/login',
+  path: '/api/auth/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthLogoutRoute = ApiAuthLogoutRouteImport.update({
+  id: '/api/auth/logout',
+  path: '/api/auth/logout',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthMeRoute = ApiAuthMeRouteImport.update({
+  id: '/api/auth/me',
+  path: '/api/auth/me',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicRoomsRoute = ApiPublicRoomsRouteImport.update({
+  id: '/api/public/rooms',
+  path: '/api/public/rooms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicRoutineRoute = ApiPublicRoutineRouteImport.update({
+  id: '/api/public/routine',
+  path: '/api/public/routine',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/api/admin': typeof ApiAdminRoute
+  '/api/campus-data': typeof ApiCampusDataRoute
+  '/api/classroom-codes': typeof ApiClassroomCodesRoute
   '/faculty/analytics': typeof FacultyAnalyticsRoute
   '/faculty/book': typeof FacultyBookRoute
+  '/faculty/classroom-codes': typeof FacultyClassroomCodesRoute
   '/faculty/course-offer': typeof FacultyCourseOfferRoute
   '/faculty/login': typeof FacultyLoginRoute
   '/faculty/manage': typeof FacultyManageRoute
   '/faculty/routine': typeof FacultyRoutineRoute
-  '/student/analytics': typeof StudentAnalyticsRoute
+  '/student/classroom-codes': typeof StudentClassroomCodesRoute
   '/student/course-offer': typeof StudentCourseOfferRoute
   '/student/rooms': typeof StudentRoomsRoute
   '/student/routine': typeof StudentRoutineRoute
   '/faculty/': typeof FacultyIndexRoute
   '/student/': typeof StudentIndexRoute
+  '/api/auth/login': typeof ApiAuthLoginRoute
+  '/api/auth/logout': typeof ApiAuthLogoutRoute
+  '/api/auth/me': typeof ApiAuthMeRoute
+  '/api/public/rooms': typeof ApiPublicRoomsRoute
+  '/api/public/routine': typeof ApiPublicRoutineRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/api/admin': typeof ApiAdminRoute
+  '/api/campus-data': typeof ApiCampusDataRoute
+  '/api/classroom-codes': typeof ApiClassroomCodesRoute
   '/faculty/analytics': typeof FacultyAnalyticsRoute
   '/faculty/book': typeof FacultyBookRoute
+  '/faculty/classroom-codes': typeof FacultyClassroomCodesRoute
   '/faculty/course-offer': typeof FacultyCourseOfferRoute
   '/faculty/login': typeof FacultyLoginRoute
   '/faculty/manage': typeof FacultyManageRoute
   '/faculty/routine': typeof FacultyRoutineRoute
-  '/student/analytics': typeof StudentAnalyticsRoute
+  '/student/classroom-codes': typeof StudentClassroomCodesRoute
   '/student/course-offer': typeof StudentCourseOfferRoute
   '/student/rooms': typeof StudentRoomsRoute
   '/student/routine': typeof StudentRoutineRoute
   '/faculty': typeof FacultyIndexRoute
   '/student': typeof StudentIndexRoute
+  '/api/auth/login': typeof ApiAuthLoginRoute
+  '/api/auth/logout': typeof ApiAuthLogoutRoute
+  '/api/auth/me': typeof ApiAuthMeRoute
+  '/api/public/rooms': typeof ApiPublicRoomsRoute
+  '/api/public/routine': typeof ApiPublicRoutineRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/api/admin': typeof ApiAdminRoute
+  '/api/campus-data': typeof ApiCampusDataRoute
+  '/api/classroom-codes': typeof ApiClassroomCodesRoute
   '/faculty/analytics': typeof FacultyAnalyticsRoute
   '/faculty/book': typeof FacultyBookRoute
+  '/faculty/classroom-codes': typeof FacultyClassroomCodesRoute
   '/faculty/course-offer': typeof FacultyCourseOfferRoute
   '/faculty/login': typeof FacultyLoginRoute
   '/faculty/manage': typeof FacultyManageRoute
   '/faculty/routine': typeof FacultyRoutineRoute
-  '/student/analytics': typeof StudentAnalyticsRoute
+  '/student/classroom-codes': typeof StudentClassroomCodesRoute
   '/student/course-offer': typeof StudentCourseOfferRoute
   '/student/rooms': typeof StudentRoomsRoute
   '/student/routine': typeof StudentRoutineRoute
   '/faculty/': typeof FacultyIndexRoute
   '/student/': typeof StudentIndexRoute
+  '/api/auth/login': typeof ApiAuthLoginRoute
+  '/api/auth/logout': typeof ApiAuthLogoutRoute
+  '/api/auth/me': typeof ApiAuthMeRoute
+  '/api/public/rooms': typeof ApiPublicRoomsRoute
+  '/api/public/routine': typeof ApiPublicRoutineRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/admin'
+    | '/api/admin'
+    | '/api/campus-data'
+    | '/api/classroom-codes'
     | '/faculty/analytics'
     | '/faculty/book'
+    | '/faculty/classroom-codes'
     | '/faculty/course-offer'
     | '/faculty/login'
     | '/faculty/manage'
     | '/faculty/routine'
-    | '/student/analytics'
+    | '/student/classroom-codes'
     | '/student/course-offer'
     | '/student/rooms'
     | '/student/routine'
     | '/faculty/'
     | '/student/'
+    | '/api/auth/login'
+    | '/api/auth/logout'
+    | '/api/auth/me'
+    | '/api/public/rooms'
+    | '/api/public/routine'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/admin'
+    | '/api/admin'
+    | '/api/campus-data'
+    | '/api/classroom-codes'
     | '/faculty/analytics'
     | '/faculty/book'
+    | '/faculty/classroom-codes'
     | '/faculty/course-offer'
     | '/faculty/login'
     | '/faculty/manage'
     | '/faculty/routine'
-    | '/student/analytics'
+    | '/student/classroom-codes'
     | '/student/course-offer'
     | '/student/rooms'
     | '/student/routine'
     | '/faculty'
     | '/student'
+    | '/api/auth/login'
+    | '/api/auth/logout'
+    | '/api/auth/me'
+    | '/api/public/rooms'
+    | '/api/public/routine'
   id:
     | '__root__'
     | '/'
+    | '/admin'
+    | '/api/admin'
+    | '/api/campus-data'
+    | '/api/classroom-codes'
     | '/faculty/analytics'
     | '/faculty/book'
+    | '/faculty/classroom-codes'
     | '/faculty/course-offer'
     | '/faculty/login'
     | '/faculty/manage'
     | '/faculty/routine'
-    | '/student/analytics'
+    | '/student/classroom-codes'
     | '/student/course-offer'
     | '/student/rooms'
     | '/student/routine'
     | '/faculty/'
     | '/student/'
+    | '/api/auth/login'
+    | '/api/auth/logout'
+    | '/api/auth/me'
+    | '/api/public/rooms'
+    | '/api/public/routine'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdminRoute: typeof AdminRoute
+  ApiAdminRoute: typeof ApiAdminRoute
+  ApiCampusDataRoute: typeof ApiCampusDataRoute
+  ApiClassroomCodesRoute: typeof ApiClassroomCodesRoute
   FacultyAnalyticsRoute: typeof FacultyAnalyticsRoute
   FacultyBookRoute: typeof FacultyBookRoute
+  FacultyClassroomCodesRoute: typeof FacultyClassroomCodesRoute
   FacultyCourseOfferRoute: typeof FacultyCourseOfferRoute
   FacultyLoginRoute: typeof FacultyLoginRoute
   FacultyManageRoute: typeof FacultyManageRoute
   FacultyRoutineRoute: typeof FacultyRoutineRoute
-  StudentAnalyticsRoute: typeof StudentAnalyticsRoute
+  StudentClassroomCodesRoute: typeof StudentClassroomCodesRoute
   StudentCourseOfferRoute: typeof StudentCourseOfferRoute
   StudentRoomsRoute: typeof StudentRoomsRoute
   StudentRoutineRoute: typeof StudentRoutineRoute
   FacultyIndexRoute: typeof FacultyIndexRoute
   StudentIndexRoute: typeof StudentIndexRoute
+  ApiAuthLoginRoute: typeof ApiAuthLoginRoute
+  ApiAuthLogoutRoute: typeof ApiAuthLogoutRoute
+  ApiAuthMeRoute: typeof ApiAuthMeRoute
+  ApiPublicRoomsRoute: typeof ApiPublicRoomsRoute
+  ApiPublicRoutineRoute: typeof ApiPublicRoutineRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -206,6 +336,34 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin': {
+      id: '/api/admin'
+      path: '/api/admin'
+      fullPath: '/api/admin'
+      preLoaderRoute: typeof ApiAdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/campus-data': {
+      id: '/api/campus-data'
+      path: '/api/campus-data'
+      fullPath: '/api/campus-data'
+      preLoaderRoute: typeof ApiCampusDataRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/classroom-codes': {
+      id: '/api/classroom-codes'
+      path: '/api/classroom-codes'
+      fullPath: '/api/classroom-codes'
+      preLoaderRoute: typeof ApiClassroomCodesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/faculty/': {
@@ -227,6 +385,13 @@ declare module '@tanstack/react-router' {
       path: '/faculty/book'
       fullPath: '/faculty/book'
       preLoaderRoute: typeof FacultyBookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faculty/classroom-codes': {
+      id: '/faculty/classroom-codes'
+      path: '/faculty/classroom-codes'
+      fullPath: '/faculty/classroom-codes'
+      preLoaderRoute: typeof FacultyClassroomCodesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/faculty/course-offer': {
@@ -264,11 +429,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StudentIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/student/analytics': {
-      id: '/student/analytics'
-      path: '/student/analytics'
-      fullPath: '/student/analytics'
-      preLoaderRoute: typeof StudentAnalyticsRouteImport
+    '/student/classroom-codes': {
+      id: '/student/classroom-codes'
+      path: '/student/classroom-codes'
+      fullPath: '/student/classroom-codes'
+      preLoaderRoute: typeof StudentClassroomCodesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/student/course-offer': {
@@ -292,23 +457,68 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StudentRoutineRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/auth/login': {
+      id: '/api/auth/login'
+      path: '/api/auth/login'
+      fullPath: '/api/auth/login'
+      preLoaderRoute: typeof ApiAuthLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/logout': {
+      id: '/api/auth/logout'
+      path: '/api/auth/logout'
+      fullPath: '/api/auth/logout'
+      preLoaderRoute: typeof ApiAuthLogoutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/me': {
+      id: '/api/auth/me'
+      path: '/api/auth/me'
+      fullPath: '/api/auth/me'
+      preLoaderRoute: typeof ApiAuthMeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/rooms': {
+      id: '/api/public/rooms'
+      path: '/api/public/rooms'
+      fullPath: '/api/public/rooms'
+      preLoaderRoute: typeof ApiPublicRoomsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/routine': {
+      id: '/api/public/routine'
+      path: '/api/public/routine'
+      fullPath: '/api/public/routine'
+      preLoaderRoute: typeof ApiPublicRoutineRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdminRoute: AdminRoute,
+  ApiAdminRoute: ApiAdminRoute,
+  ApiCampusDataRoute: ApiCampusDataRoute,
+  ApiClassroomCodesRoute: ApiClassroomCodesRoute,
   FacultyAnalyticsRoute: FacultyAnalyticsRoute,
   FacultyBookRoute: FacultyBookRoute,
+  FacultyClassroomCodesRoute: FacultyClassroomCodesRoute,
   FacultyCourseOfferRoute: FacultyCourseOfferRoute,
   FacultyLoginRoute: FacultyLoginRoute,
   FacultyManageRoute: FacultyManageRoute,
   FacultyRoutineRoute: FacultyRoutineRoute,
-  StudentAnalyticsRoute: StudentAnalyticsRoute,
+  StudentClassroomCodesRoute: StudentClassroomCodesRoute,
   StudentCourseOfferRoute: StudentCourseOfferRoute,
   StudentRoomsRoute: StudentRoomsRoute,
   StudentRoutineRoute: StudentRoutineRoute,
   FacultyIndexRoute: FacultyIndexRoute,
   StudentIndexRoute: StudentIndexRoute,
+  ApiAuthLoginRoute: ApiAuthLoginRoute,
+  ApiAuthLogoutRoute: ApiAuthLogoutRoute,
+  ApiAuthMeRoute: ApiAuthMeRoute,
+  ApiPublicRoomsRoute: ApiPublicRoomsRoute,
+  ApiPublicRoutineRoute: ApiPublicRoutineRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

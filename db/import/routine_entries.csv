@@ -1,0 +1,994 @@
+day,department,batch,section,time_slot,course,room,faculty,published
+Sunday,EEE,EEE-55(9),-,12:00 PM - 1:30 PM,OPE,401,FAM,true
+Sunday,EEE,EEE-56(16),-,10:30 AM - 12:00 PM,RES,108,HRS,true
+Sunday,EEE,EEE-56(16),-,12:00 PM - 1:30 PM,OPE,401,FAM,true
+Sunday,EEE,EEE-56(16),-,01:30 PM - 03:00 PM,PS II,109,MRU,true
+Sunday,EEE,EEE-57(10),-,09:00 AM - 10:30 AM,SSD,108,FAM,true
+Sunday,EEE,EEE-57(10),-,10:30 AM - 12:00 PM,CS I,306,ATB,true
+Sunday,EEE,EEE-57(10),-,12:00 PM - 1:30 PM,CN,504,MSS,true
+Sunday,EEE,EEE-57(10),-,01:30 PM - 03:00 PM,PS II,109,MRU,true
+Sunday,EEE,EEE-58(8),-,09:00 AM - 10:30 AM,SSD,108,FAM,true
+Sunday,EEE,EEE-58(8),-,10:30 AM - 12:00 PM,CS&LS,109,NAC,true
+Sunday,EEE,EEE-58(8),-,12:00 PM - 1:30 PM,CN,504,MSS,true
+Sunday,EEE,EEE-59(14),-,10:30 AM - 12:00 PM,CS&LS,109,NAC,true
+Sunday,EEE,EEE-59(14),-,01:30 PM - 03:00 PM,EM I,502,MAK,true
+Sunday,EEE,EEE-60(16),-,10:30 AM - 12:00 PM,MP,506,SUA,true
+Sunday,EEE,EEE-60(16),-,12:00 PM - 1:30 PM,DE,109,MAK,true
+Sunday,EEE,EEE-60(16),-,01:30 PM - 03:00 PM,EM I,502,MAK,true
+Sunday,EEE,EEE-61(12),-,10:30 AM - 12:00 PM,MP,506,SUA,true
+Sunday,EEE,EEE-61(12),-,12:00 PM - 1:30 PM,DE,109,MAK,true
+Sunday,EEE,EEE-61(12),-,03:00 PM - 04:30 PM,CHE,108,MSS,true
+Sunday,EEE,EEE-62(13),-,12:00 PM - 1:30 PM,ELEC II Lab,108,HRS,true
+Sunday,EEE,EEE-62(13),-,01:30 PM - 03:00 PM,ELEC II Lab,108,HRS,true
+Sunday,EEE,EEE-62(13),-,03:00 PM - 04:30 PM,CHE,108,MSS,true
+Sunday,EEE,EEE-63(27),-,12:00 PM - 1:30 PM,DEV&LT,403,AMR,true
+Sunday,EEE,EEE-63(27),-,03:00 PM - 04:30 PM,CKT II Lab,109,MRU,true
+Sunday,EEE,EEE-63(27),-,04:30 PM - 06:00 PM,CKT II Lab,109,MRU,true
+Sunday,EEE,EEE-64(40),-,09:00 AM - 10:30 AM,CKT I,109,MSS,true
+Sunday,EEE,EEE-64(40),-,10:30 AM - 12:00 PM,DE&IC,E-4,FAR,true
+Sunday,EEE,EEE-64(40),-,01:30 PM - 03:00 PM,PHY,E-1,SUA,true
+Monday,EEE,EEE-55(9),-,09:00 AM - 10:30 AM,ESD,306,NAC,true
+Monday,EEE,EEE-55(9),-,10:30 AM - 12:00 PM,ESD,306,NAC,true
+Monday,EEE,EEE-56(16),-,09:00 AM - 10:30 AM,ESD,306,NAC,true
+Monday,EEE,EEE-56(16),-,10:30 AM - 12:00 PM,ESD,306,NAC,true
+Monday,EEE,EEE-56(16),-,12:00 PM - 1:30 PM,PS II,,MRU,true
+Monday,EEE,EEE-57(10),-,09:00 AM - 10:30 AM,SSD,109,FAM,true
+Monday,EEE,EEE-57(10),-,10:30 AM - 12:00 PM,CN,109,MSS,true
+Monday,EEE,EEE-57(10),-,12:00 PM - 1:30 PM,PS II,,MRU,true
+Monday,EEE,EEE-58(8),-,09:00 AM - 10:30 AM,SSD,109,FAM,true
+Monday,EEE,EEE-58(8),-,10:30 AM - 12:00 PM,CN,109,MSS,true
+Monday,EEE,EEE-58(8),-,12:00 PM - 1:30 PM,CS&LS,403,NAC,true
+Monday,EEE,EEE-58(8),-,01:30 PM - 03:00 PM,PS I,306,AIR,true
+Monday,EEE,EEE-59(14),-,12:00 PM - 1:30 PM,CS&LS,403,NAC,true
+Monday,EEE,EEE-59(14),-,01:30 PM - 03:00 PM,PS I,306,AIR,true
+Monday,EEE,EEE-60(16),-,12:00 PM - 1:30 PM,DE Lab,109,MAK,true
+Monday,EEE,EEE-60(16),-,01:30 PM - 03:00 PM,DE Lab,109,MAK,true
+Monday,EEE,EEE-61(12),-,10:30 AM - 12:00 PM,NM,108,FAM,true
+Monday,EEE,EEE-61(12),-,12:00 PM - 1:30 PM,DE Lab,109,MAK,true
+Monday,EEE,EEE-61(12),-,01:30 PM - 03:00 PM,DE Lab,109,MAK,true
+Monday,EEE,EEE-62(13),-,10:30 AM - 12:00 PM,NM,108,FAM,true
+Monday,EEE,EEE-62(13),-,12:00 PM - 1:30 PM,ENG Lab,E-1,SAM,true
+Monday,EEE,EEE-63(27),-,09:00 AM - 10:30 AM,DEV&LT,108,AMR,true
+Monday,EEE,EEE-63(27),-,12:00 PM - 1:30 PM,ENG Lab,E-1,SAM,true
+Tuesday,EEE,EEE-57(10),-,09:00 AM - 10:30 AM,CN Lab,306,MSS,true
+Tuesday,EEE,EEE-57(10),-,10:30 AM - 12:00 PM,CN Lab,306,MSS,true
+Tuesday,EEE,EEE-58(8),-,09:00 AM - 10:30 AM,CN Lab,306,MSS,true
+Tuesday,EEE,EEE-58(8),-,10:30 AM - 12:00 PM,CN Lab,306,MSS,true
+Tuesday,EEE,EEE-58(8),-,12:00 PM - 1:30 PM,PS I,109,AIR,true
+Tuesday,EEE,EEE-59(14),-,09:00 AM - 10:30 AM,EM I,GL-2,MAK,true
+Tuesday,EEE,EEE-59(14),-,12:00 PM - 1:30 PM,PS I,109,AIR,true
+Tuesday,EEE,EEE-59(14),-,01:30 PM - 03:00 PM,MEF,109,IMA,true
+Tuesday,EEE,EEE-60(16),-,09:00 AM - 10:30 AM,EM I,GL-2,MAK,true
+Tuesday,EEE,EEE-60(16),-,01:30 PM - 03:00 PM,MEF,109,IMA,true
+Tuesday,EEE,EEE-61(12),-,12:00 PM - 1:30 PM,CHE,306,MSS,true
+Tuesday,EEE,EEE-62(13),-,12:00 PM - 1:30 PM,CHE,306,MSS,true
+Tuesday,EEE,EEE-62(13),-,01:30 PM - 03:00 PM,ENG Lab,403,SAM,true
+Tuesday,EEE,EEE-63(27),-,09:00 AM - 10:30 AM,ELEC I Lab,108,NAC,true
+Tuesday,EEE,EEE-63(27),-,10:30 AM - 12:00 PM,ELEC I Lab,108,NAC,true
+Tuesday,EEE,EEE-63(27),-,01:30 PM - 03:00 PM,ENG Lab,403,SAM,true
+Wednesday,EEE,EEE-55(9),-,10:30 AM - 12:00 PM,OPE,403,FAM,true
+Wednesday,EEE,EEE-56(16),-,10:30 AM - 12:00 PM,OPE,403,FAM,true
+Wednesday,EEE,EEE-56(16),-,12:00 PM - 1:30 PM,RES,109,HRS,true
+Wednesday,EEE,EEE-56(16),-,01:30 PM - 03:00 PM,PS II,306,MRU,true
+Wednesday,EEE,EEE-57(10),-,01:30 PM - 03:00 PM,PS II,306,MRU,true
+Wednesday,EEE,EEE-57(10),-,03:00 PM - 04:30 PM,CS I,108,ATB,true
+Wednesday,EEE,EEE-58(8),-,03:00 PM - 04:30 PM,PS I Lab,306,AIR,true
+Wednesday,EEE,EEE-58(8),-,04:30 PM - 06:00 PM,PS I Lab,306,AIR,true
+Wednesday,EEE,EEE-59(14),-,01:30 PM - 03:00 PM,MEF,E-2,IMA,true
+Wednesday,EEE,EEE-59(14),-,03:00 PM - 04:30 PM,PS I Lab,306,AIR,true
+Wednesday,EEE,EEE-59(14),-,04:30 PM - 06:00 PM,PS I Lab,305,AIR,true
+Wednesday,EEE,EEE-60(16),-,10:30 AM - 12:00 PM,MP,504,SUA,true
+Wednesday,EEE,EEE-60(16),-,12:00 PM - 1:30 PM,DE,504,MAK,true
+Wednesday,EEE,EEE-60(16),-,01:30 PM - 03:00 PM,MEF,E-2,IMA,true
+Wednesday,EEE,EEE-61(12),-,10:30 AM - 12:00 PM,MP,504,SUA,true
+Wednesday,EEE,EEE-61(12),-,12:00 PM - 1:30 PM,DE,504,MAK,true
+Wednesday,EEE,EEE-61(12),-,01:30 PM - 03:00 PM,NM,109,FAM,true
+Wednesday,EEE,EEE-62(13),-,09:00 AM - 10:30 AM,ELEC II,504,HRS,true
+Wednesday,EEE,EEE-62(13),-,10:30 AM - 12:00 PM,P ENG,508,NSN,true
+Wednesday,EEE,EEE-62(13),-,01:30 PM - 03:00 PM,NM,109,FAM,true
+Wednesday,EEE,EEE-63(27),-,09:00 AM - 10:30 AM,ELEC I,403,NAC,true
+Wednesday,EEE,EEE-63(27),-,10:30 AM - 12:00 PM,P ENG,508,NSN,true
+Wednesday,EEE,EEE-63(27),-,12:00 PM - 1:30 PM,CKT II,403,MRU,true
+Wednesday,EEE,EEE-64(40),-,03:00 PM - 04:30 PM,DE&IC,E-6,FAR,true
+Wednesday,EEE,EEE-64(40),-,04:30 PM - 06:00 PM,CKT I,E-4,MSS,true
+Thursday,EEE,EEE-57(10),-,12:00 PM - 1:30 PM,CS I Lab,306,ATB,true
+Thursday,EEE,EEE-57(10),-,01:30 PM - 03:00 PM,CS I Lab,306,ATB,true
+Thursday,EEE,EEE-59(14),-,09:00 AM - 10:30 AM,EM I Lab,109,MAK,true
+Thursday,EEE,EEE-59(14),-,10:30 AM - 12:00 PM,EM I Lab,109,MAK,true
+Thursday,EEE,EEE-60(16),-,09:00 AM - 10:30 AM,EM I Lab,109,MAK,true
+Thursday,EEE,EEE-60(16),-,10:30 AM - 12:00 PM,EM I Lab,109,MAK,true
+Thursday,EEE,EEE-62(13),-,09:00 AM - 10:30 AM,P ENG,E-4,NSN,true
+Thursday,EEE,EEE-62(13),-,12:00 PM - 1:30 PM,ELEC II,501,HRS,true
+Thursday,EEE,EEE-63(27),-,09:00 AM - 10:30 AM,P ENG,E-4,NSN,true
+Thursday,EEE,EEE-63(27),-,12:00 PM - 1:30 PM,CKT II,503,MRU,true
+Thursday,EEE,EEE-63(27),-,01:30 PM - 03:00 PM,ELEC I,403,NAC,true
+Thursday,EEE,EEE-64(40),-,12:00 PM - 1:30 PM,CKT I Lab,108,MSS,true
+Thursday,EEE,EEE-64(40),-,01:30 PM - 03:00 PM,CKT I Lab,108,MSS,true
+Thursday,EEE,EEE-64(40),-,03:00 PM - 04:30 PM,PHY,E-2,SUA,true
+Sunday,SWE,SWE-5th(37),T,12:00 PM - 1:30 PM,NA,E-3,RP,true
+Sunday,SWE,SWE-5th(37),T,01:30 PM - 03:00 PM,NN&DL,E-6,AAC,true
+Sunday,SWE,SWE-5th(37),T,03:00 PM - 04:30 PM,CP Lab-2,405,IAC,true
+Sunday,SWE,SWE-5th(37),T,04:30 PM - 06:00 PM,CP Lab-2,405,IAC,true
+Sunday,SWE,SWE-6th(34),T,01:30 PM - 03:00 PM,IC,306,SSJ,true
+Sunday,SWE,SWE-6th(34),T,03:00 PM - 04:30 PM,MDP Lab,301,MZUK,true
+Sunday,SWE,SWE-6th(34),T,04:30 PM - 06:00 PM,MDP Lab,301,MZUK,true
+Sunday,SWE,SWE-7th(40),T,09:00 AM - 10:30 AM,CN,E-1,NHN,true
+Sunday,SWE,SWE-7th(40),T,12:00 PM - 1:30 PM,WP Lab,301,LN,true
+Sunday,SWE,SWE-7th(40),T,01:30 PM - 03:00 PM,WP Lab,301,LN,true
+Sunday,SWE,SWE-8th(35),T,09:00 AM - 10:30 AM,SADP Lab,301,NSC,true
+Sunday,SWE,SWE-8th(35),T,10:30 AM - 12:00 PM,SADP Lab,301,NSC,true
+Sunday,SWE,SWE-8th(35),T,01:30 PM - 03:00 PM,BEEC,E-5,AIR,true
+Sunday,SWE,SWE-10th(35),T,01:30 PM - 03:00 PM,DBMS,504,NHN,true
+Sunday,SWE,SWE-10th(35),T,03:00 PM - 04:30 PM,ALGO,504,AAC,true
+Sunday,SWE,SWE-12th(50),T,09:00 AM - 10:30 AM,DM,505,SSJ,true
+Sunday,SWE,SWE-12th(50),T,10:30 AM - 12:00 PM,SP,505,IAC,true
+Sunday,SWE,SWE-13th(45),T,09:00 AM - 10:30 AM,DIC,E-5,RP,true
+Sunday,SWE,SWE-13th(45),T,12:00 PM - 1:30 PM,CEL-I,E-6,SAM,true
+Sunday,SWE,SWE-13th(45),T,01:30 PM - 03:00 PM,BS,402,RP,true
+Monday,Events,Contest/Workshop/ACM,-,12:00 PM - 1:30 PM,ACM,301,ACM,true
+Monday,Events,Contest/Workshop/ACM,-,01:30 PM - 03:00 PM,ACM,301,ACM,true
+Monday,SWE,SWE-6th(34),T,03:00 PM - 04:30 PM,ML Lab,301,NHN,true
+Monday,SWE,SWE-6th(34),T,04:30 PM - 06:00 PM,ML Lab,301,NHN,true
+Monday,SWE,SWE-7th(40),T,09:00 AM - 10:30 AM,SVT,E-6,NSC,true
+Monday,SWE,SWE-7th(40),T,10:30 AM - 12:00 PM,CN,E-6,NHN,true
+Monday,SWE,SWE-8th(35),T,10:30 AM - 12:00 PM,BEEC,403,AIR,true
+Monday,SWE,SWE-8th(35),T,12:00 PM - 1:30 PM,JGD Lab,306,FA,true
+Monday,SWE,SWE-8th(35),T,01:30 PM - 03:00 PM,JGD Lab,306,FA,true
+Monday,SWE,SWE-9th(51),T,01:30 PM - 03:00 PM,NA,E-6,RP,true
+Monday,SWE,SWE-9th(51),T,03:00 PM - 04:30 PM,CA,E-3,NSC,true
+Monday,SWE,SWE-10th(35),T,09:00 AM - 10:30 AM,ALGO Lab,301,AAC,true
+Monday,SWE,SWE-10th(35),T,10:30 AM - 12:00 PM,ALGO Lab,301,AAC,true
+Monday,SWE,SWE-10th(35),T,12:00 PM - 1:30 PM,SRE,403,WIC,true
+Monday,SWE,SWE-11th(45),T,03:00 PM - 04:30 PM,DS Lab,405,IAC,true
+Monday,SWE,SWE-11th(45),T,04:30 PM - 06:00 PM,DS Lab,405,IAC,true
+Monday,SWE,SWE-12th(50),T,09:00 AM - 10:30 AM,BP,E-2,CMW,true
+Monday,SWE,SWE-12th(50),T,10:30 AM - 12:00 PM,LADE,E-2,RP,true
+Monday,SWE,SWE-13th(45),T,09:00 AM - 10:30 AM,CEL-I,E-1,SAM,true
+Monday,SWE,SWE-13th(45),T,10:30 AM - 12:00 PM,ISE,E-1,WIC,true
+Tuesday,SWE,SWE-5th(37),T,01:30 PM - 03:00 PM,NA,E-1,RP,true
+Tuesday,SWE,SWE-5th(37),T,04:30 PM - 06:00 PM,NN&DL,E-1,AAC,true
+Tuesday,SWE,SWE-6th(34),T,09:00 AM - 10:30 AM,ML,E-3,NHN,true
+Tuesday,SWE,SWE-6th(34),T,12:00 PM - 1:30 PM,IC,E-4,SSJ,true
+Tuesday,SWE,SWE-6th(34),T,01:30 PM - 03:00 PM,ED,504,WIC,true
+Tuesday,SWE,SWE-7th(40),T,12:00 PM - 1:30 PM,SVT Lab,301,NSC,true
+Tuesday,SWE,SWE-7th(40),T,01:30 PM - 03:00 PM,SVT Lab,301,NSC,true
+Tuesday,SWE,SWE-8th(35),T,09:00 AM - 10:30 AM,SADP,403,NSC,true
+Tuesday,SWE,SWE-8th(35),T,12:00 PM - 1:30 PM,CP Lab-2,405,IAC,true
+Tuesday,SWE,SWE-8th(35),T,01:30 PM - 03:00 PM,CP Lab-2,405,IAC,true
+Tuesday,SWE,SWE-9th(51),T,09:00 AM - 10:30 AM,NA,E-2,RP,true
+Tuesday,SWE,SWE-9th(51),T,10:30 AM - 12:00 PM,OOP,E-2,FA,true
+Tuesday,SWE,SWE-10th(35),T,12:00 PM - 1:30 PM,DBMS,403,NHN,true
+Tuesday,SWE,SWE-10th(35),T,03:00 PM - 04:30 PM,ALGO,501,AAC,true
+Tuesday,SWE,SWE-11th(45),T,09:00 AM - 10:30 AM,DS,E-5,IAC,true
+Tuesday,SWE,SWE-11th(45),T,12:00 PM - 1:30 PM,MIS,E-3,WIC,true
+Tuesday,SWE,SWE-12th(50),T,01:30 PM - 03:00 PM,DM,E-3,SSJ,true
+Tuesday,SWE,SWE-12th(50),T,03:00 PM - 04:30 PM,BP,E-5,CMW,true
+Wednesday,SWE,SWE-5th(37),T,09:00 AM - 10:30 AM,NN&DL Lab,310,AAC,true
+Wednesday,SWE,SWE-5th(37),T,10:30 AM - 12:00 PM,NN&DL Lab,310,AAC,true
+Wednesday,SWE,SWE-7th(40),T,12:00 PM - 1:30 PM,SVT,E-1,NSC,true
+Wednesday,SWE,SWE-7th(40),T,03:00 PM - 04:30 PM,DMT Lab,301,MKB,true
+Wednesday,SWE,SWE-7th(40),T,04:30 PM - 06:00 PM,DMT Lab,301,MKB,true
+Wednesday,SWE,SWE-9th(51),T,09:00 AM - 10:30 AM,OOP Lab,301,FA,true
+Wednesday,SWE,SWE-9th(51),T,10:30 AM - 12:00 PM,OOP Lab,301,FA,true
+Wednesday,SWE,SWE-10th(35),T,10:30 AM - 12:00 PM,NA,E-4,SSJ,true
+Wednesday,SWE,SWE-10th(35),T,12:00 PM - 1:30 PM,DBMS Lab,301,NHN,true
+Wednesday,SWE,SWE-10th(35),T,01:30 PM - 03:00 PM,DBMS Lab,301,NHN,true
+Wednesday,SWE,SWE-11th(45),T,09:00 AM - 10:30 AM,NA,502,SSJ,true
+Wednesday,SWE,SWE-11th(45),T,10:30 AM - 12:00 PM,DS,502,IAC,true
+Wednesday,SWE,SWE-11th(45),T,01:30 PM - 03:00 PM,MIS,E-3,WIC,true
+Wednesday,SWE,SWE-12th(50),T,12:00 PM - 1:30 PM,LADE,408,RP,true
+Wednesday,SWE,SWE-12th(50),T,03:00 PM - 04:30 PM,SP,507,IAC,true
+Wednesday,SWE,SWE-13th(45),T,01:30 PM - 03:00 PM,DIC,E-6,RP,true
+Wednesday,SWE,SWE-13th(45),T,03:00 PM - 04:30 PM,ISE,505,WIC,true
+Wednesday,SWE,SWE-13th(45),T,04:30 PM - 06:00 PM,BS,505,RP,true
+Thursday,SWE,SWE-6th(34),T,09:00 AM - 10:30 AM,ML,E-2,NHN,true
+Thursday,SWE,SWE-6th(34),T,10:30 AM - 12:00 PM,ED,E-2,WIC,true
+Thursday,SWE,SWE-7th(40),T,12:00 PM - 1:30 PM,CN Lab,405,NHN,true
+Thursday,SWE,SWE-7th(40),T,01:30 PM - 03:00 PM,CN Lab,405,NHN,true
+Thursday,SWE,SWE-8th(35),T,12:00 PM - 1:30 PM,SADP,508,NSC,true
+Thursday,SWE,SWE-8th(35),T,03:00 PM - 04:30 PM,BEEC Lab,109,AIR,true
+Thursday,SWE,SWE-8th(35),T,04:30 PM - 06:00 PM,BEEC Lab,109,AIR,true
+Thursday,SWE,SWE-9th(51),T,09:00 AM - 10:30 AM,OOP,506,FA,true
+Thursday,SWE,SWE-9th(51),T,10:30 AM - 12:00 PM,CA,506,NSC,true
+Thursday,SWE,SWE-9th(51),T,12:00 PM - 1:30 PM,CP Lab-1,301,OHR,true
+Thursday,SWE,SWE-9th(51),T,01:30 PM - 03:00 PM,CP Lab-1,301,OHR,true
+Thursday,SWE,SWE-10th(35),T,09:00 AM - 10:30 AM,SRE,403,WIC,true
+Thursday,SWE,SWE-10th(35),T,10:30 AM - 12:00 PM,NA,403,SSJ,true
+Thursday,SWE,SWE-11th(45),T,01:30 PM - 03:00 PM,NA,E-3,SSJ,true
+Thursday,SWE,SWE-11th(45),T,03:00 PM - 04:30 PM,PPD Lab,309,AAC,true
+Thursday,SWE,SWE-11th(45),T,04:30 PM - 06:00 PM,PPD Lab,309,AAC,true
+Thursday,SWE,SWE-12th(50),T,09:00 AM - 10:30 AM,SP Lab,301,IAC,true
+Thursday,SWE,SWE-12th(50),T,10:30 AM - 12:00 PM,SP Lab,301,IAC,true
+Sunday,ECO,ECO-22(10),-,10:30 AM - 12:00 PM,ECO-423,E-2,IHM,true
+Sunday,ECO,ECO-22(10),-,12:00 PM - 1:30 PM,ECO-441,306,MAH,true
+Sunday,ECO,ECO-23(16),-,12:00 PM - 1:30 PM,ECO-441,306,MAH,true
+Sunday,ECO,ECO-23(16),-,01:30 PM - 03:00 PM,ECO-420,403,MAH,true
+Sunday,ECO,ECO-23(16),-,03:00 PM - 04:30 PM,ECO-403,403,MFA,true
+Sunday,ECO,ECO-24(10),-,12:00 PM - 1:30 PM,BBA-312,408,MFA,true
+Sunday,ECO,ECO-24(10),-,01:30 PM - 03:00 PM,ECO-420,403,MAH,true
+Sunday,ECO,ECO-24(10),-,03:00 PM - 04:30 PM,ECO-403,403,MFA,true
+Sunday,ECO,ECO-25(25),-,12:00 PM - 1:30 PM,BBA-312,408,MFA,true
+Sunday,ECO,ECO-26(17),-,09:00 AM - 10:30 AM,ECO-201,501,UHM,true
+Sunday,ECO,ECO-26(17),-,10:30 AM - 12:00 PM,GED-260,501,MFA,true
+Sunday,ECO,ECO-27(20),-,09:00 AM - 10:30 AM,ECO-201,501,UHM,true
+Sunday,ECO,ECO-27(20),-,10:30 AM - 12:00 PM,GED-260,501,MFA,true
+Sunday,ECO,ECO-28(22),-,09:00 AM - 10:30 AM,ECO-231,306,MAH,true
+Sunday,ECO,ECO-28(22),-,10:30 AM - 12:00 PM,GED-260,501,MFA,true
+Sunday,ECO,ECO-31(15),-,03:00 PM - 04:30 PM,FB,503,MMA,true
+Sunday,ECO,ECO-31(15),-,04:30 PM - 06:00 PM,EL-I,GL-2,SAM,true
+Monday,ECO,ECO-23(16),-,12:00 PM - 1:30 PM,ECO-403,508,MFA,true
+Monday,ECO,ECO-24(10),-,09:00 AM - 10:30 AM,ECO-333,501,MFA,true
+Monday,ECO,ECO-24(10),-,12:00 PM - 1:30 PM,ECO-403,508,MFA,true
+Monday,ECO,ECO-25(25),-,09:00 AM - 10:30 AM,ECO-333,501,MFA,true
+Monday,ECO,ECO-25(25),-,10:30 AM - 12:00 PM,ECO-234,505,UHM,true
+Monday,ECO,ECO-26(17),-,10:30 AM - 12:00 PM,ECO-234,505,UHM,true
+Monday,ECO,ECO-29(24),-,12:00 PM - 1:30 PM,CSE-106,502,RAR,true
+Monday,ECO,ECO-29(24),-,03:00 PM - 04:30 PM,ECO-132,504,MAH,true
+Monday,ECO,ECO-30(21),-,09:00 AM - 10:30 AM,ECO-131,403,IHM,true
+Monday,ECO,ECO-30(21),-,12:00 PM - 1:30 PM,CSE-106,502,RAR,true
+Tuesday,ECO,ECO-27(20),-,10:30 AM - 12:00 PM,BBA-222,205,MFA,true
+Tuesday,ECO,ECO-28(22),-,10:30 AM - 12:00 PM,BBA-222,205,MFA,true
+Tuesday,ECO,ECO-28(22),-,12:00 PM - 1:30 PM,ECO-231,E-1,MAH,true
+Tuesday,ECO,ECO-29(24),-,10:30 AM - 12:00 PM,BBA-222,205,MFA,true
+Wednesday,ECO,ECO-22(10),-,12:00 PM - 1:30 PM,ECO-423,306,IHM,true
+Wednesday,ECO,ECO-22(10),-,03:00 PM - 04:30 PM,ECO-441,403,MAH,true
+Wednesday,ECO,ECO-22(10),-,04:30 PM - 06:00 PM,ECO-424,403,UHM,true
+Wednesday,ECO,ECO-23(16),-,03:00 PM - 04:30 PM,ECO-441,403,MAH,true
+Wednesday,ECO,ECO-23(16),-,04:30 PM - 06:00 PM,ECO-424,403,UHM,true
+Wednesday,ECO,ECO-24(10),-,12:00 PM - 1:30 PM,ECO-333,E-3,MFA,true
+Wednesday,ECO,ECO-25(25),-,12:00 PM - 1:30 PM,ECO-333,E-3,MFA,true
+Wednesday,ECO,ECO-25(25),-,03:00 PM - 04:30 PM,ECO-330,506,IHM,true
+Wednesday,ECO,ECO-26(17),-,01:30 PM - 03:00 PM,ECO-201,505,UHM,true
+Wednesday,ECO,ECO-26(17),-,03:00 PM - 04:30 PM,ECO-330,506,IHM,true
+Wednesday,ECO,ECO-26(17),-,04:30 PM - 06:00 PM,GED-260,501,MFA,true
+Wednesday,ECO,ECO-27(20),-,01:30 PM - 03:00 PM,ECO-201,505,UHM,true
+Wednesday,ECO,ECO-27(20),-,03:00 PM - 04:30 PM,GED-201,E-2,MFA,true
+Wednesday,ECO,ECO-27(20),-,04:30 PM - 06:00 PM,GED-260,501,MFA,true
+Wednesday,ECO,ECO-28(22),-,01:30 PM - 03:00 PM,ECO-235,E-1,AMR,true
+Wednesday,ECO,ECO-28(22),-,04:30 PM - 06:00 PM,GED-260,501,MFA,true
+Wednesday,ECO,ECO-29(24),-,12:00 PM - 1:30 PM,ECO-132,E-4,MAH,true
+Wednesday,ECO,ECO-29(24),-,01:30 PM - 03:00 PM,ECO-235,E-1,AMR,true
+Wednesday,ECO,ECO-30(21),-,03:00 PM - 04:30 PM,GED-201,E-2,MFA,true
+Wednesday,ECO,ECO-30(21),-,04:30 PM - 06:00 PM,ECO-131,E-2,IHM,true
+Wednesday,ECO,ECO-31(15),-,01:30 PM - 03:00 PM,FB,503,MMA,true
+Wednesday,ECO,ECO-31(15),-,03:00 PM - 04:30 PM,GED-201,E-2,MFA,true
+Wednesday,ECO,ECO-31(15),-,04:30 PM - 06:00 PM,EL-I,GL-2,SAM,true
+Thursday,ECO,ECO-22(10),-,09:00 AM - 10:30 AM,ECO-424,306,UHM,true
+Thursday,ECO,ECO-23(16),-,09:00 AM - 10:30 AM,ECO-424,306,UHM,true
+Thursday,ECO,ECO-23(16),-,10:30 AM - 12:00 PM,ECO-420,E-1,MAH,true
+Thursday,ECO,ECO-24(10),-,10:30 AM - 12:00 PM,ECO-420,E-1,MAH,true
+Thursday,ECO,ECO-24(10),-,01:30 PM - 03:00 PM,BBA-312,504,MFA,true
+Thursday,ECO,ECO-25(25),-,09:00 AM - 10:30 AM,ECO-330,502,IHM,true
+Thursday,ECO,ECO-25(25),-,10:30 AM - 12:00 PM,ECO-234,502,UHM,true
+Thursday,ECO,ECO-25(25),-,01:30 PM - 03:00 PM,BBA-312,504,MFA,true
+Thursday,ECO,ECO-26(17),-,09:00 AM - 10:30 AM,ECO-330,502,IHM,true
+Thursday,ECO,ECO-26(17),-,10:30 AM - 12:00 PM,ECO-234,502,UHM,true
+Thursday,ECO,ECO-27(20),-,09:00 AM - 10:30 AM,BBA-222,501,MFA,true
+Thursday,ECO,ECO-27(20),-,10:30 AM - 12:00 PM,GED-201,503,MFA,true
+Thursday,ECO,ECO-28(22),-,09:00 AM - 10:30 AM,BBA-222,501,MFA,true
+Thursday,ECO,ECO-28(22),-,10:30 AM - 12:00 PM,ECO-235,501,AMR,true
+Thursday,ECO,ECO-29(24),-,09:00 AM - 10:30 AM,BBA-222,501,MFA,true
+Thursday,ECO,ECO-29(24),-,10:30 AM - 12:00 PM,ECO-235,501,AMR,true
+Thursday,ECO,ECO-29(24),-,01:30 PM - 03:00 PM,CSE-106,503,RAR,true
+Thursday,ECO,ECO-30(21),-,10:30 AM - 12:00 PM,GED-201,503,MFA,true
+Thursday,ECO,ECO-30(21),-,01:30 PM - 03:00 PM,CSE-106,503,RAR,true
+Thursday,ECO,ECO-31(15),-,10:30 AM - 12:00 PM,GED-201,503,MFA,true
+Sunday,BBA,BBA 60 (A+B)(56),A+B,09:00 AM - 10:30 AM,E&SI,503,NA,true
+Sunday,BBA,BBA 60 (A+B)(56),A+B,10:30 AM - 12:00 PM,MM,E-6,FZS,true
+Sunday,BBA,BBA 60 (A+B)(56),A+B,12:00 PM - 1:30 PM,E-COM,503,GM,true
+Sunday,BBA,BBA 61A(39),A,03:00 PM - 04:30 PM,ED,GL-1,NA,true
+Sunday,BBA,BBA 61A(39),A,04:30 PM - 06:00 PM,SD,402,CMA,true
+Sunday,BBA,BBA 61B(35),B,03:00 PM - 04:30 PM,ED,GL-1,NA,true
+Sunday,BBA,BBA 61B(35),B,04:30 PM - 06:00 PM,SD,402,CMA,true
+Sunday,BBA,BBA 62 (A+B)(64),A+B,09:00 AM - 10:30 AM,OM,402,ZRT,true
+Sunday,BBA,BBA 62 (A+B)(64),A+B,10:30 AM - 12:00 PM,IP,502,AR,true
+Sunday,BBA,BBA 64 (A+B)(61),A+B,03:00 PM - 04:30 PM,BAI,506,RAR,true
+Sunday,BBA,BBA 64 (A+B)(61),A+B,04:30 PM - 06:00 PM,PMKT,506,DR,true
+Sunday,BBA,BBA 65A(44),A,03:00 PM - 04:30 PM,BM,402,SSJ,true
+Sunday,BBA,BBA 65A(44),A,04:30 PM - 06:00 PM,Micro,501,IHM,true
+Sunday,BBA,BBA 66 (A+B+C)(45+65),A+B+C,09:00 AM - 10:30 AM,BS,GL-2,KA,true
+Sunday,BBA,BBA 66 (A+B+C)(45+65),A+B+C,10:30 AM - 12:00 PM,FA,GL-2,TBK,true
+Sunday,BBA,BBA 67A(50),A,03:00 PM - 04:30 PM,I. Bus,E-3,FZS,true
+Sunday,BBA,BBA 67A(50),A,04:30 PM - 06:00 PM,EL-I,GL-2,SAM,true
+Sunday,BBA,BBA 67B(50),B,01:30 PM - 03:00 PM,I. Bus,E-4,FZS,true
+Sunday,BBA,BBA 67B(50),B,03:00 PM - 04:30 PM,FB,503,MMA,true
+Sunday,BBA,BBA 67B(50),B,04:30 PM - 06:00 PM,EL-I,GL-2,SAM,true
+Monday,BBA,BBA 59 (FIN)(41),FIN,03:00 PM - 04:30 PM,M&MP,E-2,MKA,true
+Monday,BBA,BBA 59 (FIN)(41),FIN,04:30 PM - 06:00 PM,Pub Fin,E-2,MKA,true
+Monday,BBA,BBA 59 (SCM)(13),SCM,03:00 PM - 04:30 PM,LSSP,306,ZRT,true
+Monday,BBA,BBA 59 (SCM)(13),SCM,04:30 PM - 06:00 PM,ERP,306,NA,true
+Monday,BBA,BBA 60 (A+B)(56),A+B,12:00 PM - 1:30 PM,OB,506,MJU,true
+Monday,BBA,BBA 60 (A+B)(56),A+B,03:00 PM - 04:30 PM,E&SI,E-5,NA,true
+Monday,BBA,BBA 62 (A+B)(64),A+B,09:00 AM - 10:30 AM,IP,507,AR,true
+Monday,BBA,BBA 62 (A+B)(64),A+B,10:30 AM - 12:00 PM,FM,507,JS,true
+Monday,BBA,BBA 63A(42),A,09:00 AM - 10:30 AM,BL&CG,509,JS,true
+Monday,BBA,BBA 63A(42),A,12:00 PM - 1:30 PM,STAT,507,DR,true
+Monday,BBA,BBA 63B(34),B,09:00 AM - 10:30 AM,BL&CG,509,JS,true
+Monday,BBA,BBA 63B(34),B,10:30 AM - 12:00 PM,STAT,E-5,DR,true
+Monday,BBA,BBA 64 (A+B)(61),A+B,01:30 PM - 03:00 PM,Macro,508,CMA,true
+Monday,BBA,BBA 64 (A+B)(61),A+B,03:00 PM - 04:30 PM,PMKT,507,DR,true
+Monday,BBA,BBA 65B(57),B,09:00 AM - 10:30 AM,BM,506,SSJ,true
+Monday,BBA,BBA 65B(57),B,12:00 PM - 1:30 PM,BC,E-2,FZS,true
+Monday,BBA,BBA 66 (A+B+C)(45+65),A+B+C,09:00 AM - 10:30 AM,P Mgt.,GL-2,MJU,true
+Monday,BBA,BBA 66 (A+B+C)(45+65),A+B+C,10:30 AM - 12:00 PM,EL-II,GL-2,SAM,true
+Monday,BBA,BBA 67A(50),A,09:00 AM - 10:30 AM,I. Bus,E-4,FZS,true
+Monday,BBA,BBA 67A(50),A,10:30 AM - 12:00 PM,FB,501,MMA,true
+Tuesday,BBA,BBA 59 (AIS)(11),AIS,03:00 PM - 04:30 PM,IFRS,306,AH,true
+Tuesday,BBA,BBA 59 (AIS)(11),AIS,04:30 PM - 06:00 PM,FA&C,E-2,TA,true
+Tuesday,BBA,BBA 59 (FIN)(41),FIN,03:00 PM - 04:30 PM,Pub Fin,E-2,MKA,true
+Tuesday,BBA,BBA 59 (FIN)(41),FIN,04:30 PM - 06:00 PM,FA&C,E-2,TA,true
+Tuesday,BBA,BBA 60 (A+B)(56),A+B,01:30 PM - 03:00 PM,MM,E-5,FZS,true
+Tuesday,BBA,BBA 60 (A+B)(56),A+B,03:00 PM - 04:30 PM,E-COM,503,GM,true
+Tuesday,BBA,BBA 60 (A+B)(56),A+B,04:30 PM - 06:00 PM,OB,503,MJU,true
+Tuesday,BBA,BBA 61A(39),A,03:00 PM - 04:30 PM,SD,402,CMA,true
+Tuesday,BBA,BBA 61A(39),A,04:30 PM - 06:00 PM,ED,402,NA,true
+Tuesday,BBA,BBA 61B(35),B,03:00 PM - 04:30 PM,SD,402,CMA,true
+Tuesday,BBA,BBA 61B(35),B,04:30 PM - 06:00 PM,ED,402,NA,true
+Tuesday,BBA,BBA 63A(42),A,10:30 AM - 12:00 PM,BL&CG,503,JS,true
+Tuesday,BBA,BBA 63A(42),A,12:00 PM - 1:30 PM,STAT,E-6,DR,true
+Tuesday,BBA,BBA 63B(34),B,09:00 AM - 10:30 AM,STAT,E-6,DR,true
+Tuesday,BBA,BBA 63B(34),B,10:30 AM - 12:00 PM,BL&CG,503,JS,true
+Tuesday,BBA,BBA 64 (A+B)(61),A+B,09:00 AM - 10:30 AM,PF,503,AR,true
+Tuesday,BBA,BBA 64 (A+B)(61),A+B,10:30 AM - 12:00 PM,BAI,502,RAR,true
+Tuesday,BBA,BBA 65A(44),A,09:00 AM - 10:30 AM,Micro,E-4,IHM,true
+Tuesday,BBA,BBA 65A(44),A,10:30 AM - 12:00 PM,BC,E-3,FZS,true
+Tuesday,BBA,BBA 65B(57),B,09:00 AM - 10:30 AM,ICA,509,JS,true
+Tuesday,BBA,BBA 65B(57),B,10:30 AM - 12:00 PM,BM,509,SSJ,true
+Tuesday,BBA,BBA 65B(57),B,01:30 PM - 03:00 PM,Micro,508,IHM,true
+Tuesday,BBA,BBA 66 (A+B+C)(45+65),A+B+C,01:30 PM - 03:00 PM,FA,GL-1,TBK,true
+Tuesday,BBA,BBA 66 (A+B+C)(45+65),A+B+C,03:00 PM - 04:30 PM,P Mgt.,GL-2,MJU,true
+Wednesday,BBA,BBA 59 (AIS)(11),AIS,09:00 AM - 10:30 AM,IFRS,E-1,AH,true
+Wednesday,BBA,BBA 59 (AIS)(11),AIS,10:30 AM - 12:00 PM,A&C,E-1,MMR,true
+Wednesday,BBA,BBA 59 (SCM)(13),SCM,09:00 AM - 10:30 AM,ERP,306,NA,true
+Wednesday,BBA,BBA 59 (SCM)(13),SCM,10:30 AM - 12:00 PM,SCND,306,GM,true
+Wednesday,BBA,BBA 61A(39),A,03:00 PM - 04:30 PM,A&T,502,MMR,true
+Wednesday,BBA,BBA 61A(39),A,04:30 PM - 06:00 PM,MIS,509,AR,true
+Wednesday,BBA,BBA 61B(35),B,01:30 PM - 03:00 PM,A&T,402,MMR,true
+Wednesday,BBA,BBA 61B(35),B,04:30 PM - 06:00 PM,MIS,509,AR,true
+Wednesday,BBA,BBA 62 (A+B)(64),A+B,09:00 AM - 10:30 AM,IB,503,KA,true
+Wednesday,BBA,BBA 62 (A+B)(64),A+B,10:30 AM - 12:00 PM,OM,503,ZRT,true
+Wednesday,BBA,BBA 63A(42),A,10:30 AM - 12:00 PM,IA,402,AH,true
+Wednesday,BBA,BBA 63A(42),A,12:00 PM - 1:30 PM,HR&G,402,MSF,true
+Wednesday,BBA,BBA 63B(34),B,10:30 AM - 12:00 PM,IA,402,AH,true
+Wednesday,BBA,BBA 63B(34),B,12:00 PM - 1:30 PM,HR&G,402,MSF,true
+Wednesday,BBA,BBA 64 (A+B)(61),A+B,01:30 PM - 03:00 PM,Macro,501,CMA,true
+Wednesday,BBA,BBA 64 (A+B)(61),A+B,03:00 PM - 04:30 PM,PF,501,AR,true
+Wednesday,BBA,BBA 65A(44),A,10:30 AM - 12:00 PM,BC,E-6,FZS,true
+Wednesday,BBA,BBA 65A(44),A,12:00 PM - 1:30 PM,BM,508,SSJ,true
+Wednesday,BBA,BBA 67A(50),A,03:00 PM - 04:30 PM,FA,GL-1,TBK,true
+Wednesday,BBA,BBA 67A(50),A,04:30 PM - 06:00 PM,EL-I,GL-2,SAM,true
+Wednesday,BBA,BBA 67B(50),B,01:30 PM - 03:00 PM,FB,503,MMA,true
+Wednesday,BBA,BBA 67B(50),B,03:00 PM - 04:30 PM,FA,GL-1,TBK,true
+Wednesday,BBA,BBA 67B(50),B,04:30 PM - 06:00 PM,EL-I,GL-2,SAM,true
+Thursday,BBA,BBA 59 (AIS)(11),AIS,03:00 PM - 04:30 PM,A&C,306,MMR,true
+Thursday,BBA,BBA 59 (AIS)(11),AIS,04:30 PM - 06:00 PM,FA&C,E-2,TA,true
+Thursday,BBA,BBA 59 (FIN)(41),FIN,01:30 PM - 03:00 PM,M&MP,E-1,MKA,true
+Thursday,BBA,BBA 59 (FIN)(41),FIN,04:30 PM - 06:00 PM,FA&C,E-2,TA,true
+Thursday,BBA,BBA 59 (SCM)(13),SCM,10:30 AM - 12:00 PM,SCND,306,GM,true
+Thursday,BBA,BBA 59 (SCM)(13),SCM,12:00 PM - 1:30 PM,LSSP,E-1,ZRT,true
+Thursday,BBA,BBA 61A(39),A,12:00 PM - 1:30 PM,A&T,402,MMR,true
+Thursday,BBA,BBA 61A(39),A,03:00 PM - 04:30 PM,MIS,402,AR,true
+Thursday,BBA,BBA 61B(35),B,03:00 PM - 04:30 PM,MIS,402,AR,true
+Thursday,BBA,BBA 61B(35),B,04:30 PM - 06:00 PM,A&T,402,MMR,true
+Thursday,BBA,BBA 62 (A+B)(64),A+B,09:00 AM - 10:30 AM,IB,503,KA,true
+Thursday,BBA,BBA 62 (A+B)(64),A+B,10:30 AM - 12:00 PM,FM,508,JS,true
+Thursday,BBA,BBA 63A(42),A,09:00 AM - 10:30 AM,HR&G,509,MSF,true
+Thursday,BBA,BBA 63A(42),A,10:30 AM - 12:00 PM,IA,509,AH,true
+Thursday,BBA,BBA 63B(34),B,09:00 AM - 10:30 AM,HR&G,509,MSF,true
+Thursday,BBA,BBA 63B(34),B,10:30 AM - 12:00 PM,IA,509,AH,true
+Thursday,BBA,BBA 65A(44),A,03:00 PM - 04:30 PM,ICA,310,ZRT,true
+Thursday,BBA,BBA 65A(44),A,04:30 PM - 06:00 PM,ICA,310,ZRT,true
+Thursday,BBA,BBA 65B(57),B,09:00 AM - 10:30 AM,ICA,402,JS,true
+Thursday,BBA,BBA 65B(57),B,10:30 AM - 12:00 PM,BC,E-3,FZS,true
+Thursday,BBA,BBA 65B(57),B,01:30 PM - 03:00 PM,Micro,502,IHM,true
+Thursday,BBA,BBA 66 (A+B+C)(45+65),A+B+C,09:00 AM - 10:30 AM,EL-II,GL-2,SAM,true
+Thursday,BBA,BBA 66 (A+B+C)(45+65),A+B+C,10:30 AM - 12:00 PM,BS,GL-2,KA,true
+Thursday,BBA,BBA 66 (A+B+C)(45+65),A+B+C,12:00 PM - 1:30 PM,FA,GL-1,TBK,true
+Thursday,BBA,BBA 67A(50),A,12:00 PM - 1:30 PM,FA,GL-1,TBK,true
+Thursday,BBA,BBA 67A(50),A,03:00 PM - 04:30 PM,FB,E-3,MMA,true
+Thursday,BBA,BBA 67B(50),B,09:00 AM - 10:30 AM,I. Bus,E-3,FZS,true
+Thursday,BBA,BBA 67B(50),B,12:00 PM - 1:30 PM,FA,GL-1,TBK,true
+Sunday,ENG,ENG-54th(37),T,10:30 AM - 12:00 PM,HEB,GL-1,MMA,true
+Sunday,ENG,ENG-54th(37),T,01:30 PM - 03:00 PM,DA,205,NT,true
+Sunday,ENG,ENG-55th(68),T,09:00 AM - 10:30 AM,PL,506,SC,true
+Sunday,ENG,ENG-55th(68),T,10:30 AM - 12:00 PM,HEB,GL-1,MMA,true
+Sunday,ENG,ENG-55th(68),T,01:30 PM - 03:00 PM,Anthr,GL-2,ANH,true
+Sunday,ENG,ENG-57th(48),T,03:00 PM - 04:30 PM,BLT,501,SC,true
+Sunday,ENG,ENG-57th(48),T,04:30 PM - 06:00 PM,IS,GL-1,ANH,true
+Sunday,ENG,ENG-59th(53),T,10:30 AM - 12:00 PM,SLA,205,SNS,true
+Sunday,ENG,ENG-59th(53),T,01:30 PM - 03:00 PM,Anthr,GL-2,ANH,true
+Sunday,ENG,ENG-61st(53),S,03:00 PM - 04:30 PM,PE,205,IHM,true
+Sunday,ENG,ENG-61st(53),S,04:30 PM - 06:00 PM,IS,GL-1,ANH,true
+Sunday,ENG,ENG-63rd(80*),R,09:00 AM - 10:30 AM,HELit.,GL-1,NSN,true
+Sunday,ENG,ENG-63rd(80*),R,10:30 AM - 12:00 PM,IEP,409,AB,true
+Monday,ENG,ENG-54th(37),T,10:30 AM - 12:00 PM,HEB,GL-1,MMA,true
+Monday,ENG,ENG-54th(37),T,01:30 PM - 03:00 PM,DA,E-5,NT,true
+Monday,ENG,ENG-55th(68),T,10:30 AM - 12:00 PM,HEB,GL-1,MMA,true
+Monday,ENG,ENG-55th(68),T,12:00 PM - 1:30 PM,OL,205,NT,true
+Monday,ENG,ENG-55th(68),T,01:30 PM - 03:00 PM,TT,501,AB,true
+Monday,ENG,ENG-56th(42),T,12:00 PM - 1:30 PM,CSAP,505,SC,true
+Monday,ENG,ENG-56th(42),T,03:00 PM - 04:30 PM,IR,GL-1,ANH,true
+Monday,ENG,ENG-57th(48),T,09:00 AM - 10:30 AM,BLT,502,SC,true
+Monday,ENG,ENG-57th(48),T,10:30 AM - 12:00 PM,IS,GL-1,ANH,true
+Monday,ENG,ENG-58th(59),T,03:00 PM - 04:30 PM,IR,GL-1,ANH,true
+Monday,ENG,ENG-58th(59),T,04:30 PM - 06:00 PM,CW,E-3,AB,true
+Monday,ENG,ENG-59th(53),T,01:30 PM - 03:00 PM,SLA,404,SNS,true
+Monday,ENG,ENG-59th(53),T,03:00 PM - 04:30 PM,VP,GL-2,SKS,true
+Monday,ENG,ENG-60th(67),T,01:30 PM - 03:00 PM,ERD,205,NSN,true
+Monday,ENG,ENG-60th(67),T,03:00 PM - 04:30 PM,VP,GL-2,SKS,true
+Monday,ENG,ENG-60th(67),T,04:30 PM - 06:00 PM,IL,402,MSB,true
+Monday,ENG,ENG-61st(53),S,09:00 AM - 10:30 AM,PE,205,IHM,true
+Monday,ENG,ENG-61st(53),S,10:30 AM - 12:00 PM,IS,GL-1,ANH,true
+Monday,ENG,ENG-62nd(67),N,01:30 PM - 03:00 PM,IB,E-4,TA,true
+Monday,ENG,ENG-62nd(67),N,03:00 PM - 04:30 PM,EAP,205,SC,true
+Monday,ENG,ENG-62nd(67),N,04:30 PM - 06:00 PM,17th & 18th CL,205,SKS,true
+Tuesday,ENG,ENG-58th(59),T,12:00 PM - 1:30 PM,CW,E-2,AB,true
+Tuesday,ENG,ENG-58th(59),T,01:30 PM - 03:00 PM,IB,205,NA,true
+Tuesday,ENG,ENG-60th(67),T,12:00 PM - 1:30 PM,IL,408,MSB,true
+Tuesday,ENG,ENG-60th(67),T,03:00 PM - 04:30 PM,EF,GL-1,NT,true
+Tuesday,ENG,ENG-61st(53),S,03:00 PM - 04:30 PM,EF,GL-1,NT,true
+Tuesday,ENG,ENG-61st(53),S,04:30 PM - 06:00 PM,ILTCS,501,AYM,true
+Tuesday,ENG,ENG-62nd(67),N,09:00 AM - 10:30 AM,ICA,307,FAR,true
+Tuesday,ENG,ENG-62nd(67),N,10:30 AM - 12:00 PM,ICA,307,FAR,true
+Tuesday,ENG,ENG-62nd(67),N,12:00 PM - 1:30 PM,17th & 18th CL,205,SKS,true
+Tuesday,ENG,ENG-63rd(80*),R,03:00 PM - 04:30 PM,IEP,509,AB,true
+Tuesday,ENG,ENG-63rd(80*),R,04:30 PM - 06:00 PM,FB,GL-1,MMA,true
+Wednesday,ENG,ENG-55th(68),T,03:00 PM - 04:30 PM,TT,205,AB,true
+Wednesday,ENG,ENG-55th(68),T,04:30 PM - 06:00 PM,Anthr,GL-1,ANH,true
+Wednesday,ENG,ENG-56th(42),T,09:00 AM - 10:30 AM,CSAP,E-1,SC,true
+Wednesday,ENG,ENG-56th(42),T,10:30 AM - 12:00 PM,ISL,E-2,SNS,true
+Wednesday,ENG,ENG-56th(42),T,12:00 PM - 1:30 PM,20CN,503,SKS,true
+Wednesday,ENG,ENG-57th(48),T,09:00 AM - 10:30 AM,BS,205,SKS,true
+Wednesday,ENG,ENG-57th(48),T,10:30 AM - 12:00 PM,S& M,205,NT,true
+Wednesday,ENG,ENG-58th(59),T,12:00 PM - 1:30 PM,IB,E-2,NA,true
+Wednesday,ENG,ENG-58th(59),T,01:30 PM - 03:00 PM,ERP,205,SC,true
+Wednesday,ENG,ENG-59th(53),T,01:30 PM - 03:00 PM,VP,GL-1,SKS,true
+Wednesday,ENG,ENG-59th(53),T,04:30 PM - 06:00 PM,Anthr,GL-1,ANH,true
+Wednesday,ENG,ENG-60th(67),T,09:00 AM - 10:30 AM,EF,GL-2,NT,true
+Wednesday,ENG,ENG-60th(67),T,12:00 PM - 1:30 PM,ERD,205,NSN,true
+Wednesday,ENG,ENG-60th(67),T,01:30 PM - 03:00 PM,VP,GL-1,SKS,true
+Wednesday,ENG,ENG-61st(53),S,09:00 AM - 10:30 AM,EF,GL-2,NT,true
+Wednesday,ENG,ENG-61st(53),S,12:00 PM - 1:30 PM,ILTCS,506,AYM,true
+Wednesday,ENG,ENG-62nd(67),N,12:00 PM - 1:30 PM,EAP,507,SC,true
+Wednesday,ENG,ENG-62nd(67),N,01:30 PM - 03:00 PM,IB,508,TA,true
+Thursday,ENG,ENG-55th(68),T,03:00 PM - 04:30 PM,OL,205,NT,true
+Thursday,ENG,ENG-55th(68),T,04:30 PM - 06:00 PM,PL,205,SC,true
+Thursday,ENG,ENG-56th(42),T,12:00 PM - 1:30 PM,ISL,205,SNS,true
+Thursday,ENG,ENG-56th(42),T,01:30 PM - 03:00 PM,20CN,509,SKS,true
+Thursday,ENG,ENG-56th(42),T,03:00 PM - 04:30 PM,IR,GL-2,ANH,true
+Thursday,ENG,ENG-57th(48),T,09:00 AM - 10:30 AM,S& M,205,NT,true
+Thursday,ENG,ENG-57th(48),T,10:30 AM - 12:00 PM,BS,205,SKS,true
+Thursday,ENG,ENG-58th(59),T,01:30 PM - 03:00 PM,ERP,205,SC,true
+Thursday,ENG,ENG-58th(59),T,03:00 PM - 04:30 PM,IR,GL-2,ANH,true
+Thursday,ENG,ENG-63rd(80*),R,01:30 PM - 03:00 PM,HELit.,GL-2,NSN,true
+Thursday,ENG,ENG-63rd(80*),R,03:00 PM - 04:30 PM,FB,509,MMA,true
+Sunday,LAW,LAW-52(40),-,01:30 PM - 03:00 PM,MOCK,E-2,FI,true
+Sunday,LAW,LAW-52(40),-,03:00 PM - 04:30 PM,DARFT,E-6,MS,true
+Sunday,LAW,LAW-54(72),-,10:30 AM - 12:00 PM,FISCAL- II,402,MSF,true
+Sunday,LAW,LAW-54(72),-,12:00 PM - 1:30 PM,CRIMINO,402,GSH,true
+Sunday,LAW,LAW-55(65),-,10:30 AM - 12:00 PM,EVI-I,508,MSB,true
+Sunday,LAW,LAW-55(65),-,12:00 PM - 1:30 PM,CPC-II,502,MA,true
+Sunday,LAW,LAW-55(65),-,01:30 PM - 03:00 PM,FISCAL-I,508,MSF,true
+Sunday,LAW,LAW-56(50),-,10:30 AM - 12:00 PM,COMPANY,E-5,TM,true
+Sunday,LAW,LAW-56(50),-,12:00 PM - 1:30 PM,CCL,E-5,MZA,true
+Sunday,LAW,LAW-57(45),-,03:00 PM - 04:30 PM,FE,401,CMA,true
+Sunday,LAW,LAW-57(45),-,04:30 PM - 06:00 PM,EQUITY,401,FI,true
+Sunday,LAW,LAW-58(45),-,09:00 AM - 10:30 AM,STAT,E-6,RAR,true
+Sunday,LAW,LAW-58(45),-,10:30 AM - 12:00 PM,HLRL,E-1,FI,true
+Sunday,LAW,LAW-59(45),-,01:30 PM - 03:00 PM,G&P,505,MSB,true
+Sunday,LAW,LAW-59(45),-,03:00 PM - 04:30 PM,BC,E-1,TM,true
+Sunday,LAW,LAW-59(45),-,04:30 PM - 06:00 PM,CNTRCT,E-1,MA,true
+Sunday,LAW,LAW-60(50),-,09:00 AM - 10:30 AM,BS,401,MSF,true
+Sunday,LAW,LAW-60(50),-,10:30 AM - 12:00 PM,ML,401,MS,true
+Monday,LAW,LAW-53(47),-,09:00 AM - 10:30 AM,IEL,505,GSH,true
+Monday,LAW,LAW-53(47),-,10:30 AM - 12:00 PM,ADLG,401,MS,true
+Monday,LAW,LAW-53(47),-,12:00 PM - 1:30 PM,ILS,401,MSB,true
+Monday,LAW,LAW-54(72),-,03:00 PM - 04:30 PM,CRIMINO,402,GSH,true
+Monday,LAW,LAW-54(72),-,04:30 PM - 06:00 PM,FISCAL- II,507,MSF,true
+Monday,LAW,LAW-57(45),-,09:00 AM - 10:30 AM,FE,E-5,CMA,true
+Monday,LAW,LAW-57(45),-,10:30 AM - 12:00 PM,CONST-II,E-4,MA,true
+Monday,LAW,LAW-59(45),-,09:00 AM - 10:30 AM,HEB,503,MS,true
+Monday,LAW,LAW-59(45),-,12:00 PM - 1:30 PM,CNTRCT,E-5,MA,true
+Monday,LAW,LAW-61(50),-,09:00 AM - 10:30 AM,JUR,401,FI,true
+Monday,LAW,LAW-61(50),-,10:30 AM - 12:00 PM,LSB,503,MSB,true
+Monday,LAW,LAW-61(50),-,01:30 PM - 03:00 PM,FB,402,MMA,true
+Tuesday,LAW,LAW-52(40),-,01:30 PM - 03:00 PM,MOCK,E-6,FI,true
+Tuesday,LAW,LAW-52(40),-,03:00 PM - 04:30 PM,IHRL,E-6,MZA,true
+Tuesday,LAW,LAW-56(50),-,09:00 AM - 10:30 AM,CPC-1,401,MA,true
+Tuesday,LAW,LAW-56(50),-,10:30 AM - 12:00 PM,CRIMES-1,501,SAR,true
+Tuesday,LAW,LAW-56(50),-,12:00 PM - 1:30 PM,COMPANY,E-5,TM,true
+Tuesday,LAW,LAW-57(45),-,09:00 AM - 10:30 AM,MRCNTL,E-1,TM,true
+Tuesday,LAW,LAW-57(45),-,10:30 AM - 12:00 PM,CONST-II,401,MA,true
+Tuesday,LAW,LAW-58(45),-,12:00 PM - 1:30 PM,HLRL,501,FI,true
+Tuesday,LAW,LAW-58(45),-,01:30 PM - 03:00 PM,CONST-I,401,MA,true
+Tuesday,LAW,LAW-59(45),-,01:30 PM - 03:00 PM,HEB,507,MS,true
+Tuesday,LAW,LAW-60(50),-,12:00 PM - 1:30 PM,ENG-II,401,NSN,true
+Tuesday,LAW,LAW-60(50),-,03:00 PM - 04:30 PM,ICA,307,RAR,true
+Tuesday,LAW,LAW-60(50),-,04:30 PM - 06:00 PM,ICA,307,RAR,true
+Tuesday,LAW,LAW-61(50),-,01:30 PM - 03:00 PM,EL-I,509,NSN,true
+Wednesday,LAW,LAW-52(40),-,09:00 AM - 10:30 AM,IHRL,401,MZA,true
+Wednesday,LAW,LAW-52(40),-,12:00 PM - 1:30 PM,DARFT,401,MS,true
+Wednesday,LAW,LAW-53(47),-,10:30 AM - 12:00 PM,CRPC-II,401,SAR,true
+Wednesday,LAW,LAW-53(47),-,12:00 PM - 1:30 PM,ILS,E-5,MSB,true
+Wednesday,LAW,LAW-53(47),-,01:30 PM - 03:00 PM,IEL,E-5,GSH,true
+Wednesday,LAW,LAW-54(72),-,09:00 AM - 10:30 AM,EVI-II,402,MSB,true
+Wednesday,LAW,LAW-54(72),-,10:30 AM - 12:00 PM,TP,GL-2,MS,true
+Wednesday,LAW,LAW-55(65),-,09:00 AM - 10:30 AM,FISCAL-I,508,MSF,true
+Wednesday,LAW,LAW-55(65),-,10:30 AM - 12:00 PM,TP,GL-2,MS,true
+Wednesday,LAW,LAW-55(65),-,01:30 PM - 03:00 PM,EVI-I,401,MSB,true
+Wednesday,LAW,LAW-57(45),-,10:30 AM - 12:00 PM,MRCNTL,E-5,TM,true
+Wednesday,LAW,LAW-57(45),-,12:00 PM - 1:30 PM,EQUITY,E-6,FI,true
+Wednesday,LAW,LAW-58(45),-,03:00 PM - 04:30 PM,TORT,E-3,FI,true
+Wednesday,LAW,LAW-58(45),-,04:30 PM - 06:00 PM,CONST-I,E-3,MA,true
+Wednesday,LAW,LAW-60(50),-,01:30 PM - 03:00 PM,BS,408,MSF,true
+Wednesday,LAW,LAW-60(50),-,03:00 PM - 04:30 PM,ML,401,MS,true
+Wednesday,LAW,LAW-60(50),-,04:30 PM - 06:00 PM,ENG-II,401,NSN,true
+Wednesday,LAW,LAW-61(50),-,09:00 AM - 10:30 AM,FB,509,MMA,true
+Wednesday,LAW,LAW-61(50),-,10:30 AM - 12:00 PM,JUR,408,FI,true
+Thursday,LAW,LAW-53(47),-,01:30 PM - 03:00 PM,ADLG,401,MS,true
+Thursday,LAW,LAW-53(47),-,03:00 PM - 04:30 PM,CRPC-II,401,SAR,true
+Thursday,LAW,LAW-54(72),-,09:00 AM - 10:30 AM,TP,GL-1,MS,true
+Thursday,LAW,LAW-54(72),-,12:00 PM - 1:30 PM,EVI-II,401,MSB,true
+Thursday,LAW,LAW-55(65),-,09:00 AM - 10:30 AM,TP,GL-1,MS,true
+Thursday,LAW,LAW-55(65),-,10:30 AM - 12:00 PM,CPC-II,402,MA,true
+Thursday,LAW,LAW-56(50),-,12:00 PM - 1:30 PM,CPC-1,505,MA,true
+Thursday,LAW,LAW-56(50),-,01:30 PM - 03:00 PM,CCL,508,MZA,true
+Thursday,LAW,LAW-56(50),-,04:30 PM - 06:00 PM,CRIMES-1,501,SAR,true
+Thursday,LAW,LAW-58(45),-,09:00 AM - 10:30 AM,TORT,E-5,FI,true
+Thursday,LAW,LAW-58(45),-,10:30 AM - 12:00 PM,STAT,E-4,RAR,true
+Thursday,LAW,LAW-59(45),-,12:00 PM - 1:30 PM,BC,E-5,TM,true
+Thursday,LAW,LAW-59(45),-,01:30 PM - 03:00 PM,G&P,402,MSB,true
+Thursday,LAW,LAW-61(50),-,09:00 AM - 10:30 AM,LSB,401,MSB,true
+Thursday,LAW,LAW-61(50),-,10:30 AM - 12:00 PM,EL-I,401,NSN,true
+Sunday,CSE,CSE-58B+I(38),B+I,03:00 PM - 04:30 PM,CG&IP Lab,309,SRC,true
+Sunday,CSE,CSE-58B+I(38),B+I,04:30 PM - 06:00 PM,DSP,408,SAS,true
+Sunday,CSE,CSE-58C+G(40),C+G,09:00 AM - 10:30 AM,CG&IP,E-2,SRC,true
+Sunday,CSE,CSE-58C+G(40),C+G,12:00 PM - 1:30 PM,DSP Lab,309,SAS,true
+Sunday,CSE,CSE-58C+G(40),C+G,01:30 PM - 03:00 PM,DSP Lab,309,SAS,true
+Sunday,CSE,CSE-58D+H(35),D+H,09:00 AM - 10:30 AM,DSP,508,IMA,true
+Sunday,CSE,CSE-58D+H(35),D+H,12:00 PM - 1:30 PM,CG&IP Lab,307,AWS,true
+Sunday,CSE,CSE-58E+F(50),E+F,10:30 AM - 12:00 PM,CG&IP Lab,405,INC,true
+Sunday,CSE,CSE-58E+F(50),E+F,12:00 PM - 1:30 PM,DSP,508,IMA,true
+Sunday,CSE,CSE-59A+D(54),A+D,12:00 PM - 1:30 PM,CN Lab,310,AAB,true
+Sunday,CSE,CSE-59A+D(54),A+D,01:30 PM - 03:00 PM,CN Lab,310,AAB,true
+Sunday,CSE,CSE-59C+H(55),C+H,01:30 PM - 03:00 PM,BIC Lab,307,NZR,true
+Sunday,CSE,CSE-59C+H(55),C+H,03:00 PM - 04:30 PM,CC,508,MBL,true
+Sunday,CSE,CSE-59C+H(55),C+H,04:30 PM - 06:00 PM,CN,508,FRS,true
+Sunday,CSE,CSE-59E+F(55),E+F,09:00 AM - 10:30 AM,CC,509,AUM,true
+Sunday,CSE,CSE-59E+F(55),E+F,12:00 PM - 1:30 PM,CN,507,FRS,true
+Sunday,CSE,CSE-59E+F(55),E+F,01:30 PM - 03:00 PM,BIC,507,MDP,true
+Sunday,CSE,CSE-59I+J(39),I+J,09:00 AM - 10:30 AM,BIC Lab,405,MBL,true
+Sunday,CSE,CSE-59I+J(39),I+J,10:30 AM - 12:00 PM,CC,205,MDP,true
+Sunday,CSE,CSE-59I+J(39),I+J,12:00 PM - 1:30 PM,CN,E-2,MHM,true
+Sunday,CSE,CSE-60A(36),A,01:30 PM - 03:00 PM,AI,509,RFZ,true
+Sunday,CSE,CSE-60A(36),A,04:30 PM - 06:00 PM,Web+Project Lab,309,AWS,true
+Sunday,CSE,CSE-60B(38),B,09:00 AM - 10:30 AM,SE&DP Lab,307,MHM,true
+Sunday,CSE,CSE-60B(38),B,10:30 AM - 12:00 PM,SE&DP Lab,307,MHM,true
+Sunday,CSE,CSE-60B(38),B,01:30 PM - 03:00 PM,AI,509,RFZ,true
+Sunday,CSE,CSE-60C(38),C,09:00 AM - 10:30 AM,SE&DP,507,TJN,true
+Sunday,CSE,CSE-60C(38),C,10:30 AM - 12:00 PM,AI,507,BAH,true
+Sunday,CSE,CSE-60C(38),C,12:00 PM - 1:30 PM,TOC,506,RFZ,true
+Sunday,CSE,CSE-61B(36),B,03:00 PM - 04:30 PM,OS,507,SRR,true
+Sunday,CSE,CSE-61B(36),B,04:30 PM - 06:00 PM,CE,507,WIC,true
+Sunday,CSE,CSE-61C(31),C,03:00 PM - 04:30 PM,OS,507,SRR,true
+Sunday,CSE,CSE-61C(31),C,04:30 PM - 06:00 PM,CE,507,WIC,true
+Sunday,CSE,CSE-61D(33),D,01:30 PM - 03:00 PM,CE,503,WIC,true
+Sunday,CSE,CSE-61E(40),E,12:00 PM - 1:30 PM,OS,509,KBS,true
+Sunday,CSE,CSE-61E(40),E,03:00 PM - 04:30 PM,CE,408,IMA,true
+Sunday,CSE,CSE-61F(29),F,12:00 PM - 1:30 PM,OS,509,KBS,true
+Sunday,CSE,CSE-61F(29),F,03:00 PM - 04:30 PM,CE,408,IMA,true
+Sunday,CSE,CSE-61G(33),G,09:00 AM - 10:30 AM,OS Lab,309,SRR,true
+Sunday,CSE,CSE-61G(33),G,10:30 AM - 12:00 PM,OS Lab,309,SRR,true
+Sunday,CSE,CSE-61G(33),G,01:30 PM - 03:00 PM,CE,503,WIC,true
+Sunday,CSE,CSE-62A(41),A,01:30 PM - 03:00 PM,MP&I,501,BSS,true
+Sunday,CSE,CSE-62A(41),A,03:00 PM - 04:30 PM,DBMS,509,GMN,true
+Sunday,CSE,CSE-62A(41),A,04:30 PM - 06:00 PM,G&VA,505,NZI,true
+Sunday,CSE,CSE-62B(47),B,09:00 AM - 10:30 AM,MP&I Lab,310,BSS,true
+Sunday,CSE,CSE-62B(47),B,10:30 AM - 12:00 PM,MP&I Lab,310,BSS,true
+Sunday,CSE,CSE-62B(47),B,12:00 PM - 1:30 PM,DBMS,E-1,GMN,true
+Sunday,CSE,CSE-62D+E(54),D+E,09:00 AM - 10:30 AM,MP&I Lab,311,AIR,true
+Sunday,CSE,CSE-62D+E(54),D+E,10:30 AM - 12:00 PM,MP&I Lab,311,AIR,true
+Sunday,CSE,CSE-62D+E(54),D+E,01:30 PM - 03:00 PM,DBMS,506,TJN,true
+Sunday,CSE,CSE-63D(38),D,09:00 AM - 10:30 AM,OOP,E-3,BAH,true
+Sunday,CSE,CSE-63D(38),D,10:30 AM - 12:00 PM,BS&P,E-3,RAR,true
+Sunday,CSE,CSE-64A(46),A,03:00 PM - 04:30 PM,AD&A,E-2,RSA,true
+Sunday,CSE,CSE-64A(46),A,04:30 PM - 06:00 PM,DLD,E-2,MAK,true
+Sunday,CSE,CSE-64B(39),B,12:00 PM - 1:30 PM,AD&A,205,RSA,true
+Sunday,CSE,CSE-64B(39),B,03:00 PM - 04:30 PM,DLD,505,AAR,true
+Sunday,CSE,CSE-64C(44),C,01:30 PM - 03:00 PM,DLD,205,AAR,true
+Sunday,CSE,CSE-64C(44),C,03:00 PM - 04:30 PM,AD&A Lab,307,AJMJ,true
+Sunday,CSE,CSE-64C(44),C,04:30 PM - 06:00 PM,AD&A Lab,307,AJMJ,true
+Sunday,CSE,CSE-65A(47),A,01:30 PM - 03:00 PM,DS,401,KBS,true
+Sunday,CSE,CSE-65A(47),A,03:00 PM - 04:30 PM,BS&EC,502,FAM,true
+Sunday,CSE,CSE-65A(47),A,04:30 PM - 06:00 PM,MG&VA,502,RMD,true
+Sunday,CSE,CSE-65B(42),B,12:00 PM - 1:30 PM,DS,E-4,AIA,true
+Sunday,CSE,CSE-65B(42),B,03:00 PM - 04:30 PM,IS,E-5,AH,true
+Sunday,CSE,CSE-65C(54),C,12:00 PM - 1:30 PM,BS&EC,501,ATB,true
+Sunday,CSE,CSE-65C(54),C,01:30 PM - 03:00 PM,IS,GL-1,AR,true
+Sunday,CSE,CSE-65D(32),D,01:30 PM - 03:00 PM,IS,GL-1,AR,true
+Sunday,CSE,CSE-65D(32),D,03:00 PM - 04:30 PM,DS Lab,311,NMA,true
+Sunday,CSE,CSE-65D(32),D,04:30 PM - 06:00 PM,DS Lab,311,NMA,true
+Sunday,CSE,CSE-66A(50),A,01:30 PM - 03:00 PM,IP,E-3,NSR,true
+Sunday,CSE,CSE-66A(50),A,03:00 PM - 04:30 PM,SP,GL-2,BKD,true
+Sunday,CSE,CSE-66A(50),A,04:30 PM - 06:00 PM,MM&CV,E-5,AMR,true
+Sunday,CSE,CSE-66B(50),B,12:00 PM - 1:30 PM,SP Lab,311,BKD,true
+Sunday,CSE,CSE-66B(50),B,01:30 PM - 03:00 PM,SP Lab,311,BKD,true
+Sunday,CSE,CSE-66C(50),C,10:30 AM - 12:00 PM,SP,408,AJMJ,true
+Sunday,CSE,CSE-66C(50),C,12:00 PM - 1:30 PM,IP,GL-2,NSR,true
+Sunday,CSE,CSE-66D(50),D,12:00 PM - 1:30 PM,IP,GL-2,NSR,true
+Sunday,CSE,CSE-66D(50),D,01:30 PM - 03:00 PM,MM&CV,408,AMR,true
+Sunday,CSE,CSE-66D(50),D,03:00 PM - 04:30 PM,SP Lab,310,AIA,true
+Sunday,CSE,CSE-66D(50),D,04:30 PM - 06:00 PM,SP Lab,310,AIA,true
+Sunday,CSE,CSE-67A(50),A,01:30 PM - 03:00 PM,PHY,GL-2,CMW,true
+Sunday,CSE,CSE-67A(50),A,03:00 PM - 04:30 PM,D&IC,E-4,RMD,true
+Sunday,CSE,CSE-67B(50),B,12:00 PM - 1:30 PM,DM,505,FAR,true
+Sunday,CSE,CSE-67B(50),B,01:30 PM - 03:00 PM,PHY,GL-2,CMW,true
+Sunday,CSE,CSE-67B(50),B,04:30 PM - 06:00 PM,D&IC,E-3,FAR,true
+Monday,CSE,CSE-58A(42),A,09:00 AM - 10:30 AM,DSP Lab,311,SAS,true
+Monday,CSE,CSE-58A(42),A,10:30 AM - 12:00 PM,DSP Lab,311,SAS,true
+Monday,CSE,CSE-58A(42),A,01:30 PM - 03:00 PM,CG&IP,E-2,AWS,true
+Monday,CSE,CSE-58D+H(35),D+H,01:30 PM - 03:00 PM,DSP,403,IMA,true
+Monday,CSE,CSE-58D+H(35),D+H,03:00 PM - 04:30 PM,CG&IP,403,AWS,true
+Monday,CSE,CSE-58E+F(50),E+F,12:00 PM - 1:30 PM,CG&IP,503,INC,true
+Monday,CSE,CSE-58E+F(50),E+F,03:00 PM - 04:30 PM,DSP Lab,309,IMA,true
+Monday,CSE,CSE-58E+F(50),E+F,04:30 PM - 06:00 PM,DSP Lab,309,IMA,true
+Monday,CSE,CSE-59A+D(54),A+D,01:30 PM - 03:00 PM,CN,502,AAB,true
+Monday,CSE,CSE-59A+D(54),A+D,03:00 PM - 04:30 PM,BIC,508,NZR,true
+Monday,CSE,CSE-59A+D(54),A+D,04:30 PM - 06:00 PM,CC,502,MBL,true
+Monday,CSE,CSE-59B+G(55),B+G,09:00 AM - 10:30 AM,CC Lab,309,AUM,true
+Monday,CSE,CSE-59B+G(55),B+G,10:30 AM - 12:00 PM,BIC,408,MDP,true
+Monday,CSE,CSE-59C+H(55),C+H,12:00 PM - 1:30 PM,BIC,501,NZR,true
+Monday,CSE,CSE-59C+H(55),C+H,01:30 PM - 03:00 PM,CC Lab,309,MBL,true
+Monday,CSE,CSE-59E+F(55),E+F,09:00 AM - 10:30 AM,BIC,408,MDP,true
+Monday,CSE,CSE-59E+F(55),E+F,10:30 AM - 12:00 PM,CC Lab,309,AUM,true
+Monday,CSE,CSE-60A(36),A,01:30 PM - 03:00 PM,TOC,509,RFZ,true
+Monday,CSE,CSE-60A(36),A,03:00 PM - 04:30 PM,SE&DP Lab,310,MHM,true
+Monday,CSE,CSE-60A(36),A,04:30 PM - 06:00 PM,SE&DP Lab,310,MHM,true
+Monday,CSE,CSE-60B(38),B,01:30 PM - 03:00 PM,TOC,509,RFZ,true
+Monday,CSE,CSE-60B(38),B,03:00 PM - 04:30 PM,AI Lab,307,RFZ,true
+Monday,CSE,CSE-60B(38),B,04:30 PM - 06:00 PM,AI Lab,307,RFZ,true
+Monday,CSE,CSE-60C(38),C,10:30 AM - 12:00 PM,SE&DP,506,TJN,true
+Monday,CSE,CSE-60C(38),C,12:00 PM - 1:30 PM,Web+Project Lab,309,GMN,true
+Monday,CSE,CSE-60D+E+F+G(56),D+E+F+G,01:30 PM - 03:00 PM,AI,503,BAH,true
+Monday,CSE,CSE-60D+E+F+G(56),D+E+F+G,04:30 PM - 06:00 PM,SE&DP,503,TJN,true
+Monday,CSE,CSE-61A(42),A,01:30 PM - 03:00 PM,CE,401,MHM,true
+Monday,CSE,CSE-61A(42),A,03:00 PM - 04:30 PM,OS,E-1,BSS,true
+Monday,CSE,CSE-61A(42),A,04:30 PM - 06:00 PM,BC,GL-1,KA,true
+Monday,CSE,CSE-61B(36),B,03:00 PM - 04:30 PM,CE,501,WIC,true
+Monday,CSE,CSE-61B(36),B,04:30 PM - 06:00 PM,BC,GL-1,KA,true
+Monday,CSE,CSE-61C(31),C,12:00 PM - 1:30 PM,OS Lab,405,SRR,true
+Monday,CSE,CSE-61C(31),C,01:30 PM - 03:00 PM,OS Lab,405,SRR,true
+Monday,CSE,CSE-61C(31),C,03:00 PM - 04:30 PM,CE,501,WIC,true
+Monday,CSE,CSE-61C(31),C,04:30 PM - 06:00 PM,BC,GL-1,KA,true
+Monday,CSE,CSE-61D(33),D,01:30 PM - 03:00 PM,BC,GL-1,RH,true
+Monday,CSE,CSE-61D(33),D,04:30 PM - 06:00 PM,OS,508,SRR,true
+Monday,CSE,CSE-61E(40),E,01:30 PM - 03:00 PM,BC,GL-1,RH,true
+Monday,CSE,CSE-61F(29),F,01:30 PM - 03:00 PM,BC,GL-1,RH,true
+Monday,CSE,CSE-61G(33),G,01:30 PM - 03:00 PM,BC,GL-1,RH,true
+Monday,CSE,CSE-61G(33),G,04:30 PM - 06:00 PM,OS,508,SRR,true
+Monday,CSE,CSE-62A(41),A,12:00 PM - 1:30 PM,MP&I,205,BSS,true
+Monday,CSE,CSE-62A(41),A,03:00 PM - 04:30 PM,G&VA,E-4,NZI,true
+Monday,CSE,CSE-62A(41),A,04:30 PM - 06:00 PM,DBMS,501,GMN,true
+Monday,CSE,CSE-62B(47),B,12:00 PM - 1:30 PM,CP Lab,307,AIA,true
+Monday,CSE,CSE-62B(47),B,01:30 PM - 03:00 PM,CP Lab,307,AIA,true
+Monday,CSE,CSE-62B(47),B,04:30 PM - 06:00 PM,MP&I,505,BSS,true
+Monday,CSE,CSE-62C(42),C,03:00 PM - 04:30 PM,DBMS Lab,311,SRC,true
+Monday,CSE,CSE-62C(42),C,04:30 PM - 06:00 PM,DBMS Lab,311,SRC,true
+Monday,CSE,CSE-62D+E(54),D+E,12:00 PM - 1:30 PM,G&VA,402,NZI,true
+Monday,CSE,CSE-62D+E(54),D+E,03:00 PM - 04:30 PM,DBMS,506,TJN,true
+Monday,CSE,CSE-62D+E(54),D+E,04:30 PM - 06:00 PM,MP&I,506,AIR,true
+Monday,CSE,CSE-63A(33),A,12:00 PM - 1:30 PM,COA,GL-2,MMH,true
+Monday,CSE,CSE-63B(51),B,10:30 AM - 12:00 PM,IM&FA,502,RH,true
+Monday,CSE,CSE-63B(51),B,12:00 PM - 1:30 PM,COA,GL-2,MMH,true
+Monday,CSE,CSE-63C(43),C,09:00 AM - 10:30 AM,OOP Lab,310,INC,true
+Monday,CSE,CSE-63C(43),C,10:30 AM - 12:00 PM,OOP Lab,310,INC,true
+Monday,CSE,CSE-63C(43),C,12:00 PM - 1:30 PM,COA,GL-2,MMH,true
+Monday,CSE,CSE-63D(38),D,09:00 AM - 10:30 AM,OOP,402,BAH,true
+Monday,CSE,CSE-63D(38),D,10:30 AM - 12:00 PM,BS&P,402,RAR,true
+Monday,CSE,CSE-64A(46),A,03:00 PM - 04:30 PM,DLD,502,MAK,true
+Monday,CSE,CSE-64A(46),A,04:30 PM - 06:00 PM,EE&CL,GL-2,TM,true
+Monday,CSE,CSE-64B(39),B,12:00 PM - 1:30 PM,AD&A Lab,310,RSA,true
+Monday,CSE,CSE-64B(39),B,01:30 PM - 03:00 PM,AD&A Lab,310,RSA,true
+Monday,CSE,CSE-64B(39),B,03:00 PM - 04:30 PM,DLD,E-6,AAR,true
+Monday,CSE,CSE-64B(39),B,04:30 PM - 06:00 PM,EE&CL,GL-2,TM,true
+Monday,CSE,CSE-64C(44),C,12:00 PM - 1:30 PM,DLD Lab,108,AAR,true
+Monday,CSE,CSE-64C(44),C,01:30 PM - 03:00 PM,DLD Lab,108,AAR,true
+Monday,CSE,CSE-64C(44),C,03:00 PM - 04:30 PM,AD&A,505,AJMJ,true
+Monday,CSE,CSE-64C(44),C,04:30 PM - 06:00 PM,EE&CL,GL-2,TM,true
+Monday,CSE,CSE-65A(47),A,12:00 PM - 1:30 PM,IS,E-4,SAL,true
+Monday,CSE,CSE-65A(47),A,01:30 PM - 03:00 PM,BS&EC,408,FAM,true
+Monday,CSE,CSE-65A(47),A,03:00 PM - 04:30 PM,DS,503,KBS,true
+Monday,CSE,CSE-65A(47),A,04:30 PM - 06:00 PM,MG&VA,E-5,RMD,true
+Monday,CSE,CSE-65B(42),B,12:00 PM - 1:30 PM,BS&EC,E-3,ATB,true
+Monday,CSE,CSE-65B(42),B,01:30 PM - 03:00 PM,IS,E-3,AH,true
+Monday,CSE,CSE-65C(54),C,09:00 AM - 10:30 AM,BS&EC,508,ATB,true
+Monday,CSE,CSE-65C(54),C,12:00 PM - 1:30 PM,DS Lab,311,NMA,true
+Monday,CSE,CSE-65C(54),C,01:30 PM - 03:00 PM,DS Lab,311,NMA,true
+Monday,CSE,CSE-65D(32),D,01:30 PM - 03:00 PM,BS&EC,504,ATB,true
+Monday,CSE,CSE-65D(32),D,03:00 PM - 04:30 PM,MG&VA,109,RMD,true
+Monday,CSE,CSE-66A(50),A,09:00 AM - 10:30 AM,SP Lab,307,BKD,true
+Monday,CSE,CSE-66A(50),A,10:30 AM - 12:00 PM,SP Lab,307,BKD,true
+Monday,CSE,CSE-66A(50),A,01:30 PM - 03:00 PM,IP,505,NSR,true
+Monday,CSE,CSE-66B(50),B,01:30 PM - 03:00 PM,MM&CV,507,AMR,true
+Monday,CSE,CSE-66B(50),B,03:00 PM - 04:30 PM,SP,509,BKD,true
+Monday,CSE,CSE-66B(50),B,04:30 PM - 06:00 PM,IP,509,NSR,true
+Monday,CSE,CSE-66C(50),C,10:30 AM - 12:00 PM,SP,508,AJMJ,true
+Monday,CSE,CSE-66C(50),C,12:00 PM - 1:30 PM,MM&CV,509,AMR,true
+Monday,CSE,CSE-66C(50),C,01:30 PM - 03:00 PM,BS,GL-2,SAL,true
+Monday,CSE,CSE-66D(50),D,01:30 PM - 03:00 PM,BS,GL-2,SAL,true
+Monday,CSE,CSE-66D(50),D,03:00 PM - 04:30 PM,SP,401,AIA,true
+Monday,CSE,CSE-67A(50),A,12:00 PM - 1:30 PM,ENG,GL-1,AYM,true
+Monday,CSE,CSE-67A(50),A,03:00 PM - 04:30 PM,DM,408,FAR,true
+Monday,CSE,CSE-67B(50),B,10:30 AM - 12:00 PM,D&IC,509,FAR,true
+Monday,CSE,CSE-67B(50),B,12:00 PM - 1:30 PM,ENG,GL-1,AYM,true
+Tuesday,Events,WEB Programming,-,09:00 AM - 10:30 AM,Web Special,405,AJMJ,true
+Tuesday,Events,WEB Programming,-,10:30 AM - 12:00 PM,Web Special,405,AJMJ,true
+Tuesday,CSE,CSE-58A(42),A,03:00 PM - 04:30 PM,CG&IP Lab,309,AWS,true
+Tuesday,CSE,CSE-58A(42),A,04:30 PM - 06:00 PM,DSP,E-3,SAS,true
+Tuesday,CSE,CSE-58C+G(40),C+G,03:00 PM - 04:30 PM,DSP,E-4,SAS,true
+Tuesday,CSE,CSE-58C+G(40),C+G,04:30 PM - 06:00 PM,CG&IP Lab,309,SRC,true
+Tuesday,CSE,CSE-58E+F(50),E+F,09:00 AM - 10:30 AM,CG&IP,508,INC,true
+Tuesday,CSE,CSE-58E+F(50),E+F,10:30 AM - 12:00 PM,DSP,508,IMA,true
+Tuesday,CSE,CSE-59A+D(54),A+D,10:30 AM - 12:00 PM,CC Lab,309,MBL,true
+Tuesday,CSE,CSE-59A+D(54),A+D,12:00 PM - 1:30 PM,BIC Lab,311,NZR,true
+Tuesday,CSE,CSE-59A+D(54),A+D,03:00 PM - 04:30 PM,Project Lab,310,MSI,true
+Tuesday,CSE,CSE-59B+G(55),B+G,12:00 PM - 1:30 PM,CN,502,AAB,true
+Tuesday,CSE,CSE-59B+G(55),B+G,01:30 PM - 03:00 PM,Project Lab,311,MSR,true
+Tuesday,CSE,CSE-59B+G(55),B+G,03:00 PM - 04:30 PM,CC,502,AUM,true
+Tuesday,CSE,CSE-59C+H(55),C+H,01:30 PM - 03:00 PM,CC,503,MBL,true
+Tuesday,CSE,CSE-59C+H(55),C+H,03:00 PM - 04:30 PM,CN Lab,405,FRS,true
+Tuesday,CSE,CSE-59C+H(55),C+H,04:30 PM - 06:00 PM,CN Lab,405,FRS,true
+Tuesday,CSE,CSE-59E+F(55),E+F,09:00 AM - 10:30 AM,BIC Lab,309,MDP,true
+Tuesday,CSE,CSE-59E+F(55),E+F,10:30 AM - 12:00 PM,CC,402,AUM,true
+Tuesday,CSE,CSE-59E+F(55),E+F,01:30 PM - 03:00 PM,CN,E-4,FRS,true
+Tuesday,CSE,CSE-59I+J(39),I+J,09:00 AM - 10:30 AM,CN Lab,310,MHM,true
+Tuesday,CSE,CSE-59I+J(39),I+J,10:30 AM - 12:00 PM,CN Lab,310,MHM,true
+Tuesday,CSE,CSE-60A(36),A,09:00 AM - 10:30 AM,AI Lab,301,RFZ,true
+Tuesday,CSE,CSE-60A(36),A,10:30 AM - 12:00 PM,AI Lab,301,RFZ,true
+Tuesday,CSE,CSE-60A(36),A,12:00 PM - 1:30 PM,TOC,509,RFZ,true
+Tuesday,CSE,CSE-60A(36),A,01:30 PM - 03:00 PM,SE&DP,408,MHM,true
+Tuesday,CSE,CSE-60B(38),B,12:00 PM - 1:30 PM,TOC,509,RFZ,true
+Tuesday,CSE,CSE-60B(38),B,01:30 PM - 03:00 PM,SE&DP,408,MHM,true
+Tuesday,CSE,CSE-60C(38),C,03:00 PM - 04:30 PM,AI Lab,311,BAH,true
+Tuesday,CSE,CSE-60C(38),C,04:30 PM - 06:00 PM,AI Lab,311,BAH,true
+Tuesday,CSE,CSE-60D+E+F+G(56),D+E+F+G,09:00 AM - 10:30 AM,SE&DP Lab,311,TJN,true
+Tuesday,CSE,CSE-60D+E+F+G(56),D+E+F+G,10:30 AM - 12:00 PM,SE&DP Lab,311,TJN,true
+Tuesday,CSE,CSE-60D+E+F+G(56),D+E+F+G,12:00 PM - 1:30 PM,AI,402,BAH,true
+Tuesday,CSE,CSE-61A(42),A,12:00 PM - 1:30 PM,BC,GL-2,KA,true
+Tuesday,CSE,CSE-61A(42),A,01:30 PM - 03:00 PM,OS,508,BSS,true
+Tuesday,CSE,CSE-61B(36),B,12:00 PM - 1:30 PM,BC,GL-2,KA,true
+Tuesday,CSE,CSE-61B(36),B,01:30 PM - 03:00 PM,OS,505,SRR,true
+Tuesday,CSE,CSE-61C(31),C,12:00 PM - 1:30 PM,BC,GL-2,KA,true
+Tuesday,CSE,CSE-61C(31),C,01:30 PM - 03:00 PM,OS,505,SRR,true
+Tuesday,CSE,CSE-61E(40),E,12:00 PM - 1:30 PM,OS Lab,309,KBS,true
+Tuesday,CSE,CSE-61E(40),E,01:30 PM - 03:00 PM,OS Lab,309,KBS,true
+Tuesday,CSE,CSE-62A(41),A,12:00 PM - 1:30 PM,CP Lab,307,AIA,true
+Tuesday,CSE,CSE-62A(41),A,01:30 PM - 03:00 PM,CP Lab,307,AIA,true
+Tuesday,CSE,CSE-62A(41),A,03:00 PM - 04:30 PM,DBMS Lab,301,GMN,true
+Tuesday,CSE,CSE-62A(41),A,04:30 PM - 06:00 PM,DBMS Lab,301,GMN,true
+Tuesday,CSE,CSE-62B(47),B,10:30 AM - 12:00 PM,MP&I,507,BSS,true
+Tuesday,CSE,CSE-62B(47),B,12:00 PM - 1:30 PM,G&VA,507,NZI,true
+Tuesday,CSE,CSE-62B(47),B,01:30 PM - 03:00 PM,DBMS,506,GMN,true
+Tuesday,CSE,CSE-62C(42),C,09:00 AM - 10:30 AM,G&VA,507,NZI,true
+Tuesday,CSE,CSE-62C(42),C,10:30 AM - 12:00 PM,DBMS,505,SRC,true
+Tuesday,CSE,CSE-62C(42),C,12:00 PM - 1:30 PM,MP&I Lab,310,AAR,true
+Tuesday,CSE,CSE-62C(42),C,01:30 PM - 03:00 PM,MP&I Lab,310,AAR,true
+Tuesday,CSE,CSE-63A(33),A,09:00 AM - 10:30 AM,OOP,205,AUM,true
+Tuesday,CSE,CSE-63A(33),A,10:30 AM - 12:00 PM,BS&P,504,MMZ,true
+Tuesday,CSE,CSE-63A(33),A,01:30 PM - 03:00 PM,IM&FA,502,TA,true
+Tuesday,CSE,CSE-63B(51),B,09:00 AM - 10:30 AM,BS&P,506,MMZ,true
+Tuesday,CSE,CSE-63B(51),B,10:30 AM - 12:00 PM,IM&FA,506,RH,true
+Tuesday,CSE,CSE-63B(51),B,01:30 PM - 03:00 PM,OOP,501,INC,true
+Tuesday,CSE,CSE-63C(43),C,12:00 PM - 1:30 PM,OOP,505,INC,true
+Tuesday,CSE,CSE-63C(43),C,01:30 PM - 03:00 PM,IM&FA,E-2,RH,true
+Tuesday,CSE,CSE-63D(38),D,10:30 AM - 12:00 PM,COA,403,NMA,true
+Tuesday,CSE,CSE-63D(38),D,01:30 PM - 03:00 PM,IM&FA,502,TA,true
+Tuesday,CSE,CSE-64A(46),A,10:30 AM - 12:00 PM,AD&A,408,RSA,true
+Tuesday,CSE,CSE-64A(46),A,12:00 PM - 1:30 PM,EE,GL-1,CMA,true
+Tuesday,CSE,CSE-64B(39),B,09:00 AM - 10:30 AM,AD&A,402,RSA,true
+Tuesday,CSE,CSE-64B(39),B,12:00 PM - 1:30 PM,EE,GL-1,CMA,true
+Tuesday,CSE,CSE-64C(44),C,10:30 AM - 12:00 PM,DLD,E-1,AAR,true
+Tuesday,CSE,CSE-64C(44),C,12:00 PM - 1:30 PM,EE,GL-1,CMA,true
+Tuesday,CSE,CSE-64C(44),C,01:30 PM - 03:00 PM,AD&A,402,AJMJ,true
+Tuesday,CSE,CSE-65A(47),A,09:00 AM - 10:30 AM,BS&EC Lab,109,FAM,true
+Tuesday,CSE,CSE-65A(47),A,10:30 AM - 12:00 PM,BS&EC Lab,109,FAM,true
+Tuesday,CSE,CSE-65B(42),B,12:00 PM - 1:30 PM,BS&EC Lab,108,ATB,true
+Tuesday,CSE,CSE-65B(42),B,01:30 PM - 03:00 PM,BS&EC Lab,108,ATB,true
+Tuesday,CSE,CSE-65B(42),B,03:00 PM - 04:30 PM,MG&VA,E-3,RMD,true
+Tuesday,CSE,CSE-65C(54),C,09:00 AM - 10:30 AM,DS,502,NMA,true
+Tuesday,CSE,CSE-65C(54),C,10:30 AM - 12:00 PM,IS,GL-2,AR,true
+Tuesday,CSE,CSE-65D(32),D,09:00 AM - 10:30 AM,BS&EC,408,ATB,true
+Tuesday,CSE,CSE-65D(32),D,10:30 AM - 12:00 PM,IS,GL-2,AR,true
+Tuesday,CSE,CSE-66A(50),A,09:00 AM - 10:30 AM,BS,GL-1,SAL,true
+Tuesday,CSE,CSE-66A(50),A,10:30 AM - 12:00 PM,MM&CV,E-5,AMR,true
+Tuesday,CSE,CSE-66B(50),B,09:00 AM - 10:30 AM,BS,GL-1,SAL,true
+Tuesday,CSE,CSE-66B(50),B,10:30 AM - 12:00 PM,SP,E-4,BKD,true
+Tuesday,CSE,CSE-66C(50),C,10:30 AM - 12:00 PM,BS,GL-1,SAL,true
+Tuesday,CSE,CSE-66C(50),C,01:30 PM - 03:00 PM,IP,GL-2,NSR,true
+Tuesday,CSE,CSE-66D(50),D,09:00 AM - 10:30 AM,MM&CV,505,AMR,true
+Tuesday,CSE,CSE-66D(50),D,10:30 AM - 12:00 PM,BS,GL-1,SAL,true
+Tuesday,CSE,CSE-66D(50),D,01:30 PM - 03:00 PM,IP,GL-2,NSR,true
+Tuesday,CSE,CSE-67B(50),B,12:00 PM - 1:30 PM,DM,506,FAR,true
+Wednesday,Events,ACM,-,03:00 PM - 04:30 PM,ACM,307,BKD,true
+Wednesday,Events,ACM,-,04:30 PM - 06:00 PM,ACM,307,BKD,true
+Wednesday,CSE,CSE-58B+I(38),B+I,01:30 PM - 03:00 PM,CG&IP,506,SRC,true
+Wednesday,CSE,CSE-58B+I(38),B+I,03:00 PM - 04:30 PM,DSP Lab,405,SAS,true
+Wednesday,CSE,CSE-58B+I(38),B+I,04:30 PM - 06:00 PM,DSP Lab,405,SAS,true
+Wednesday,CSE,CSE-59A+D(54),A+D,09:00 AM - 10:30 AM,CN,E-4,AAB,true
+Wednesday,CSE,CSE-59A+D(54),A+D,10:30 AM - 12:00 PM,CC,E-3,MBL,true
+Wednesday,CSE,CSE-59A+D(54),A+D,12:00 PM - 1:30 PM,BIC,509,NZR,true
+Wednesday,CSE,CSE-59B+G(55),B+G,09:00 AM - 10:30 AM,BIC,E-3,MDP,true
+Wednesday,CSE,CSE-59B+G(55),B+G,12:00 PM - 1:30 PM,CN Lab,309,AAB,true
+Wednesday,CSE,CSE-59B+G(55),B+G,01:30 PM - 03:00 PM,CN Lab,309,AAB,true
+Wednesday,CSE,CSE-59C+H(55),C+H,09:00 AM - 10:30 AM,BIC,507,NZR,true
+Wednesday,CSE,CSE-59C+H(55),C+H,10:30 AM - 12:00 PM,CN,509,FRS,true
+Wednesday,CSE,CSE-59C+H(55),C+H,12:00 PM - 1:30 PM,Project Lab,307,MSI,true
+Wednesday,CSE,CSE-59I+J(39),I+J,09:00 AM - 10:30 AM,BIC,E-6,MBL,true
+Wednesday,CSE,CSE-59I+J(39),I+J,12:00 PM - 1:30 PM,CC Lab,311,MDP,true
+Wednesday,CSE,CSE-59I+J(39),I+J,01:30 PM - 03:00 PM,Project Lab,311,MSI,true
+Wednesday,CSE,CSE-60A(36),A,03:00 PM - 04:30 PM,SE&DP,402,MHM,true
+Wednesday,CSE,CSE-60A(36),A,04:30 PM - 06:00 PM,AI,402,RFZ,true
+Wednesday,CSE,CSE-60B(38),B,01:30 PM - 03:00 PM,Web+Project Lab,307,AWS,true
+Wednesday,CSE,CSE-60B(38),B,03:00 PM - 04:30 PM,SE&DP,402,MHM,true
+Wednesday,CSE,CSE-60B(38),B,04:30 PM - 06:00 PM,AI,402,RFZ,true
+Wednesday,CSE,CSE-60D+E+F+G(56),D+E+F+G,09:00 AM - 10:30 AM,AI Lab,311,BAH,true
+Wednesday,CSE,CSE-60D+E+F+G(56),D+E+F+G,10:30 AM - 12:00 PM,AI Lab,311,BAH,true
+Wednesday,CSE,CSE-60D+E+F+G(56),D+E+F+G,12:00 PM - 1:30 PM,TOC,501,RFZ,true
+Wednesday,CSE,CSE-60D+E+F+G(56),D+E+F+G,01:30 PM - 03:00 PM,SE&DP,507,TJN,true
+Wednesday,CSE,CSE-61A(42),A,10:30 AM - 12:00 PM,CE,501,MHM,true
+Wednesday,CSE,CSE-61A(42),A,12:00 PM - 1:30 PM,OS Lab,405,BSS,true
+Wednesday,CSE,CSE-61A(42),A,01:30 PM - 03:00 PM,OS Lab,405,BSS,true
+Wednesday,CSE,CSE-61D(33),D,09:00 AM - 10:30 AM,OS Lab,309,SRR,true
+Wednesday,CSE,CSE-61D(33),D,10:30 AM - 12:00 PM,OS Lab,309,SRR,true
+Wednesday,CSE,CSE-61D(33),D,12:00 PM - 1:30 PM,CE,505,WIC,true
+Wednesday,CSE,CSE-61F(29),F,03:00 PM - 04:30 PM,OS Lab,309,KBS,true
+Wednesday,CSE,CSE-61F(29),F,04:30 PM - 06:00 PM,OS Lab,309,KBS,true
+Wednesday,CSE,CSE-61G(33),G,12:00 PM - 1:30 PM,CE,505,WIC,true
+Wednesday,CSE,CSE-62B(47),B,09:00 AM - 10:30 AM,DBMS Lab,307,GMN,true
+Wednesday,CSE,CSE-62B(47),B,10:30 AM - 12:00 PM,DBMS Lab,307,GMN,true
+Wednesday,CSE,CSE-62B(47),B,12:00 PM - 1:30 PM,G&VA,502,NZI,true
+Wednesday,CSE,CSE-62C(42),C,09:00 AM - 10:30 AM,CP Lab,405,NMA,true
+Wednesday,CSE,CSE-62C(42),C,10:30 AM - 12:00 PM,CP Lab,405,NMA,true
+Wednesday,CSE,CSE-62C(42),C,01:30 PM - 03:00 PM,MP&I,E-4,AAR,true
+Wednesday,CSE,CSE-62D+E(54),D+E,01:30 PM - 03:00 PM,MP&I,502,AIR,true
+Wednesday,CSE,CSE-62D+E(54),D+E,03:00 PM - 04:30 PM,DBMS Lab,311,TJN,true
+Wednesday,CSE,CSE-62D+E(54),D+E,04:30 PM - 06:00 PM,DBMS Lab,311,TJN,true
+Wednesday,CSE,CSE-63A(33),A,12:00 PM - 1:30 PM,COA,GL-1,MMH,true
+Wednesday,CSE,CSE-63A(33),A,01:30 PM - 03:00 PM,BS&P,403,MMZ,true
+Wednesday,CSE,CSE-63A(33),A,03:00 PM - 04:30 PM,OOP,504,AUM,true
+Wednesday,CSE,CSE-63B(51),B,12:00 PM - 1:30 PM,COA,GL-1,MMH,true
+Wednesday,CSE,CSE-63B(51),B,03:00 PM - 04:30 PM,OOP Lab,310,INC,true
+Wednesday,CSE,CSE-63B(51),B,04:30 PM - 06:00 PM,OOP Lab,310,INC,true
+Wednesday,CSE,CSE-63C(43),C,09:00 AM - 10:30 AM,BS&P,E-2,RAR,true
+Wednesday,CSE,CSE-63C(43),C,12:00 PM - 1:30 PM,COA,GL-1,MMH,true
+Wednesday,CSE,CSE-64A(46),A,09:00 AM - 10:30 AM,DLD Lab,108,MAK,true
+Wednesday,CSE,CSE-64A(46),A,10:30 AM - 12:00 PM,DLD Lab,108,MAK,true
+Wednesday,CSE,CSE-64A(46),A,12:00 PM - 1:30 PM,EE,GL-2,CMA,true
+Wednesday,CSE,CSE-64A(46),A,01:30 PM - 03:00 PM,EE&CL,GL-2,TM,true
+Wednesday,CSE,CSE-64B(39),B,09:00 AM - 10:30 AM,DLD Lab,109,AAR,true
+Wednesday,CSE,CSE-64B(39),B,10:30 AM - 12:00 PM,DLD Lab,109,AAR,true
+Wednesday,CSE,CSE-64B(39),B,12:00 PM - 1:30 PM,EE,GL-2,CMA,true
+Wednesday,CSE,CSE-64B(39),B,01:30 PM - 03:00 PM,EE&CL,GL-2,TM,true
+Wednesday,CSE,CSE-64C(44),C,12:00 PM - 1:30 PM,EE,GL-2,CMA,true
+Wednesday,CSE,CSE-64C(44),C,01:30 PM - 03:00 PM,EE&CL,GL-2,TM,true
+Wednesday,CSE,CSE-65B(42),B,10:30 AM - 12:00 PM,BS&EC,507,ATB,true
+Wednesday,CSE,CSE-65B(42),B,12:00 PM - 1:30 PM,DS Lab,310,AIA,true
+Wednesday,CSE,CSE-65B(42),B,01:30 PM - 03:00 PM,DS Lab,310,AIA,true
+Wednesday,CSE,CSE-65C(54),C,12:00 PM - 1:30 PM,BS&EC Lab,108,MSS,true
+Wednesday,CSE,CSE-65C(54),C,01:30 PM - 03:00 PM,BS&EC Lab,108,MSS,true
+Wednesday,CSE,CSE-65C(54),C,03:00 PM - 04:30 PM,MG&VA,E-4,RMD,true
+Wednesday,CSE,CSE-65D(32),D,03:00 PM - 04:30 PM,DS,E-5,NMA,true
+Wednesday,CSE,CSE-65D(32),D,04:30 PM - 06:00 PM,MG&VA,E-5,RMD,true
+Wednesday,CSE,CSE-67A(50),A,09:00 AM - 10:30 AM,PHY,GL-1,CMW,true
+Wednesday,CSE,CSE-67A(50),A,10:30 AM - 12:00 PM,ENG,GL-1,AYM,true
+Wednesday,CSE,CSE-67B(50),B,09:00 AM - 10:30 AM,PHY,GL-1,CMW,true
+Wednesday,CSE,CSE-67B(50),B,10:30 AM - 12:00 PM,ENG,GL-1,AYM,true
+Thursday,CSE,CSE-58A(42),A,03:00 PM - 04:30 PM,CG&IP,E-6,AWS,true
+Thursday,CSE,CSE-58A(42),A,04:30 PM - 06:00 PM,DSP,E-6,SAS,true
+Thursday,CSE,CSE-58B+I(38),B+I,03:00 PM - 04:30 PM,DSP,508,SAS,true
+Thursday,CSE,CSE-58B+I(38),B+I,04:30 PM - 06:00 PM,CG&IP,508,SRC,true
+Thursday,CSE,CSE-58C+G(40),C+G,10:30 AM - 12:00 PM,CG&IP,E-5,SRC,true
+Thursday,CSE,CSE-58C+G(40),C+G,12:00 PM - 1:30 PM,DSP,E-4,SAS,true
+Thursday,CSE,CSE-58D+H(35),D+H,09:00 AM - 10:30 AM,DSP Lab,405,IMA,true
+Thursday,CSE,CSE-58D+H(35),D+H,10:30 AM - 12:00 PM,DSP Lab,405,IMA,true
+Thursday,CSE,CSE-58D+H(35),D+H,12:00 PM - 1:30 PM,CG&IP,E-2,AWS,true
+Thursday,CSE,CSE-59B+G(55),B+G,09:00 AM - 10:30 AM,CC,505,AUM,true
+Thursday,CSE,CSE-59B+G(55),B+G,10:30 AM - 12:00 PM,CN,505,AAB,true
+Thursday,CSE,CSE-59B+G(55),B+G,12:00 PM - 1:30 PM,BIC Lab,309,MDP,true
+Thursday,CSE,CSE-59E+F(55),E+F,01:30 PM - 03:00 PM,Project Lab,309,MSR,true
+Thursday,CSE,CSE-59E+F(55),E+F,03:00 PM - 04:30 PM,CN Lab,405,FRS,true
+Thursday,CSE,CSE-59E+F(55),E+F,04:30 PM - 06:00 PM,CN Lab,405,FRS,true
+Thursday,CSE,CSE-59I+J(39),I+J,09:00 AM - 10:30 AM,CC,E-6,MDP,true
+Thursday,CSE,CSE-59I+J(39),I+J,10:30 AM - 12:00 PM,CN,E-6,MHM,true
+Thursday,CSE,CSE-59I+J(39),I+J,12:00 PM - 1:30 PM,BIC,408,MBL,true
+Thursday,CSE,CSE-60C(38),C,09:00 AM - 10:30 AM,SE&DP Lab,310,TJN,true
+Thursday,CSE,CSE-60C(38),C,10:30 AM - 12:00 PM,SE&DP Lab,310,TJN,true
+Thursday,CSE,CSE-60C(38),C,12:00 PM - 1:30 PM,AI,506,BAH,true
+Thursday,CSE,CSE-60C(38),C,01:30 PM - 03:00 PM,TOC,507,RFZ,true
+Thursday,CSE,CSE-60D+E+F+G(56),D+E+F+G,12:00 PM - 1:30 PM,TOC,509,RFZ,true
+Thursday,CSE,CSE-60D+E+F+G(56),D+E+F+G,03:00 PM - 04:30 PM,Web+Project Lab,307,GMN,true
+Thursday,CSE,CSE-61B(36),B,09:00 AM - 10:30 AM,OS Lab,309,SRR,true
+Thursday,CSE,CSE-61B(36),B,10:30 AM - 12:00 PM,OS Lab,309,SRR,true
+Thursday,CSE,CSE-61D(33),D,03:00 PM - 04:30 PM,OS,501,SRR,true
+Thursday,CSE,CSE-61D(33),D,04:30 PM - 06:00 PM,BC,GL-1,RH,true
+Thursday,CSE,CSE-61E(40),E,12:00 PM - 1:30 PM,CE,503,IMA,true
+Thursday,CSE,CSE-61E(40),E,01:30 PM - 03:00 PM,OS,GL-1,KBS,true
+Thursday,CSE,CSE-61E(40),E,04:30 PM - 06:00 PM,BC,GL-1,RH,true
+Thursday,CSE,CSE-61F(29),F,12:00 PM - 1:30 PM,CE,503,IMA,true
+Thursday,CSE,CSE-61F(29),F,01:30 PM - 03:00 PM,OS,GL-1,KBS,true
+Thursday,CSE,CSE-61F(29),F,04:30 PM - 06:00 PM,BC,GL-1,RH,true
+Thursday,CSE,CSE-61G(33),G,03:00 PM - 04:30 PM,OS,501,SRR,true
+Thursday,CSE,CSE-61G(33),G,04:30 PM - 06:00 PM,BC,GL-1,RH,true
+Thursday,CSE,CSE-62A(41),A,12:00 PM - 1:30 PM,MP&I Lab,310,BSS,true
+Thursday,CSE,CSE-62A(41),A,01:30 PM - 03:00 PM,MP&I Lab,310,BSS,true
+Thursday,CSE,CSE-62C(42),C,12:00 PM - 1:30 PM,G&VA,E-6,NZI,true
+Thursday,CSE,CSE-62C(42),C,01:30 PM - 03:00 PM,DBMS,E-4,SRC,true
+Thursday,CSE,CSE-62C(42),C,03:00 PM - 04:30 PM,MP&I,E-4,AAR,true
+Thursday,CSE,CSE-62D+E(54),D+E,09:00 AM - 10:30 AM,CP Lab,307,BKD,true
+Thursday,CSE,CSE-62D+E(54),D+E,10:30 AM - 12:00 PM,CP Lab,307,BKD,true
+Thursday,CSE,CSE-62D+E(54),D+E,01:30 PM - 03:00 PM,G&VA,408,NZI,true
+Thursday,CSE,CSE-63A(33),A,12:00 PM - 1:30 PM,IM&FA,GL-2,TA,true
+Thursday,CSE,CSE-63A(33),A,03:00 PM - 04:30 PM,OOP Lab,301,AUM,true
+Thursday,CSE,CSE-63A(33),A,04:30 PM - 06:00 PM,OOP Lab,301,AUM,true
+Thursday,CSE,CSE-63B(51),B,12:00 PM - 1:30 PM,OOP,E-3,INC,true
+Thursday,CSE,CSE-63B(51),B,01:30 PM - 03:00 PM,BS&P,506,MMZ,true
+Thursday,CSE,CSE-63C(43),C,01:30 PM - 03:00 PM,OOP,505,INC,true
+Thursday,CSE,CSE-63C(43),C,03:00 PM - 04:30 PM,IM&FA,505,RH,true
+Thursday,CSE,CSE-63D(38),D,12:00 PM - 1:30 PM,IM&FA,GL-2,TA,true
+Thursday,CSE,CSE-63D(38),D,01:30 PM - 03:00 PM,COA,E-6,NMA,true
+Thursday,CSE,CSE-63D(38),D,03:00 PM - 04:30 PM,BS&P,505,RAR,true
+Thursday,CSE,CSE-63D(38),D,03:00 PM - 04:30 PM,OOP Lab,311,BAH,true
+Thursday,CSE,CSE-63D(38),D,04:30 PM - 06:00 PM,OOP Lab,311,BAH,true
+Thursday,CSE,CSE-64A(46),A,12:00 PM - 1:30 PM,AD&A Lab,307,RSA,true
+Thursday,CSE,CSE-64A(46),A,01:30 PM - 03:00 PM,AD&A Lab,307,RSA,true
+Thursday,CSE,CSE-65A(47),A,09:00 AM - 10:30 AM,DS Lab,311,KBS,true
+Thursday,CSE,CSE-65A(47),A,10:30 AM - 12:00 PM,DS Lab,311,KBS,true
+Thursday,CSE,CSE-65A(47),A,12:00 PM - 1:30 PM,IS,502,SAL,true
+Thursday,CSE,CSE-65B(42),B,12:00 PM - 1:30 PM,DS,501,AIA,true
+Thursday,CSE,CSE-65B(42),B,01:30 PM - 03:00 PM,MG&VA,E-5,RMD,true
+Thursday,CSE,CSE-65C(54),C,09:00 AM - 10:30 AM,DS,507,NMA,true
+Thursday,CSE,CSE-65C(54),C,10:30 AM - 12:00 PM,MG&VA,507,RMD,true
+Thursday,CSE,CSE-65D(32),D,09:00 AM - 10:30 AM,BS&EC Lab,108,FAM,true
+Thursday,CSE,CSE-65D(32),D,10:30 AM - 12:00 PM,BS&EC Lab,108,FAM,true
+Thursday,CSE,CSE-65D(32),D,12:00 PM - 1:30 PM,DS,403,NMA,true
+Thursday,CSE,CSE-66A(50),A,10:30 AM - 12:00 PM,BS,GL-1,SAL,true
+Thursday,CSE,CSE-66A(50),A,01:30 PM - 03:00 PM,SP,E-2,BKD,true
+Thursday,CSE,CSE-66B(50),B,10:30 AM - 12:00 PM,BS,GL-1,SAL,true
+Thursday,CSE,CSE-66B(50),B,12:00 PM - 1:30 PM,IP,507,NSR,true
+Thursday,CSE,CSE-66B(50),B,01:30 PM - 03:00 PM,MM&CV,501,AMR,true
+Thursday,CSE,CSE-66C(50),C,09:00 AM - 10:30 AM,MM&CV,508,AMR,true
+Thursday,CSE,CSE-66C(50),C,12:00 PM - 1:30 PM,SP Lab,311,AJMJ,true
+Thursday,CSE,CSE-66C(50),C,01:30 PM - 03:00 PM,SP Lab,311,AJMJ,true
+Thursday,CSE,CSE-66D(50),D,09:00 AM - 10:30 AM,SP,408,AIA,true
+Thursday,CSE,CSE-67A(50),A,01:30 PM - 03:00 PM,DM,109,FAR,true
+Thursday,CSE,CSE-67A(50),A,03:00 PM - 04:30 PM,D&IC,503,RMD,true
+Sunday,DSC,DSC-1st(18),S,09:00 AM - 10:30 AM,BP,502,SUA,true
+Sunday,DSC,DSC-1st(18),S,10:30 AM - 12:00 PM,DS,403,AAB,true
+Sunday,DSC,DSC-2nd(42),N,12:00 PM - 1:30 PM,IPP Lab,405,MSR,true
+Sunday,DSC,DSC-2nd(42),N,01:30 PM - 03:00 PM,IPP Lab,405,MSR,true
+Sunday,DSC,DSC-3rd(40),R,09:00 AM - 10:30 AM,BS,504,SAL,true
+Sunday,DSC,DSC-3rd(40),R,10:30 AM - 12:00 PM,ELI,504,NSN,true
+Monday,DSC,DSC-1st(18),S,09:00 AM - 10:30 AM,DS Lab,405,AAB,true
+Monday,DSC,DSC-1st(18),S,10:30 AM - 12:00 PM,DS Lab,405,AAB,true
+Monday,DSC,DSC-2nd(42),N,09:00 AM - 10:30 AM,FDS,E-3,MMZ,true
+Monday,DSC,DSC-2nd(42),N,10:30 AM - 12:00 PM,LA&AG,E-3,NZI,true
+Monday,DSC,DSC-3rd(40),R,09:00 AM - 10:30 AM,DM,504,FAR,true
+Monday,DSC,DSC-3rd(40),R,10:30 AM - 12:00 PM,BC,504,MMZ,true
+Monday,DSC,DSC-3rd(40),R,12:00 PM - 1:30 PM,ELI,504,NSN,true
+Tuesday,DSC,DSC-1st(18),S,12:00 PM - 1:30 PM,BP,504,SUA,true
+Tuesday,DSC,DSC-1st(18),S,01:30 PM - 03:00 PM,AC,306,NZI,true
+Tuesday,DSC,DSC-2nd(42),N,10:30 AM - 12:00 PM,IP,E-6,NSR,true
+Tuesday,DSC,DSC-2nd(42),N,12:00 PM - 1:30 PM,IPP,503,MSR,true
+Wednesday,Events,Contest/Workshop/ACM,-,03:00 PM - 04:30 PM,ACM,311,BKD,true
+Wednesday,Events,Contest/Workshop/ACM,-,04:30 PM - 06:00 PM,ACM,311,BKD,true
+Wednesday,DSC,DSC-1st(18),S,01:30 PM - 03:00 PM,AC,504,NZI,true
+Wednesday,DSC,DSC-1st(18),S,03:00 PM - 04:30 PM,IS,503,NSR,true
+Wednesday,DSC,DSC-2nd(42),N,09:00 AM - 10:30 AM,LA&AG,506,NZI,true
+Wednesday,DSC,DSC-2nd(42),N,10:30 AM - 12:00 PM,IP,506,NSR,true
+Wednesday,DSC,DSC-3rd(40),R,09:00 AM - 10:30 AM,DM,505,FAR,true
+Wednesday,DSC,DSC-3rd(40),R,10:30 AM - 12:00 PM,BC,505,MMZ,true
+Wednesday,DSC,DSC-3rd(40),R,01:30 PM - 03:00 PM,BS,509,SAL,true
+Thursday,DSC,DSC-1st(18),S,09:00 AM - 10:30 AM,DS,504,AAB,true
+Thursday,DSC,DSC-1st(18),S,10:30 AM - 12:00 PM,IS,504,NSR,true
+Thursday,DSC,DSC-2nd(42),N,09:00 AM - 10:30 AM,FDS,E-1,MMZ,true
+Thursday,DSC,DSC-2nd(42),N,10:30 AM - 12:00 PM,IPP,408,MSR,true

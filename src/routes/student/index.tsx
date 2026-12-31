@@ -3,7 +3,7 @@ import { StudentShell } from "@/components/layout/StudentShell";
 import { useMergedRoutine } from "@/lib/data/store";
 import { DAYS, TIME_SLOTS } from "@/lib/data/types";
 import { todayName, currentSlot, isRecognizedDepartment } from "@/lib/data/utils";
-import { CalendarClock, DoorOpen, BarChart3, ArrowRight, Users, BookOpen, MapPin } from "lucide-react";
+import { CalendarClock, DoorOpen, ArrowRight, Users, BookOpen, KeyRound, MapPin } from "lucide-react";
 import { useMemo } from "react";
 import { AnimatedNumber, LivePill, SpotlightCard } from "@/components/ui/motion";
 
@@ -75,7 +75,7 @@ function Overview() {
         <StatCard icon={MapPin} label="Rooms in Use" value={stats.rooms} tone="amber" delay={180} />
       </section>
 
-      <section className="grid md:grid-cols-3 gap-5">
+      <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <ActionCard
           to="/student/routine"
           icon={CalendarClock}
@@ -95,13 +95,22 @@ function Overview() {
           delay={150}
         />
         <ActionCard
-          to="/student/analytics"
-          icon={BarChart3}
-          title="Utilization Analytics"
-          desc="Peak hours, most-used rooms, department-wise load and more."
-          cta="View analytics"
+          to="/student/course-offer"
+          icon={BookOpen}
+          title="Course Offers"
+          desc="Browse offered courses by batch, semester and section."
+          cta="View course offers"
           tone="violet"
           delay={220}
+        />
+        <ActionCard
+          to="/student/classroom-codes"
+          icon={KeyRound}
+          title="Classroom Codes"
+          desc="Find and copy your section’s Google Classroom code quickly."
+          cta="Find classroom code"
+          tone="blue"
+          delay={290}
         />
       </section>
 

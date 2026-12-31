@@ -1,0 +1,227 @@
+id,course_code,course_name,batch,faculty_name,email,classroom_code,contact,category
+cc-1,CSE 441,Digital Signal Processing,58 A,Mr. Sadman Sakib,sakib@metrouni.edu.bd,mdfnznb3,01868889767,CSE
+cc-2,CSE 442,Digital Signal Processing Lab,58 A,Mr. Sadman Sakib,sakib@metrouni.edu.bd,mdfnznb3,01868889767,CSE
+cc-3,CSE 441,Digital Signal Processing,58 B+I,Mr. Sadman Sakib,sakib@metrouni.edu.bd,mdfnznb3,01868889767,CSE
+cc-4,CSE 442,Digital Signal Processing Lab,58 B+I,Mr. Sadman Sakib,sakib@metrouni.edu.bd,mdfnznb3,01868889767,CSE
+cc-5,CSE 441,Digital Signal Processing,58 C+G,Mr. Sadman Sakib,sakib@metrouni.edu.bd,mdfnznb3,01868889767,CSE
+cc-6,CSE 442,Digital Signal Processing Lab,58 C+G,Mr. Sadman Sakib,sakib@metrouni.edu.bd,mdfnznb3,01868889767,CSE
+cc-7,CSE 441,Digital Signal Processing,58 D+H,Mr. Md Imam Mahdi,imammahdi@metrouni.edu.bd,fnyx75ds,01626779888,CSE
+cc-8,CSE 442,Digital Signal Processing Lab,58 D+H,Mr. Md Imam Mahdi,imammahdi@metrouni.edu.bd,fnyx75ds,01626779888,CSE
+cc-9,CSE 441,Digital Signal Processing,58 E+F,Mr. Md Imam Mahdi,imammahdi@metrouni.edu.bd,otklxauj,01626779888,CSE
+cc-10,CSE 442,Digital Signal Processing Lab,58 E+F,Mr. Md Imam Mahdi,imammahdi@metrouni.edu.bd,otklxauj,01626779888,CSE
+cc-11,CSE 401,Computer Graphics & Image Processing,58 A,Abdul Wadud Shakib,shakib@metrouni.edu.bd,qqcsec3x,01721140302,CSE
+cc-12,CSE 402,Computer Graphics & Image Processing Lab,58 A,Abdul Wadud Shakib,,,,CSE
+cc-13,CSE 401,Computer Graphics & Image Processing,58 B+I,Shrabanti Chowdhury,shrabanti@metrouni.edu.bd,3wjqhlnx,01793676664,CSE
+cc-14,CSE 402,Computer Graphics & Image Processing Lab,58 B+I,Shrabanti Chowdhury,shrabanti@metrouni.edu.bd,3wjqhlnx,01793676664,CSE
+cc-15,CSE 401,Computer Graphics & Image Processing,58 C+G,Shrabanti Chowdhury,shrabanti@metrouni.edu.bd,oyfmvrwj,01793676664,CSE
+cc-16,CSE 402,Computer Graphics & Image Processing Lab,58 C+G,Shrabanti Chowdhury,shrabanti@metrouni.edu.bd,oyfmvrwj,01793676664,CSE
+cc-17,CSE 401,Computer Graphics & Image Processing,58 D+H,Abdul Wadud Shakib,shakib@metrouni.edu.bd,nu2pl7fz,01721140302,CSE
+cc-18,CSE 402,Computer Graphics & Image Processing Lab,58 D+H,Abdul Wadud Shakib,,,,CSE
+cc-19,CSE 401,Computer Graphics & Image Processing,58 E+F,Ishrar Nazah Chowdhury,ishrar@metrouni.edu.bd,rie5afaz,01778580224,CSE
+cc-20,CSE 402,Computer Graphics & Image Processing Lab,58 E+F,Ishrar Nazah Chowdhury,,,,CSE
+cc-21,CSE 300,Project,59 A+D,Mr. Md Shamihul Islam Khan Limon,,,,CSE
+cc-22,CSE 300,Project,59 B+G,Mr. Md. Mushtaq Shahriyar Rafee,,,,CSE
+cc-23,CSE 300,Project,59 C+H,Mr. Md Shamihul Islam Khan Limon,,,,CSE
+cc-24,CSE 300,Project,59 E+F,Mr. Md. Mushtaq Shahriyar Rafee,,,,CSE
+cc-25,CSE 300,Project,59 I+J,Mr. Md Shamihul Islam Khan Limon,,,,CSE
+cc-26,CSE 311,Computer Networks,59 A+D,Ms. Archi Arani Basak,archi@metrouni.edu.bd,opc5jmmt,01919141128,CSE
+cc-27,CSE 312,Computer Networks Lab,59 A+D,Ms. Archi Arani Basak,archi@metrouni.edu.bd,opc5jmmt,01919141128,CSE
+cc-28,CSE 311,Computer Networks,59 B+G,Ms. Archi Arani Basak,archi@metrouni.edu.bd,nlfnivqx,01919141128,CSE
+cc-29,CSE 312,Computer Networks Lab,59 B+G,Ms. Archi Arani Basak,archi@metrouni.edu.bd,nlfnivqx,01919141128,CSE
+cc-30,CSE 311,Computer Networks,59 C+H,Md. Fahmidur Rahman Sakib,fahmidur@metrouni.edu.bd,her2agwb,01676147665,CSE
+cc-31,CSE 312,Computer Networks Lab,59 C+H,Md. Fahmidur Rahman Sakib,,,,CSE
+cc-32,CSE 311,Computer Networks,59 E+F,Md. Fahmidur Rahman Sakib,fahmidur@metrouni.edu.bd,v3de57hg,01676147665,CSE
+cc-33,CSE 312,Computer Networks Lab,59 E+F,Md. Fahmidur Rahman Sakib,,,,CSE
+cc-34,CSE 311,Computer Networks,59 I+J,Mashia Hossain,mashia.mim@metrouni.edu.bd,kx2n5o7u,01732398276,CSE
+cc-35,CSE 312,Computer Networks Lab,59 I+J,Mashia Hossain,mashia.mim@metrouni.edu.bd,kx2n5o7u,01754033126,CSE
+cc-36,CSE 415,Compiler Construction,59 A+D,Mahbuba Akther Liza,mahbuba.liza@metroumi.edu.bd,u42fxqr6,,CSE
+cc-37,CSE 416,Compiler Construction Lab,59 A+D,Mahbuba Akther Liza,mahbuba.liza@metroumi.edu.bd,u42fxqr6,,CSE
+cc-38,CSE 415,Compiler Construction,59 B+G,Aisha Hayder Chowdhury,,,,CSE
+cc-39,CSE 416,Compiler Construction Lab,59 B+G,Aisha Hayder Chowdhury,mahbuba.liza@metroumi.edu.bd,znvoqbhg,01754033126,CSE
+cc-40,CSE 415,Compiler Construction,59 C+H,Mahbuba Akther Liza,,,01754033126,CSE
+cc-41,CSE 416,Compiler Construction Lab,59 C+H,Mahbuba Akther Liza,mahbuba.liza@metroumi.edu.bd,znvoqbhg,01754033126,CSE
+cc-42,CSE 415,Compiler Construction,59 E+F,Aisha Hayder Chowdhury,,,,CSE
+cc-43,CSE 416,Compiler Construction Lab,59 E+F,Aisha Hayder Chowdhury,,,,CSE
+cc-44,CSE 415,Compiler Construction,59 I+J,Ms. Mayami Das Purkayastha,purba@metrouni.edu.bd,75fmrwdt,01796624353,CSE
+cc-45,CSE 416,Compiler Construction Lab,59 I+J,Ms. Mayami Das Purkayastha,purba@metrouni.edu.bd,75fmrwdt,01796624353,CSE
+cc-46,CSE 469,Bioinformatics Computing,59 A+D,Ms. Nabila Zannat Rifa,rifa@metrouni.edu.bd,47ne46xk,01795664229,CSE
+cc-47,CSE 470,Bioinformatics Computing Lab,59 A+D,,,,,CSE
+cc-48,CSE 469,Bioinformatics Computing,59 B+G,Ms. Mayami Das Purkayastha,purba@metrouni.edu.bd,rmdfnilo,01796624353,CSE
+cc-49,CSE 470,Bioinformatics Computing Lab,59 B+G,Ms. Mayami Das Purkayastha,,,,CSE
+cc-50,CSE 469,Bioinformatics Computing,59 C+H,Ms. Nabila Zannat Rifa,rifa@metrouni.edu.bd,j7dg4kzy,01795664229,CSE
+cc-51,CSE 470,Bioinformatics Computing Lab,59 C+H,,,,,CSE
+cc-52,CSE 469,Bioinformatics Computing,59 E+F,Ms. Mayami Das Purkayastha,purba@metrouni.edu.bd,yfjalnft,01796624353,CSE
+cc-53,CSE 470,Bioinformatics Computing Lab,59 E+F,Ms. Mayami Das Purkayastha,purba@metrouni.edu.bd,yfjalnft,01796624353,CSE
+cc-54,CSE 469,Bioinformatics Computing,59 I+J,Mahbuba Akther Liza,mahbuba.liza@metroumi.edu.bd,nxphag5m,01754033126,CSE
+cc-55,CSE 470,Bioinformatics Computing Lab,59 I+J,Mahbuba Akther Liza,mahbuba.liza@metroumi.edu.bd,nxphag5m,01754033126,CSE
+cc-56,CSE 327,Theory of Computation,60 A+B,Raisa Fairooz,raisa@metrouni.edu.bd,uyvusbse,01783382835,CSE
+cc-57,CSE 327,Theory of Computation,60 C,Raisa Fairooz,raisa@metrouni.edu.bd,dwl6ui53,01783382835,CSE
+cc-58,CSE 327,Theory of Computation,60 D+E+F+G,Raisa Fairooz,raisa@metrouni.edu.bd,bkofo3gc,01783382835,CSE
+cc-59,CSE 417,Software Engineering & Design Pattern,60 A+B,Mashia Hossain,mashia.mim@metrouni.edu.bd,sgovb4ym,01732398276,CSE
+cc-60,CSE 417,Software Engineering & Design Pattern,60 C,Tajbin Jahan,tajbin@metrouni.edu.bd,icfxk7dp,01791634950,CSE
+cc-61,CSE 417,Software Engineering & Design Pattern,60 D+E+F+G,Tajbin Jahan,tajbin@metrouni.edu.bd,stahw7l3,01791634950,CSE
+cc-62,CSE 418,Software Engineering & Design Pattern Lab,60 A,Mashia Hossain,mashia.mim@metrouni.edu.bd,mwf6eekk,01732398276,CSE
+cc-63,CSE 418,Software Engineering & Design Pattern Lab,60 B,Mashia Hossain,mashia.mim@metrouni.edu.bd,nwdspgp5,01732398276,CSE
+cc-64,CSE 418,Software Engineering & Design Pattern Lab,60 C,Tajbin Jahan,tajbin@metrouni.edu.bd,raascezr,01791634950,CSE
+cc-65,CSE 418,Software Engineering & Design Pattern Lab,60 D+E+F+G,Tajbin Jahan,tajbin@metrouni.edu.bd,zofz3rt3,01791634950,CSE
+cc-66,CSE 323,Web Programming Lab,60 A,Abdul Wadud Shakib,shakib@metrouni.edu.bd,hu32utew,01721140302,CSE
+cc-67,CSE 300,Project-300,60 A,Abdul Wadud Shakib,,,,CSE
+cc-68,CSE 323,Web Programming Lab,60 B,Abdul Wadud Shakib,shakib@metrouni.edu.bd,vwbbr3a3,01721140302,CSE
+cc-69,CSE 300,Project-300,60 B,Abdul Wadud Shakib,,,,CSE
+cc-70,CSE 323,Web Programming Lab,60 C,Golam Mostofa Naeem,mostofa@metrouni.edu.bd,f7xp5pkx,01931658248,CSE
+cc-71,CSE 300,Project-300,60 C,Golam Mostofa Naeem,mostofa@metrouni.edu.bd,,,CSE
+cc-72,CSE 323,Web Programming Lab,60 D+E+F+G,Golam Mostofa Naeem,mostofa@metrouni.edu.bd,3ft7b6aq,01931658248,CSE
+cc-73,CSE 300,Project-300,60 D+E+F+G,Golam Mostofa Naeem,mostofa@metrouni.edu.bd,,,CSE
+cc-74,CSE 421,Artificial Intelligence,60 A+B,Raisa Fairooz,raisa@metrouni.edu.bd,gn4yvncx,01783382835,CSE
+cc-75,CSE 421,Artificial Intelligence,60 C,Ms. Bushra Azmat Hussain,bushra@metrouni.edu.bd,y446poaf,01778590991,CSE
+cc-76,CSE 421,Artificial Intelligence,60 D+E+F+G,Ms. Bushra Azmat Hussain,bushra@metrouni.edu.bd,poo726we,01778590991,CSE
+cc-77,CSE 422,Artificial Intelligence lab,60 A,Raisa Fairooz,raisa@metrouni.edu.bd,wqp6ymn3,01783382835,CSE
+cc-78,CSE 422,Artificial Intelligence lab,60 B,Raisa Fairooz,raisa@metrouni.edu.bd,uipsqpqg,01783382835,CSE
+cc-79,CSE 422,Artificial Intelligence lab,60 C,Ms. Bushra Azmat Hussain,bushra@metrouni.edu.bd,y446poaf,01778590991,CSE
+cc-80,CSE 422,Artificial Intelligence lab,60 D+E+F+G,Ms. Bushra Azmat Hussain,bushra@metrouni.edu.bd,poo726we,01778590991,CSE
+cc-81,CSE 321,Operating System,61 A,Barnali Sarker Shoumita,barnali.shoumita@metrouni.edu.bd,zxejw4qt,01700940046,CSE
+cc-82,CSE 321,Operating System,61 B+C,Samia Rahman Rima,rima@metrouni.edu.bd,Follow the lab code,,CSE
+cc-83,CSE 321,Operating System,61 D+G,Samia Rahman Rima,,,,CSE
+cc-84,CSE 321,Operating System,61 E+F,Khalid Bin Selim,khalid.selim@metrouni.edu.bd,2oy3agra,01721998383,CSE
+cc-85,CSE 322,Operating System Lab,61 A,Barnali Sarker Shoumita,barnali.shoumita@metrouni.edu.bd,s3dhf5n7,01700940046,CSE
+cc-86,CSE 322,Operating System Lab,61 B,Samia Rahman Rima,rima@metrouni.edu.bd,uyiqehxm,,CSE
+cc-87,CSE 322,Operating System Lab,61 C,Samia Rahman Rima,rima@metrouni.edu.bd,uc4a4eci,,CSE
+cc-88,CSE 322,Operating System Lab,61 D,Samia Rahman Rima,rima@metrouni.edu.bd,4crxdtfr,,CSE
+cc-89,CSE 322,Operating System Lab,61 E,Khalid Bin Selim,khalid.selim@metrouni.edu.bd,2oy3agra,01721998383,CSE
+cc-90,CSE 322,Operating System Lab,61 F,Khalid Bin Selim,khalid.selim@metrouni.edu.bd,2oy3agra,01721998383,CSE
+cc-91,CSE 322,Operating System Lab,61 G,Samia Rahman Rima,rima@metrouni.edu.bd,ba45uo5u,,CSE
+cc-92,CSE 215,Communication Engineering,61 A,Mashia Hossain,mashia.mim@metrouni.edu.bd,sghaceuy,01732398276,CSE
+cc-93,CSE 215,Communication Engineering,61 B+C,Wadia Iqbal Chowdhury,wadia@metrouni.edu.bd,https://classroom.google.com/c/ODc3ODQ2NzgxMjUz?cjc=h6tuf6gk,01758305093,CSE
+cc-94,CSE 215,Communication Engineering,61 D+G,Wadia Iqbal Chowdhury,wadia@metrouni.edu.bd,https://classroom.google.com/c/ODcyNzUxMTQxODY2?cjc=mb674lkw,01758305093,CSE
+cc-95,CSE 215,Communication Engineering,61 E+F,Mr. Md Imam Mahdi,imammahdi@metrouni.edu.bd,wfrc4oa3,01626779888,CSE
+cc-96,CSE 237,Microprocessor & Interfacing,62 A,Barnali Sarker Shoumita,barnali.shoumita@metrouni.edu.bd,a3vg7j6l,01700940046,CSE
+cc-97,CSE 238,Microprocessor and Interfacing Lab,62 A,Barnali Sarker Shoumita,barnali.shoumita@metrouni.edu.bd,ejogln2e,01700940046,CSE
+cc-98,CSE 237,Microprocessor & Interfacing,62 B,Barnali Sarker Shoumita,barnali.shoumita@metrouni.edu.bd,tjzuqion,01700940046,CSE
+cc-99,CSE 238,Microprocessor and Interfacing Lab,62 B,Barnali Sarker Shoumita,barnali.shoumita@metrouni.edu.bd,6cqn3rio,01700940046,CSE
+cc-100,CSE 237,Microprocessor & Interfacing,62 C,Mr. Ahmed Afif Rafsan,rafsan@metrouni.edu.bd,eih3rr7s,01796269337,CSE
+cc-101,CSE 238,Microprocessor and Interfacing Lab,62 C,Mr. Ahmed Afif Rafsan,rafsan@metrouni.edu.bd,eih3rr7s,01796269337,CSE
+cc-102,CSE 237,Microprocessor & Interfacing,62 D+E,Mr. Ahmed Istiakur Rahman,istiakur@metrouni.edu.bd,,01609922418,CSE
+cc-103,CSE 238,Microprocessor and Interfacing Lab,62 D+E,Mr. Ahmed Istiakur Rahman,istiakur@metrouni.edu.bd,,01609922418,CSE
+cc-104,CSE 223,Database Management System,62 A,Golam Mostofa Naeem,mostofa@metrouni.edu.bd,3rpdzhq7,01931658248,CSE
+cc-105,CSE 224,Database Management System Lab,62 A,Golam Mostofa Naeem,,,01312355158,CSE
+cc-106,CSE 223,Database Management System,62 B,Golam Mostofa Naeem,mostofa@metrouni.edu.bd,g2z33lp6,01931658248,CSE
+cc-107,CSE 224,Database Management System Lab,62 B,Golam Mostofa Naeem,,,01312355158,CSE
+cc-108,CSE 223,Database Management System,62 C,Shrabanti Chowdhury,shrabanti@metrouni.edu.bd,dyvxwibe,01793676664,CSE
+cc-109,CSE 224,Database Management System Lab,62 C,Shrabanti Chowdhury,shrabanti@metrouni.edu.bd,dyvxwibe,01793676664,CSE
+cc-110,CSE 223,Database Management System,62 D+E,Tajbin Jahan,tajbin@metrouni.edu.bd,hgmn7mdt,01791634950,CSE
+cc-111,CSE 224,Database Management System Lab,62 D+E,Tajbin Jahan,tajbin@metrouni.edu.bd,2seev4yc,01791634950,CSE
+cc-112,CSE 200,Competitive Programming,62 A,Arfatul Islam Asif,arfatul.asif@metrouni.edu.bd,5iqjn25z,,CSE
+cc-113,CSE 200,Competitive Programming,62 B,Arfatul Islam Asif,arfatul.asif@metrouni.edu.bd,5iqjn25z,,CSE
+cc-114,CSE 200,Competitive Programming,62 C,Nayem Ahmed,nayem.ahmed@metrouni.edu.bd,m4m7x63u,01312695165,CSE
+cc-115,CSE 200,Competitive Programming,62 D+E,Bibek Das,bibekdas@metrouni.edu.bd,omlactew,01401784407,CSE
+cc-116,CSE 221,Object Oriented Programming,63 A,Aisha Hayder Chowdhury,,,,CSE
+cc-117,CSE 222,Object Oriented Programming Lab,63 A,Aisha Hayder Chowdhury,,,,CSE
+cc-118,CSE 221,Object Oriented Programming,63 B,Ishrar Nazah Chowdhury,ishrar@metrouni.edu.bd,3e2ktuc5,01778580224,CSE
+cc-119,CSE 222,Object Oriented Programming Lab,63 B,Ishrar Nazah Chowdhury,,,,CSE
+cc-120,CSE 221,Object Oriented Programming,63 C,Ishrar Nazah Chowdhury,ishrar@metrouni.edu.bd,2vzb2q6j,01778580224,CSE
+cc-121,CSE 222,Object Oriented Programming Lab,63 C,Ishrar Nazah Chowdhury,,,,CSE
+cc-122,CSE 221,Object Oriented Programming,63 D,Ms. Bushra Azmat Hussain,bushra@metrouni.edu.bd,2miufxoc,01778590991,CSE
+cc-123,CSE 222,Object Oriented Programming Lab,63 D,Ms. Bushra Azmat Hussain,bushra@metrouni.edu.bd,2miufxoc,01778590991,CSE
+cc-124,CSE 213,Computer Organization & Architecture,63 A,Mr. Md. Mahfujul Hasan,mahfujul@metrouni.edu.bd,eqwsfi6x,01717472438,CSE
+cc-125,CSE 213,Computer Organization & Architecture,63 B,Mr. Md. Mahfujul Hasan,mahfujul@metrouni.edu.bd,eqwsfi6x,01717472438,CSE
+cc-126,CSE 213,Computer Organization & Architecture,63 C,Mr. Md. Mahfujul Hasan,mahfujul@metrouni.edu.bd,eqwsfi6x,01717472438,CSE
+cc-127,CSE 213,Computer Organization & Architecture,63 D,Nayem Ahmed,nayem.ahmed@metrouni.edu.bd,qgocmofo,01312695165,CSE
+cc-128,CSE 0613 2111,Algorithm Design and Analysis,64 A,Mr. Rishad Amin Pulok,pulok@metrouni.edu.bd,upsf664y,01519604481,CSE
+cc-129,CSE 0613 2112,Algorithm Design and Analysis Lab,64 A,Mr. Rishad Amin Pulok,,,,CSE
+cc-130,CSE 0613 2111,Algorithm Design and Analysis,64 B,Mr. Rishad Amin Pulok,pulok@metrouni.edu.bd,v4mpffe5,01519604481,CSE
+cc-131,CSE 0613 2112,Algorithm Design and Analysis Lab,64 B,Mr. Rishad Amin Pulok,,,,CSE
+cc-132,CSE 0613 2111,Algorithm Design and Analysis,64 C,Mr. Abu Jafar Md. Jakaria,jafar@metrouni.edu.bd,qmit66kp,01624479445,CSE
+cc-133,CSE 0613 2112,Algorithm Design and Analysis Lab,64 C,Mr. Abu Jafar Md. Jakaria,,,,CSE
+cc-134,EEE 0714 2109,Digital Logic Design,64 A,Mr. Anwarul Kawchar,anwarul@metrouni.edu.bd,grkzedzc,01756398027,EEE
+cc-135,EEE 0714 2110,Digital Logic Design Lab,64 A,Mr. Anwarul Kawchar,,,,EEE
+cc-136,EEE 0714 2109,Digital Logic Design,64 B,Mr. Ahmed Afif Rafsan,rafsan@metrouni.edu.bd,yo5md4ht,01796269337,EEE
+cc-137,EEE 0714 2110,Digital Logic Design Lab,64 B,Mr. Ahmed Afif Rafsan,rafsan@metrouni.edu.bd,lyzrjtzg,01796269337,EEE
+cc-138,EEE 0714 2109,Digital Logic Design,64 C,Mr. Ahmed Afif Rafsan,rafsan@metrouni.edu.bd,pvbghudy,01796269337,EEE
+cc-139,EEE 0714 2110,Digital Logic Design Lab,64 C,Mr. Ahmed Afif Rafsan,rafsan@metrouni.edu.bd,cu3rwlmq,01796269337,EEE
+cc-140,CSE 0613 1307,Data Structure,65 A,Khalid Bin Selim,khalid.selim@metrouni.edu.bd,mxrrgwde,01721998383,CSE
+cc-141,CSE 0613 1308,Data Structure Lab,65 A,Khalid Bin Selim,khalid.selim@metrouni.edu.bd,mxrrgwde,01721998383,CSE
+cc-142,CSE 0613 1307,Data Structure,65 B,Arfatul Islam Asif,arfatul.asif@metrouni.edu.bd,xi34znhu,,CSE
+cc-143,CSE 0613 1308,Data Structure Lab,65 B,Arfatul Islam Asif,arfatul.asif@metrouni.edu.bd,xi34znhu,,CSE
+cc-144,CSE 0613 1307,Data Structure,65 C,Nayem Ahmed,nayem.ahmed@metrouni.edu.bd,ten6xse5,01312695165,CSE
+cc-145,CSE 0613 1308,Data Structure Lab,65 C,Nayem Ahmed,nayem.ahmed@metrouni.edu.bd,wvhz7hdm,01312695165,CSE
+cc-146,CSE 0613 1307,Data Structure,65 D,Nayem Ahmed,nayem.ahmed@metrouni.edu.bd,gwl57l4f,01312695165,CSE
+cc-147,CSE 0613 1308,Data Structure Lab,65 D,Nayem Ahmed,nayem.ahmed@metrouni.edu.bd,ky2sv4g4,01312695165,CSE
+cc-148,EEE 0713 1305,Basic Electrical And Electronic Circuits,65 A,Mr. Fardin Ahasan Maraz,maraz@metrouni.edu.bd,iqdmfvua,,EEE
+cc-149,EEE 0713 1306,Basic Electrical And Electronic Circuits Lab,65 A,Mr. Fardin Ahasan Maraz,maraz@metrouni.edu.bd,iqdmfvua,,EEE
+cc-150,EEE 0713 1305,Basic Electrical And Electronic Circuits,65 B,Ms. Anika Tabassum,anika@metrouni.edu.bd,fzsg5j2t,,EEE
+cc-151,EEE 0713 1306,Basic Electrical And Electronic Circuits Lab,65 B,Ms. Anika Tabassum,anika@metrouni.edu.bd,fzsg5j2t,,EEE
+cc-152,EEE 0713 1305,Basic Electrical And Electronic Circuits,65 C,Ms. Anika Tabassum,anika@metrouni.edu.bd,ofnxk4zk,,EEE
+cc-153,EEE 0713 1306,Basic Electrical And Electronic Circuits Lab,65 C,Mr. Md. Shadman Shakib,shadman@metrouni.edu.bd,rzqmfpll,01865393928,EEE
+cc-154,EEE 0713 1305,Basic Electrical And Electronic Circuits,65 D,Ms. Anika Tabassum,anika@metrouni.edu.bd,vayjfwdp,,EEE
+cc-155,EEE 0713 1306,Basic Electrical And Electronic Circuits Lab,65 D,Mr. Fardin Ahasan Maraz,,,,EEE
+cc-156,CSE 0613 1203,Structured Programming,66 A,Bibek Das,bibekdas@metrouni.edu.bd,zimwuvd2,01401784407,CSE
+cc-157,CSE 0613 1204,Structured Programming Lab,66 A,Bibek Das,bibekdas@metrouni.edu.bd,zimwuvd2,,CSE
+cc-158,CSE 0613 1203,Structured Programming,66 B,Bibek Das,bibekdas@metrouni.edu.bd,vn22ajjc,,CSE
+cc-159,CSE 0613 1204,Structured Programming Lab,66 B,Bibek Das,bibekdas@metrouni.edu.bd,vn22ajjc,,CSE
+cc-160,CSE 0613 1203,Structured Programming,66 C,Mr. Abu Jafar Md. Jakaria,,,,CSE
+cc-161,CSE 0613 1204,Structured Programming Lab,66 C,Mr. Abu Jafar Md. Jakaria,,,,CSE
+cc-162,CSE 0613 1203,Structured Programming,66 D,Arfatul Islam Asif,arfatul.asif@metrouni.edu.bd,uaaps3cn,,CSE
+cc-163,CSE 0613 1204,Structured Programming Lab,66 D,Arfatul Islam Asif,arfatul.asif@metrouni.edu.bd,uaaps3cn,,CSE
+cc-164,CSE 0541 1101,Discrete Mathematics,67 A,Farhana Akter,farhanaakter@metrouni.edu.bd,mybc4c6p,,CSE
+cc-165,CSE 0541 1101,Discrete Mathematics,67 B,Farhana Akter,farhanaakter@metrouni.edu.bd,wquurlhb,,CSE
+cc-166,CSE 0541 1101,Discrete Mathematics,67 C,Farhana Akter,farhanaakter@metrouni.edu.bd,lozprzpe,,CSE
+cc-167,CSE 0541 1101,Discrete Mathematics (DSC),DSC 3rd,Farhana Akter,farhanaakter@metrouni.edu.bd,o55ctepe,,CSE
+cc-168,GED 335,Basic Artificial Intelligence (BBA),64 A+B,Ruhul Amin,ruhul@metrouni.edu.bd,wysvoljo,01784917942,GED
+cc-169,GED 106,Introduction to Computer Application (ENG),62,Farhana Akter,farhanaakter@metrouni.edu.bd,zv2kaxa6,,GED
+cc-170,MAT 216,Geometry & Vector Analysis,62 A,Nazrul Islam,,,,OTHER
+cc-171,MAT 216,Geometry & Vector Analysis,62 B,Nazrul Islam,,,,OTHER
+cc-172,MAT 216,Geometry & Vector Analysis,62 C,Nazrul Islam,,,,OTHER
+cc-173,MAT 216,Geometry & Vector Analysis,62 D+E,Nazrul Islam,,,,OTHER
+cc-174,STA 215,Basic Statistics & Probability,63 A,Muhammad Muzammil,muzammil@metrouni.edu.bd,yybne3xf,,OTHER
+cc-175,STA 215,Basic Statistics & Probability,63 B,Muhammad Muzammil,muzammil@metrouni.edu.bd,j4irsk5c,,OTHER
+cc-176,STA 215,Basic Statistics & Probability,63 C,Ruhul Amin,ruhul@metrouni.edu.bd,nczxhjut,01784917942,OTHER
+cc-177,STA 215,Basic Statistics & Probability,63 D,Ruhul Amin,ruhul@metrouni.edu.bd,uvwg7qwu,01784917942,OTHER
+cc-178,MAT 0541 1307,"Matrices, Geometry and Vector Analysis",65 A,Ruma Das,ruma@metrouni.edu.bd,5upg5jzr,01635249304,OTHER
+cc-179,MAT 0541 1307,"Matrices, Geometry and Vector Analysis",65 B,Ruma Das,ruma@metrouni.edu.bd,pjkchte3,01635249304,OTHER
+cc-180,MAT 0541 1307,"Matrices, Geometry and Vector Analysis",65 C,Ruma Das,ruma@metrouni.edu.bd,vt6trzij,01635249304,OTHER
+cc-181,MAT 0541 1307,"Matrices, Geometry and Vector Analysis",65 D,Ruma Das,ruma@metrouni.edu.bd,ob2xmf5f,01635249304,OTHER
+cc-182,MAT 0541 1205,Mathematical Methods and Complex Variable,66 A,Abdullah Al Masud,masud@metrouni.edu.bd,d3g7zp5g,01826427855,OTHER
+cc-183,MAT 0541 1205,Mathematical Methods and Complex Variable,66 B,Abdullah Al Masud,masud@metrouni.edu.bd,t5hr5p7j,01826427855,OTHER
+cc-184,MAT 0541 1205,Mathematical Methods and Complex Variable,66 C,Abdullah Al Masud,masud@metrouni.edu.bd,tfkwttvh,01826427855,OTHER
+cc-185,MAT 0541 1205,Mathematical Methods and Complex Variable,66 D,Abdullah Al Masud,masud@metrouni.edu.bd,asqoygbq,01826427855,OTHER
+cc-186,MAT 0541 1103,Differential and Integral Calculus,67 A,Muhammad Muzammil,muzammil@metrouni.edu.bd,er4sqz6g,,OTHER
+cc-187,MAT 0541 1103,Differential and Integral Calculus,67 B,Muhammad Muzammil,muzammil@metrouni.edu.bd,2vim42rr,,OTHER
+cc-188,MAT 0541 1103,Differential and Integral Calculus,67 C,Ruma Das,,,,OTHER
+cc-189,PHY 0533 1101,Physics,67 A,Professor Chowdhury Mukammel Wahid,,,,OTHER
+cc-190,PHY 0533 1101,Physics,67 B,Professor Chowdhury Mukammel Wahid,,,,OTHER
+cc-191,PHY 0533 1101,Physics,67 C,Professor Chowdhury Mukammel Wahid,,,,OTHER
+cc-192,PHY-111,Basic Physics (SWE),SWE 12th,Professor Chowdhury Mukammel Wahid,,,,OTHER
+cc-193,MAT-111,Differential and Integral Calculus (EEE),64,Farhana Akter,farhanaakter@metrouni.edu.bd,oxsizgjm,,OTHER
+cc-194,MAT-115,Differential Equations Vectors & Laplace transform (EEE),63,Abdullah Al Masud,masud@metrouni.edu.bd,2patuacd,01826427855,OTHER
+cc-195,GED 431,Business Communication,61 A,Khadiza Aktar,khadiza@metrouni.edu.bd,p4ruqvo3,01537422149,GED
+cc-196,GED 431,Business Communication,61 B+C,Khadiza Aktar,khadiza@metrouni.edu.bd,p4ruqvo3,01537422149,GED
+cc-197,GED 431,Business Communication,61 D+G,Dr. Md. Razaul Haque,,,,GED
+cc-198,GED 431,Business Communication,61 E+F,Dr. Md. Razaul Haque,,,,GED
+cc-199,GED 215,Industrial Management & Financial Accounting,63 A,Prof. Dr. Tofayel Ahmed,,,,GED
+cc-200,GED 215,Industrial Management & Financial Accounting,63 B,Dr. Md. Razaul Haque,,,,GED
+cc-201,GED 215,Industrial Management & Financial Accounting,63 C,Dr. Md. Razaul Haque,,,,GED
+cc-202,GED 215,Industrial Management & Financial Accounting,63 D,Prof. Dr. Tofayel Ahmed,,,,GED
+cc-203,CSE 0688 2113,Engineering Ethics and Cyber Law,64 A,Taspia Mostofa,,,,CSE
+cc-204,CSE 0688 2113,Engineering Ethics and Cyber Law,64 B,Taspia Mostofa,,,,CSE
+cc-205,CSE 0688 2113,Engineering Ethics and Cyber Law,64 C,Taspia Mostofa,,,,CSE
+cc-206,ECO 0311 2115,Engineering Economics,64 A,ECO,,,,OTHER
+cc-207,ECO 0311 2115,Engineering Economics,64 B,ECO,,,,OTHER
+cc-208,ECO 0311 2115,Engineering Economics,64 C,ECO,,,,OTHER
+cc-209,SOC 0314 1311,Introduction to Sociology,65 A,Salma Akter,salma@metrouni.edu.bd,okxjsyob,01717653414,OTHER
+cc-210,SOC 0314 1311,Introduction to Sociology,65 B,Md. Alaul Haque,,,,OTHER
+cc-211,SOC 0314 1311,Introduction to Sociology,65 C,Ashikur Rahman,,,,OTHER
+cc-212,SOC 0314 1311,Introduction to Sociology,65 D,Ashikur Rahman,,,,OTHER
+cc-213,GED 0314 1303,Introduction to Sociology (DSC),DSC 1st,Nahida Sarkar,,,,GED
+cc-214,GED 0312 1105,Bangladesh Studies (DSC),DSC 3rd,Salma Akter,salma@metrouni.edu.bd,s2jumbva,01717653414,GED
+cc-215,SSS 0312 1207,Bangladesh Studies,66 A,Salma Akter,salma@metrouni.edu.bd,bjpchbio,01717653414,OTHER
+cc-216,SSS 0312 1207,Bangladesh Studies,66 B,Salma Akter,salma@metrouni.edu.bd,bjpchbio,01717653414,OTHER
+cc-217,SSS 0312 1207,Bangladesh Studies,66 C,Salma Akter,salma@metrouni.edu.bd,5ljrq62f,01717653414,OTHER
+cc-218,SSS 0312 1207,Bangladesh Studies,66 D,Salma Akter,salma@metrouni.edu.bd,5ljrq62f,01717653414,OTHER
+cc-219,GED 0313 1205,Introduction to Psychology (DSC),DSC 2nd,Nahida Sarkar,,,,GED
+cc-220,PSY 0313 1205,Introduction to Psychology,66 A,Nahida Sarkar,,,,OTHER
+cc-221,PSY 0313 1205,Introduction to Psychology,66 B,Nahida Sarkar,,,,OTHER
+cc-222,PSY 0313 1205,Introduction to Psychology,66 C,Nahida Sarkar,,,,OTHER
+cc-223,PSY 0313 1205,Introduction to Psychology,66 D,Nahida Sarkar,,,,OTHER
+cc-224,ENG 0231 1101,English,67 A,ENG New 1,musa@metrouni.edu.bd,ius7fhoo,01844991032,OTHER
+cc-225,ENG 0231 1101,English,67 B,ENG New 1,musa@metrouni.edu.bd,ius7fhoo,01844991032,OTHER
+cc-226,ENG 0231 1101,English,67 C,ENG New 1,musa@metrouni.edu.bd,jshqb4g7,01844991032,OTHER

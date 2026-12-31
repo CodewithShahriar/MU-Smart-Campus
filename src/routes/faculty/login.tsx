@@ -20,6 +20,7 @@ export const Route = createFileRoute("/faculty/login")({
 function LoginPage() {
   const login = useData((s) => s.login);
   const authed = useData((s) => s.authed);
+  const role = useData((s) => s.role);
   const navigate = useNavigate();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -27,22 +28,28 @@ function LoginPage() {
   const [showPassword, setShowPassword] = useState(false);
 
   useEffect(() => {
-    if (authed) navigate({ to: "/faculty" });
-  }, [authed, navigate]);
+    if (authed) {
+      const destination = sessionStorage.getItem("mu-login-return-to");
+      sessionStorage.removeItem("mu-login-return-to");
+      navigate({ to: role === "admin" || destination === "/admin" ? "/admin" : "/faculty" });
+    }
+  }, [authed, role, navigate]);
 
-  const submit = (e: React.FormEvent) => {
+  const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
-    setTimeout(() => {
-      const ok = login(email, password);
+    try {
+      await login(email, password);
+      toast.success("Signed in successfully");
+      const signedInRole = useData.getState().role;
+      const destination = sessionStorage.getItem("mu-login-return-to");
+      sessionStorage.removeItem("mu-login-return-to");
+      navigate({ to: signedInRole === "admin" || destination === "/admin" ? "/admin" : "/faculty" });
+    } catch (error) {
+      toast.error(error instanceof Error ? error.message : "Sign in failed. Check the authentication setup and try again.");
+    } finally {
       setLoading(false);
-      if (ok) {
-        toast.success("Signed in successfully");
-        navigate({ to: "/faculty" });
-      } else {
-        toast.error("Invalid credentials");
-      }
-    }, 350);
+    }
   };
 
   return (
@@ -68,9 +75,9 @@ function LoginPage() {
           <div className="size-12 rounded-xl bg-gradient-primary flex items-center justify-center shadow-glow mb-5">
             <ShieldCheck className="size-6 text-primary-foreground" />
           </div>
-          <h1 className="text-2xl font-bold font-display">Faculty Sign In</h1>
+          <h1 className="text-2xl font-bold font-display">Faculty &amp; Admin Sign In</h1>
           <p className="text-sm text-muted-foreground mt-1">
-            Access the routine and room management console.
+            Sign in with your university account to access your management console.
           </p>
 
           <form onSubmit={submit} className="mt-6 space-y-4">

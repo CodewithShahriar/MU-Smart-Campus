@@ -1,15 +1,16 @@
 import { Link, useRouter, useRouterState } from "@tanstack/react-router";
 import { ReactNode, useEffect, useRef, useState } from "react";
 import {
-  BarChart3,
   BookOpen,
   CalendarDays,
   DoorOpen,
   Home,
+  KeyRound,
   ShieldCheck,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useInitData } from "@/lib/data/useInit";
+import { useData } from "@/lib/data/store";
 import { ThemeToggle } from "@/components/ui/theme-toggle";
 import { PortalSkeleton } from "@/components/ui/motion";
 import { StudyDoodleBg } from "@/components/ui/study-doodle-bg";
@@ -18,12 +19,13 @@ const NAV = [
   { to: "/student", label: "Overview", icon: Home, exact: true },
   { to: "/student/routine", label: "Routine", icon: CalendarDays },
   { to: "/student/course-offer", label: "Courses", icon: BookOpen },
+  { to: "/student/classroom-codes", label: "Classroom Codes", icon: KeyRound },
   { to: "/student/rooms", label: "Rooms", icon: DoorOpen },
-  { to: "/student/analytics", label: "Analytics", icon: BarChart3 },
 ];
 
 export function StudentShell({ children }: { children: ReactNode }) {
   const { loading, error } = useInitData();
+  const role = useData((state) => state.role);
   const router = useRouter();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const isRouteLoading = useRouterState({ select: (s) => s.isLoading });
@@ -111,11 +113,11 @@ export function StudentShell({ children }: { children: ReactNode }) {
           <div className="flex items-center gap-2">
             <ThemeToggle />
             <Link
-              to="/faculty/login"
+              to={role === "admin" ? "/admin" : "/faculty/login"}
               className="text-xs font-medium px-3 py-2 rounded-xl border border-border/80 bg-card/70 hover:border-primary/50 hover:text-primary transition-all duration-200 flex items-center gap-1.5"
             >
               <ShieldCheck className="size-3.5" />
-              Faculty
+              {role === "admin" ? "Admin control" : "Faculty"}
             </Link>
           </div>
         </div>

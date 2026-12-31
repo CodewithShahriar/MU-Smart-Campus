@@ -1,8 +1,6 @@
 import { create } from "zustand";
-import { persist } from "zustand/middleware";
-import Papa from "papaparse";
-import type { ClassEntry, RoomInfo, Booking } from "./types";
-import { parseRoutineCSV, parseRoomsCSV } from "./utils";
+import type { ClassEntry, RoomInfo, Booking, RoomBlock } from "./types";
+import { createBookingRequest } from "./bookingClient";
 
 type EditPatch = Partial<Omit<ClassEntry, "id">>;
 
@@ -14,21 +12,22 @@ interface DataState {
   rooms: RoomInfo[];
   edits: Record<string, EditPatch>;
   bookings: Booking[];
+  roomBlocks: RoomBlock[];
   lastRoutineUpdatedAt: number | null;
   authed: boolean;
   facultyEmail: string | null;
+  role: "student" | "teacher" | "admin" | null;
+  authChecked: boolean;
 
-  load: () => Promise<void>;
-  editEntry: (id: string, patch: EditPatch) => void;
-  addBooking: (b: Omit<Booking, "id" | "createdAt">) => Booking;
-  removeBooking: (id: string) => void;
-  login: (email: string, password: string) => boolean;
+  load: (refresh?: boolean) => Promise<void>;
+  editEntry: (id: string, patch: EditPatch) => Promise<void>;
+  addBooking: (b: Omit<Booking, "id" | "createdAt">) => Promise<Booking>;
+  removeBooking: (id: string) => Promise<void>;
+  login: (email: string, password: string) => Promise<boolean>;
   logout: () => void;
 }
 
-export const useData = create<DataState>()(
-  persist(
-    (set, get) => ({
+export const useData = create<DataState>()((set, get) => ({
       loaded: false,
       loading: false,
       error: null,
@@ -36,29 +35,25 @@ export const useData = create<DataState>()(
       rooms: [],
       edits: {},
       bookings: [],
+      roomBlocks: [],
       lastRoutineUpdatedAt: null,
       authed: false,
       facultyEmail: null,
+      role: null,
+      authChecked: false,
 
-      load: async () => {
-        if (get().loading || get().loaded) return;
+      load: async (refresh = false) => {
+        if (get().loading || (get().loaded && !refresh)) return;
         set({ loading: true, error: null });
         try {
-          const [routineText, roomsText] = await Promise.all([
-            fetch("/data/routine.csv").then((r) => r.text()),
-            fetch("/data/rooms.csv").then((r) => r.text()),
-          ]);
-          const routineParsed = Papa.parse<Record<string, string>>(routineText, {
-            header: true,
-            skipEmptyLines: true,
-          });
-          const roomsParsed = Papa.parse<Record<string, string>>(roomsText, {
-            header: true,
-            skipEmptyLines: true,
-          });
+          const response = await fetch("/api/campus-data");
+          if (!response.ok) throw new Error("Could not load campus data");
+          const { data } = await response.json();
           set({
-            baseRoutine: parseRoutineCSV(routineParsed.data),
-            rooms: parseRoomsCSV(roomsParsed.data),
+            baseRoutine: data.routine,
+            rooms: data.rooms,
+            bookings: data.bookings,
+            roomBlocks: data.roomBlocks,
             loaded: true,
             loading: false,
           });
@@ -67,46 +62,41 @@ export const useData = create<DataState>()(
         }
       },
 
-      editEntry: (id, patch) =>
-        set((s) => ({
-          edits: { ...s.edits, [id]: { ...(s.edits[id] || {}), ...patch } },
-          lastRoutineUpdatedAt: Date.now(),
-        })),
+      editEntry: async (id, patch) => {
+        const response = await fetch("/api/campus-data", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action: "routine.update", id, patch }) });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || "Routine update failed");
+        set((s) => ({ baseRoutine: s.baseRoutine.map((entry) => entry.id === id ? { ...entry, ...patch } : entry), lastRoutineUpdatedAt: Date.now() }));
+      },
 
-      addBooking: (b) => {
-        const booking: Booking = { ...b, id: `b-${Date.now()}`, createdAt: Date.now() };
+      addBooking: async (b) => {
+        const booking = await createBookingRequest(b);
         set((s) => ({ bookings: [...s.bookings, booking], lastRoutineUpdatedAt: Date.now() }));
         return booking;
       },
 
-      removeBooking: (id) => set((s) => ({
-        bookings: s.bookings.filter((x) => x.id !== id),
-        lastRoutineUpdatedAt: Date.now(),
-      })),
-
-      login: (email, password) => {
-        if (email.trim().toLowerCase() === "admin@gmail.com" && password === "123456") {
-          set({ authed: true, facultyEmail: email });
-          return true;
-        }
-        return false;
+      removeBooking: async (id) => {
+        const response = await fetch("/api/campus-data", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action: "booking.delete", id }) });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || "Booking removal failed");
+        set((s) => ({ bookings: s.bookings.filter((x) => x.id !== id), lastRoutineUpdatedAt: Date.now() }));
       },
-      logout: () => set({ authed: false, facultyEmail: null }),
-    }),
-    {
-      name: "musy-portal",
-      partialize: (s) => ({ edits: s.edits, bookings: s.bookings, lastRoutineUpdatedAt: s.lastRoutineUpdatedAt, authed: s.authed, facultyEmail: s.facultyEmail }),
-    }
-  )
-);
+
+      login: async (email, password) => {
+        const response = await fetch("/api/auth/login", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email, password }) });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.error || "Sign in failed");
+        const { data } = result;
+        set({ authed: true, facultyEmail: data.email, role: data.role, authChecked: true });
+        return true;
+      },
+      logout: () => { void fetch("/api/auth/logout", { method: "POST" }); set({ authed: false, facultyEmail: null, role: null, authChecked: true }); },
+    }));
 
 /** Merged routine: base + edits + bookings-as-entries */
 export function useMergedRoutine(): ClassEntry[] {
-  const { baseRoutine, edits, bookings } = useData();
-  const merged: ClassEntry[] = baseRoutine.map((e) => {
-    const p = edits[e.id];
-    return p ? { ...e, ...p } : e;
-  });
+  const { baseRoutine, bookings } = useData();
+  const merged: ClassEntry[] = [...baseRoutine];
   bookings.forEach((b) => {
     merged.push({
       id: b.id,

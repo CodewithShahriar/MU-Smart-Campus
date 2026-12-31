@@ -3,7 +3,6 @@ import { useMergedRoutine } from "@/lib/data/store";
 import { DAYS, TIME_SLOTS, DEPARTMENTS, DEPT_NAME } from "@/lib/data/types";
 import { sortBatchesCseFirst, todayName, slotStartMin, currentSlot } from "@/lib/data/utils";
 import {
-  Search,
   Sparkles,
   Calendar as CalendarIcon,
   Filter,
@@ -21,24 +20,16 @@ import {
 import { cn } from "@/lib/utils";
 
 type Filters = {
-  q: string;
   department: string;
   batch: string;
   day: string;
-  faculty: string;
-  course: string;
-  room: string;
   time: string;
 };
 
 const INITIAL: Filters = {
-  q: "",
   department: "",
   batch: "",
   day: "",
-  faculty: "",
-  course: "",
-  room: "",
   time: "",
 };
 
@@ -76,9 +67,6 @@ export function RoutineExplorer({ subtitle }: { subtitle?: string }) {
     return {
       department: departments,
       batch: sortBatchesCseFirst(uniq("batch", departmentScopedRoutine)),
-      faculty: uniq("faculty", departmentScopedRoutine),
-      course: uniq("course", departmentScopedRoutine),
-      room: uniq("room", departmentScopedRoutine),
     };
   }, [routine, f.department]);
 
@@ -87,15 +75,7 @@ export function RoutineExplorer({ subtitle }: { subtitle?: string }) {
       if (f.department && r.department !== f.department) return false;
       if (f.batch && r.batch !== f.batch) return false;
       if (f.day && r.day !== f.day) return false;
-      if (f.faculty && r.faculty !== f.faculty) return false;
-      if (f.course && r.course !== f.course) return false;
-      if (f.room && r.room !== f.room) return false;
       if (f.time && r.time !== f.time) return false;
-      if (f.q) {
-        const q = f.q.toLowerCase();
-        const hay = `${r.course} ${r.faculty} ${r.room} ${r.batch} ${r.department}`.toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
       return true;
     });
 
@@ -165,68 +145,6 @@ export function RoutineExplorer({ subtitle }: { subtitle?: string }) {
         </div>
       </div>
 
-      {/* Department & Day quick pills */}
-      <div className="space-y-2.5">
-        <div className="flex flex-wrap gap-2">
-          <Pill active={!f.department} onClick={() => setFilter("department", "")} label="All Departments" />
-          {opts.department.map((d) => (
-            <Pill
-              key={d}
-              active={f.department === d}
-              onClick={() => setFilter("department", f.department === d ? "" : d)}
-              label={d}
-              title={DEPT_NAME[d] || d}
-              count={routine.filter((r) => r.department === d).length}
-            />
-          ))}
-        </div>
-
-        <div className="flex flex-wrap items-center gap-1.5">
-          <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground mr-1">
-            Day
-          </span>
-          <button
-            type="button"
-            onClick={() => setFilter("day", "")}
-            className={cn(
-              "rounded-lg px-2.5 py-1 text-xs font-medium border transition-all",
-              !f.day
-                ? "bg-primary/12 text-primary border-primary/30"
-                : "bg-card text-muted-foreground border-border hover:text-foreground hover:border-primary/30",
-            )}
-          >
-            All
-          </button>
-          {DAYS.map((d) => {
-            const isToday = d === nowDay;
-            const active = f.day === d;
-            return (
-              <button
-                key={d}
-                type="button"
-                onClick={() => setFilter("day", active ? "" : d)}
-                className={cn(
-                  "inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-medium border transition-all",
-                  active
-                    ? "bg-primary text-primary-foreground border-transparent shadow-xs"
-                    : "bg-card text-muted-foreground border-border hover:text-foreground hover:border-primary/30",
-                )}
-              >
-                {isToday && (
-                  <span
-                    className={cn(
-                      "size-1.5 rounded-full animate-pulse",
-                      active ? "bg-white" : "bg-success",
-                    )}
-                  />
-                )}
-                {d}
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
       {/* Filters */}
       <div className="rounded-2xl border-[1.5px] border-slate-200 dark:border-white/15 bg-card/95 backdrop-blur-sm p-4 sm:p-5 shadow-xs">
         <div className="flex items-center gap-2 mb-3">
@@ -243,9 +161,8 @@ export function RoutineExplorer({ subtitle }: { subtitle?: string }) {
             </button>
           )}
         </div>
-        <div className="space-y-3">
-          <SearchBox value={f.q} onChange={(v) => setFilter("q", v)} />
-          <div className="grid grid-cols-2 gap-2.5 sm:gap-3 sm:grid-cols-4 lg:grid-cols-7">
+        <div>
+          <div className="grid grid-cols-2 gap-2.5 sm:gap-3 sm:grid-cols-4">
           <Select
             label="Department"
             value={f.department}
@@ -256,15 +173,6 @@ export function RoutineExplorer({ subtitle }: { subtitle?: string }) {
           <Select label="Batch" value={f.batch} onChange={(v) => setFilter("batch", v)} options={opts.batch} />
           <Select label="Day" value={f.day} onChange={(v) => setFilter("day", v)} options={DAYS as any} />
           <Select label="Time Slot" value={f.time} onChange={(v) => setFilter("time", v)} options={TIME_SLOTS as any} />
-          <Select label="Faculty" value={f.faculty} onChange={(v) => setFilter("faculty", v)} options={opts.faculty} />
-          <Select label="Course" value={f.course} onChange={(v) => setFilter("course", v)} options={opts.course} />
-          <Select
-            label="Room"
-            value={f.room}
-            onChange={(v) => setFilter("room", v)}
-            options={opts.room}
-            className="col-span-2 sm:col-span-1"
-          />
           </div>
         </div>
         {activeChips.length > 0 && (
@@ -521,61 +429,6 @@ function PageBtn({ children, ...p }: React.ButtonHTMLAttributes<HTMLButtonElemen
     >
       {children}
     </button>
-  );
-}
-
-function Pill({
-  label,
-  active,
-  onClick,
-  count,
-  title,
-}: {
-  label: string;
-  active: boolean;
-  onClick: () => void;
-  count?: number;
-  title?: string;
-}) {
-  return (
-    <button
-      onClick={onClick}
-      title={title}
-      className={cn(
-        "rounded-full px-3.5 py-1.5 text-xs font-medium border transition-all",
-        active
-          ? "bg-gradient-primary text-primary-foreground border-transparent shadow-glow"
-          : "bg-card text-muted-foreground border-border hover:border-primary/40 hover:text-foreground"
-      )}
-    >
-      {label}
-      {count !== undefined && <span className="ml-1.5 opacity-70">{count}</span>}
-    </button>
-  );
-}
-
-function SearchBox({ value, onChange }: { value: string; onChange: (v: string) => void }) {
-  return (
-    <label className="col-span-2 md:col-span-2 relative block">
-      <span className="sr-only">Search</span>
-      <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 size-4 text-muted-foreground" />
-      <input
-        value={value}
-        onChange={(e) => onChange(e.target.value)}
-        placeholder="Search course, faculty, room, batch…"
-        className="w-full h-10 pl-10 pr-9 rounded-xl border border-slate-200 dark:border-white/15 bg-background/80 text-sm transition-colors focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
-      />
-      {value && (
-        <button
-          type="button"
-          onClick={() => onChange("")}
-          aria-label="Clear search"
-          className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-md p-1 text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
-        >
-          <X className="size-3.5" />
-        </button>
-      )}
-    </label>
   );
 }
 

@@ -1,4 +1,4 @@
-import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
+import { Link, useNavigate, useRouter, useRouterState } from "@tanstack/react-router";
 import { ReactNode, useEffect } from "react";
 import {
   LayoutDashboard,
@@ -9,6 +9,7 @@ import {
   CalendarDays,
   BarChart3,
   BookOpen,
+  KeyRound,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useData } from "@/lib/data/store";
@@ -19,9 +20,10 @@ import { StudyDoodleBg } from "@/components/ui/study-doodle-bg";
 
 const NAV = [
   { to: "/faculty", label: "Dashboard", icon: LayoutDashboard, exact: true },
-  { to: "/faculty/routine", label: "Central Routine", icon: CalendarDays },
-  { to: "/faculty/manage", label: "Manage Routine", icon: ListChecks },
-  { to: "/faculty/course-offer", label: "Course Offers", icon: BookOpen },
+  { to: "/faculty/routine", label: "Routine", icon: CalendarDays },
+  { to: "/faculty/manage", label: "Manage", icon: ListChecks },
+  { to: "/faculty/course-offer", label: "Offers", icon: BookOpen },
+  { to: "/faculty/classroom-codes", label: "Codes", icon: KeyRound },
   { to: "/faculty/book", label: "Book Room", icon: CalendarPlus },
   { to: "/faculty/analytics", label: "Analytics", icon: BarChart3 },
 ];
@@ -29,16 +31,23 @@ const NAV = [
 export function FacultyShell({ children }: { children: ReactNode }) {
   const authed = useData((s) => s.authed);
   const email = useData((s) => s.facultyEmail);
+  const role = useData((s) => s.role);
+  const authChecked = useData((s) => s.authChecked);
   const logout = useData((s) => s.logout);
   const navigate = useNavigate();
+  const router = useRouter();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const { loading, error } = useInitData();
 
   useEffect(() => {
-    if (!authed) navigate({ to: "/faculty/login" });
-  }, [authed, navigate]);
+    void Promise.all(NAV.map((item) => router.preloadRoute({ to: item.to as any }).catch(() => undefined)));
+  }, [router]);
 
-  if (!authed) return null;
+  useEffect(() => {
+    if (authChecked && (!authed || !["teacher", "admin"].includes(role || ""))) navigate({ to: "/faculty/login" });
+  }, [authChecked, authed, role, navigate]);
+
+  if (!authChecked || !authed || !["teacher", "admin"].includes(role || "")) return null;
 
   return (
     <div className="relative min-h-screen bg-background bg-mesh flex flex-col">
@@ -46,7 +55,7 @@ export function FacultyShell({ children }: { children: ReactNode }) {
       <header className="sticky top-0 z-40 pt-3 sm:pt-4">
         <div className="mx-auto w-full max-w-7xl px-3 sm:px-6 lg:px-8">
           <div className="rounded-2xl border border-slate-200/90 dark:border-white/15 bg-card shadow-sm">
-            <div className="px-3 sm:px-5 h-14 sm:h-16 flex items-center justify-between gap-3">
+            <div className="px-3 sm:px-4 h-14 sm:h-16 flex items-center justify-between gap-2 min-w-0">
           <Link to="/faculty" className="flex items-center gap-2.5 group">
             <div className="size-9 rounded-xl bg-gradient-primary flex items-center justify-center shadow-glow transition-transform duration-300 group-hover:scale-105">
               <ShieldCheck className="size-5 text-primary-foreground" />
@@ -57,7 +66,7 @@ export function FacultyShell({ children }: { children: ReactNode }) {
             </div>
           </Link>
 
-          <nav className="hidden lg:flex items-center gap-1 rounded-2xl border border-border/60 bg-card/50 p-1 backdrop-blur-md">
+          <nav className="hidden lg:flex min-w-0 items-center gap-0.5 rounded-2xl border border-border/60 bg-card/50 p-1 backdrop-blur-md">
             {NAV.map((n) => {
               const active = n.exact ? pathname === n.to : pathname.startsWith(n.to);
               return (
@@ -65,7 +74,7 @@ export function FacultyShell({ children }: { children: ReactNode }) {
                   key={n.to}
                   to={n.to}
                   className={cn(
-                    "px-3 py-1.5 rounded-xl text-sm font-medium transition-all duration-200 flex items-center gap-1.5",
+                    "whitespace-nowrap px-2 py-1.5 rounded-xl text-xs font-medium transition-all duration-200 flex items-center gap-1",
                     active
                       ? "bg-gradient-primary text-primary-foreground shadow-glow"
                       : "text-muted-foreground hover:text-foreground hover:bg-muted/70",
@@ -79,7 +88,7 @@ export function FacultyShell({ children }: { children: ReactNode }) {
           </nav>
 
           <div className="flex items-center gap-2">
-            <span className="hidden xl:inline rounded-full border border-border/70 bg-card/60 px-2.5 py-1 text-xs text-muted-foreground">
+              <span className="hidden 2xl:inline rounded-full border border-border/70 bg-card/60 px-2.5 py-1 text-xs text-muted-foreground">
               {email}
             </span>
             <ThemeToggle />
@@ -98,7 +107,7 @@ export function FacultyShell({ children }: { children: ReactNode }) {
 
         {/* mobile/tablet nav — wrapped grid with no horizontal scrollbar */}
         <div className="lg:hidden border-t border-border/60 px-2 py-1.5">
-          <div className="grid grid-cols-3 sm:grid-cols-6 gap-1">
+          <div className="grid grid-cols-4 sm:grid-cols-7 gap-1">
             {NAV.map((n) => {
               const active = n.exact ? pathname === n.to : pathname.startsWith(n.to);
               return (
@@ -106,7 +115,7 @@ export function FacultyShell({ children }: { children: ReactNode }) {
                   key={n.to}
                   to={n.to}
                   className={cn(
-                    "px-2 py-1.5 rounded-xl text-[11px] font-medium flex items-center justify-center gap-1 transition-all truncate",
+                    "px-1.5 py-1.5 rounded-xl text-[11px] font-medium flex items-center justify-center gap-1 transition-all truncate whitespace-nowrap",
                     active
                       ? "bg-gradient-primary text-primary-foreground shadow-glow"
                       : "text-muted-foreground hover:text-foreground hover:bg-muted/60",

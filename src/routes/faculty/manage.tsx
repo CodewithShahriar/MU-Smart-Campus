@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { FacultyShell } from "@/components/layout/FacultyShell";
 import { useData, useMergedRoutine } from "@/lib/data/store";
+import { findScheduleConflict } from "@/lib/data/scheduleConflicts";
 import { DAYS, TIME_SLOTS, DEPT_NAME } from "@/lib/data/types";
 import { sortBatchesCseFirst } from "@/lib/data/utils";
 import { Fragment, useEffect, useMemo, useState } from "react";
@@ -66,20 +67,18 @@ function ManagePage() {
     setEditing(r.id);
     setDraft({ ...r });
   };
-  const save = () => {
+  const save = async () => {
     if (!editing) return;
-    const sameSlot = routine.filter((entry) => entry.id !== editing && entry.day === draft.day && entry.time === draft.time);
-    const hasConflict = sameSlot.some((entry) =>
-      (draft.room?.trim() && entry.room?.trim() === draft.room.trim()) ||
-      (draft.faculty?.trim() && entry.faculty?.trim().toLowerCase() === draft.faculty.trim().toLowerCase())
-    );
+    const conflicts = findScheduleConflict({ ...draft, id: editing }, routine);
+    const hasConflict = Boolean(conflicts.room || conflicts.faculty);
     setSavedConflictIds((previous) => {
       const next = new Set(previous);
       if (hasConflict) next.add(editing);
       else next.delete(editing);
       return next;
     });
-    editEntry(editing, {
+    try {
+      await editEntry(editing, {
       course: draft.course,
       faculty: draft.faculty,
       room: draft.room,
@@ -90,36 +89,29 @@ function ManagePage() {
       section: draft.section,
     });
     toast.success("Routine updated — students see it instantly");
-    setEditing(null);
+      toast.success("Routine saved to the shared campus database");
+      setEditing(null);
+    } catch (error) {
+      toast.error(error instanceof Error ? error.message : "Routine could not be saved");
+    }
   };
 
   const activeCount = [q, dayF, deptF, batchF, sectionF, facultyF, timeF, roomF].filter(Boolean).length;
   const liveConflicts = useMemo(() => {
     if (!editing || !draft.day || !draft.time) return { room: undefined, faculty: undefined };
 
-    const sameSlot = routine.filter((entry) => entry.id !== editing && entry.day === draft.day && entry.time === draft.time);
-    const room = draft.room?.trim()
-      ? sameSlot.find((entry) => entry.room?.trim() === draft.room.trim())
-      : undefined;
-    const faculty = draft.faculty?.trim()
-      ? sameSlot.find((entry) => entry.faculty?.trim().toLowerCase() === draft.faculty.trim().toLowerCase())
-      : undefined;
-
-    return { room, faculty };
+    return findScheduleConflict({ ...draft, id: editing }, routine);
   }, [routine, editing, draft]);
 
   const conflictIds = useMemo(() => {
     const ids = new Set<string>();
-    routine.forEach((entry, index) => {
-      routine.slice(index + 1).forEach((other) => {
-        const sameSlot = entry.day === other.day && entry.time === other.time;
-        const sameRoom = Boolean(entry.room?.trim() && entry.room.trim() === other.room?.trim());
-        const sameFaculty = Boolean(entry.faculty?.trim() && entry.faculty.trim().toLowerCase() === other.faculty?.trim().toLowerCase());
-        if (sameSlot && (sameRoom || sameFaculty)) {
-          ids.add(entry.id);
-          ids.add(other.id);
-        }
-      });
+    routine.forEach((entry) => {
+      const conflict = findScheduleConflict(entry, routine);
+      if (conflict.room || conflict.faculty) {
+        ids.add(entry.id);
+        if (conflict.room) ids.add(conflict.room.id);
+        if (conflict.faculty) ids.add(conflict.faculty.id);
+      }
     });
     return ids;
   }, [routine]);
@@ -165,7 +157,7 @@ function ManagePage() {
     }
   }, [activeSavedConflictDetails]);
 
-  useEffect(() => () => toast.dismiss("routine-conflicts"), []);
+  useEffect(() => () => { toast.dismiss("routine-conflicts"); }, []);
 
   const clearAll = () => {
     setQ(""); setDayF(""); setDeptF(""); setBatchF(""); setSectionF(""); setFacultyF(""); setTimeF(""); setRoomF("");

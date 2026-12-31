@@ -4,6 +4,7 @@ import { sortBatchesCseFirst } from "@/lib/data/utils";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Plus, Trash2 } from "lucide-react";
+import { toast } from "sonner";
 
 type CourseRow = Pick<CO, "code" | "title" | "credits">;
 type CourseGroup = { batch: string; semester: string; section: string };
@@ -20,14 +21,7 @@ export function CourseOffer({ isFaculty = false }: { isFaculty?: boolean }) {
   const [groupForm, setGroupForm] = useState<CourseGroup>({ batch: "", semester: "", section: "" });
   const [courseRows, setCourseRows] = useState<CourseRow[]>([emptyCourseRow()]);
 
-  const visibleOffers = useMemo(
-    () =>
-      offers.filter((offer) => {
-        const batchNumber = Number.parseInt(offer.batch?.trim() || "", 10);
-        return !Number.isInteger(batchNumber) || batchNumber < 33 || batchNumber > 36;
-      }),
-    [offers],
-  );
+  const visibleOffers = offers;
 
   const batches = useMemo(() => {
     const values = new Set<string>();
@@ -110,20 +104,25 @@ export function CourseOffer({ isFaculty = false }: { isFaculty?: boolean }) {
     setIsAddingList(true);
   }
 
-  function saveCourseList() {
-    const validCourses = courseRows.filter((course) => course.code.trim() || course.title.trim() || course.credits.trim());
+  async function saveCourseList() {
+    const validCourses = courseRows.filter((course) => course.code.trim() || course.title.trim() || (course.credits || "").trim());
     if (
       !groupForm.batch.trim() ||
       !groupForm.semester.trim() ||
       validCourses.length === 0 ||
-      validCourses.some((course) => !course.code.trim() || !course.title.trim() || !course.credits.trim())
+      validCourses.some((course) => !course.code.trim() || !course.title.trim() || !(course.credits || "").trim())
     )
       return;
-    replaceOfferGroup(groupForm, validCourses);
-    setSelectedBatch(groupForm.batch.trim());
-    setSelectedSemester(groupForm.semester.trim());
-    setSelectedSection(groupForm.section.trim() || "All Sections");
-    setIsAddingList(false);
+    try {
+      await replaceOfferGroup(groupForm, validCourses);
+      setSelectedBatch(groupForm.batch.trim());
+      setSelectedSemester(groupForm.semester.trim());
+      setSelectedSection(groupForm.section.trim() || "All Sections");
+      setIsAddingList(false);
+      toast.success("Course offers saved");
+    } catch (error) {
+      toast.error(error instanceof Error ? error.message : "Course offers could not be saved");
+    }
   }
 
   function removeCourseList(group: Pick<CO, "batch" | "section" | "semester">) {
@@ -135,7 +134,7 @@ export function CourseOffer({ isFaculty = false }: { isFaculty?: boolean }) {
       .filter(Boolean)
       .join(", ");
     if (window.confirm(`Remove the course offer for ${label || "this group"}?`)) {
-      removeOfferGroup(group);
+      void removeOfferGroup(group).catch((error) => toast.error(error instanceof Error ? error.message : "Course offer group could not be removed"));
     }
   }
 

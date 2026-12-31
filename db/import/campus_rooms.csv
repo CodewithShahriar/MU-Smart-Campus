@@ -1,0 +1,36 @@
+room_number,room_type,capacity,primary_department
+205,Large Classroom (60+),~60,All depts
+401,Large Classroom (60+),~60,All depts
+402,Large Classroom (60+),~60,All depts
+404,Large Classroom (60+),~60,All depts
+408,Large Classroom (60+),~60,All depts
+409,Large Classroom (60+),~60,All depts
+501,Large Classroom (60+),~60,All depts
+502,Large Classroom (60+),~60,All depts
+503,Large Classroom (60+),~60,All depts
+505,Large Classroom (60+),~60,All depts
+506,Large Classroom (60+),~60,All depts
+507,Large Classroom (60+),~60,All depts
+508,Large Classroom (60+),~60,All depts
+E-2,Large Classroom (60+),~60,All depts
+E-3,Large Classroom (60+),~60,All depts
+E-4,Large Classroom (60+),~60,All depts
+E-5,Large Classroom (60+),~60,All depts
+GL-1,Gallery Room (80–140),80–140,Shared (large sections)
+GL-2,Gallery Room (80–140),80–140,Shared (large sections)
+509,80-capacity Room,~80,Shared
+203,Small Room (30–35),30–35,"EEE, ECO, small sections"
+305,Small Room (30–35),30–35,"EEE, ECO, small sections"
+306,Small Room (30–35),30–35,"EEE, ECO, small sections"
+403,Small Room (30–35),30–35,"EEE, ECO, small sections"
+504,Small Room (30–35),30–35,"EEE, ECO, small sections"
+E-1,Small Room (40–45),40–45,"EEE, ENG, small sections"
+E-6,Small Room (40–45),40–45,"EEE, ENG, small sections"
+309,CSE Computer Lab (large),Lab,CSE
+310,CSE Computer Lab (large),Lab,CSE
+311,CSE Computer Lab (large),Lab,CSE
+405,CSE Computer Lab (large),Lab,CSE
+307,CSE Computer Lab (small),Lab,CSE
+301,SWE Computer Lab,Lab,SWE
+109,EEE Circuit Lab (large),Lab,EEE
+108,EEE Circuit Lab (small),Lab,EEE

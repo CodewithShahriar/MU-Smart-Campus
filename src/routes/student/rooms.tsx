@@ -4,7 +4,7 @@ import { useData, useMergedRoutine } from "@/lib/data/store";
 import { DAYS, TIME_SLOTS } from "@/lib/data/types";
 import { todayName, currentSlot } from "@/lib/data/utils";
 import { useMemo, useState } from "react";
-import { DoorOpen, MapPin, Users, Search, CheckCircle2, XCircle, Clock, CalendarDays } from "lucide-react";
+import { DoorOpen, MapPin, Users, Search, CheckCircle2, XCircle, Clock, CalendarDays, Ban } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { AnimatedNumber, SpotlightCard } from "@/components/ui/motion";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/student/rooms")({
   component: RoomsPage,
 });
 
-type Status = "available" | "occupied" | "booked";
+type Status = "available" | "occupied" | "booked" | "blocked";
 type RoomCategory = "classroom" | "lab" | "extension";
 
 const FLOOR_OPTIONS = [
@@ -50,6 +50,7 @@ function getRoomFloor(roomNumber: string): string {
 function RoomsPage() {
   const rooms = useData((s) => s.rooms);
   const bookings = useData((s) => s.bookings);
+  const roomBlocks = useData((s) => s.roomBlocks);
   const routine = useMergedRoutine();
   const nowSlot = currentSlot(TIME_SLOTS);
   const today = todayName();
@@ -76,8 +77,13 @@ function RoomsPage() {
         map.set(b.room, { status: "booked", classData: b });
       }
     });
+    roomBlocks.forEach((block) => {
+      if (block.day && block.day !== day) return;
+      if (block.timeSlot && block.timeSlot !== slot) return;
+      map.set(block.roomNumber, { status: "blocked", classData: block });
+    });
     return map;
-  }, [rooms, routine, bookings, day, slot]);
+  }, [rooms, routine, bookings, roomBlocks, day, slot]);
 
   const enriched = useMemo(() => {
     const seen = new Set<string>();
@@ -119,6 +125,7 @@ function RoomsPage() {
       available: enriched.filter((r) => r.status === "available").length,
       occupied: enriched.filter((r) => r.status === "occupied").length,
       booked: enriched.filter((r) => r.status === "booked").length,
+      blocked: enriched.filter((r) => r.status === "blocked").length,
     }),
     [enriched],
   );
@@ -128,13 +135,15 @@ function RoomsPage() {
     return TIME_SLOTS.map((t) => {
       const booking = bookings.find((b) => b.day === day && b.time === t && b.room === selectedRoom.number);
       const cls = routine.find((r) => r.day === day && r.time === t && r.room === selectedRoom.number && !r.isBooking);
+      const block = roomBlocks.find((item) => item.roomNumber === selectedRoom.number && (!item.day || item.day === day) && (!item.timeSlot || item.timeSlot === t));
       return {
         time: t,
-        status: booking ? "booked" : cls ? "occupied" : "available",
-        detail: booking || cls,
+        status: block ? "blocked" : booking ? "booked" : cls ? "occupied" : "available",
+        detail: block?.reason || (booking ? `Reserved: ${booking.course}` : cls?.course || ""),
+        secondary: block ? "Blocked by admin" : booking?.faculty || (cls ? `${cls.faculty || "TBA"}${cls.batch ? ` · ${cls.batch}` : ""}` : ""),
       };
     });
-  }, [selectedRoom, bookings, routine, day]);
+  }, [selectedRoom, bookings, roomBlocks, routine, day]);
 
   return (
     <StudentShell>
@@ -149,11 +158,12 @@ function RoomsPage() {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-3 sm:gap-4">
           <MetricCard label="Total Rooms" value={counts.total} tone="muted" />
           <MetricCard label="Available" value={counts.available} tone="success" />
           <MetricCard label="Occupied" value={counts.occupied} tone="destructive" />
           <MetricCard label="Booked" value={counts.booked} tone="warning" />
+          <MetricCard label="Unavailable" value={counts.blocked} tone="destructive" />
         </div>
 
         <div className="rounded-2xl border border-border/80 bg-card/90 backdrop-blur-sm p-3.5 sm:p-5 shadow-elegant space-y-3.5 sm:space-y-4">
@@ -228,6 +238,7 @@ function RoomsPage() {
                 ["available", `Available (${counts.available})`],
                 ["occupied", `Occupied (${counts.occupied})`],
                 ["booked", `Booked (${counts.booked})`],
+                ["blocked", `Unavailable (${counts.blocked})`],
               ] as const
             ).map(([k, label]) => (
               <button
@@ -280,6 +291,7 @@ function RoomsPage() {
                   item.status === "available" && "border-success/30 bg-success/5",
                   item.status === "occupied" && "border-destructive/30 bg-destructive/5",
                   item.status === "booked" && "border-warning/40 bg-warning/10",
+                  item.status === "blocked" && "border-destructive/30 bg-destructive/5",
                 )}
               >
                 <div className="flex items-center gap-2 font-mono font-medium">
@@ -289,13 +301,12 @@ function RoomsPage() {
                 <div className="text-right truncate max-w-[55%]">
                   {item.status === "available" ? (
                     <span className="font-semibold text-success">Available</span>
+                  ) : item.status === "blocked" ? (
+                    <div><div className="font-semibold text-destructive">Unavailable: {item.detail || "Blocked by admin"}</div></div>
                   ) : (
                     <div>
-                      <div className="font-semibold text-foreground truncate">{item.detail?.course}</div>
-                      <div className="text-[11px] text-muted-foreground truncate">
-                        {item.detail?.faculty || "TBA"}{" "}
-                        {item.detail && "batch" in item.detail && item.detail.batch ? `· ${item.detail.batch}` : ""}
-                      </div>
+                      <div className="font-semibold text-foreground truncate">{item.detail}</div>
+                      <div className="text-[11px] text-muted-foreground truncate">{item.secondary || "TBA"}</div>
                     </div>
                   )}
                 </div>
@@ -357,6 +368,13 @@ function RoomCard({ room, index, onSelect }: { room: any; index: number; onSelec
       label: "Booked",
       Icon: Clock,
     },
+    blocked: {
+      ring: "border-destructive/50 hover:border-destructive",
+      bg: "bg-destructive/15",
+      text: "text-destructive",
+      label: "Unavailable",
+      Icon: Ban,
+    },
   }[status];
   const S = styles.Icon;
 
@@ -406,6 +424,11 @@ function RoomCard({ room, index, onSelect }: { room: any; index: number; onSelec
           <div className="pt-2 mt-2 border-t border-border/60 text-[11px]">
             <div className="font-medium text-foreground truncate">Reserved: {room.classData.course}</div>
             <div className="text-muted-foreground truncate">by {room.classData.faculty}</div>
+          </div>
+        )}
+        {room.classData && status === "blocked" && (
+          <div className="pt-2 mt-2 border-t border-border/60 text-[11px] text-destructive">
+            {room.classData.reason || "Blocked by admin"}
           </div>
         )}
       </div>

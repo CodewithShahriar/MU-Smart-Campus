@@ -5,6 +5,7 @@ import {
   ShieldCheck,
   ArrowRight,
   DoorOpen,
+  Settings2,
 } from "lucide-react";
 import { SpotlightCard } from "@/components/ui/motion";
 import { ThemeToggle } from "@/components/ui/theme-toggle";
@@ -99,6 +100,14 @@ function Landing() {
               Autumn Term 2026
             </div>
             <ThemeToggle />
+            <Link
+              to="/admin"
+              aria-label="Admin control panel"
+              title="Admin"
+              className="inline-flex h-9 items-center justify-center gap-1.5 rounded-full border border-border/70 bg-card/70 px-3 text-xs font-semibold text-muted-foreground shadow-xs backdrop-blur-md transition-colors hover:border-primary/40 hover:bg-primary/5 hover:text-primary sm:h-10"
+            >
+              <Settings2 className="size-4" /> Admin
+            </Link>
           </div>
         </header>
 
