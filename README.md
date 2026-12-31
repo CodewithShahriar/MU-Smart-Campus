@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="public/brand-logo.png" alt="MU Smart Campus logo" width="88" />
-
 # MU Smart Campus
 
 **A shared schedule, classroom availability, and course information portal for Metropolitan University, Sylhet**
