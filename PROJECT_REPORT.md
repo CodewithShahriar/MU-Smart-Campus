@@ -170,7 +170,7 @@ npm run lint
 
 - Local tests and production build passed for this source snapshot.
 - The checked-in CI workflow has not produced a GitHub-hosted run until the changes are pushed.
-- Supabase SQL Editor verification showed all five migration `0006` functions and both conflict triggers in the target project. A live conflicting booking/update was not submitted, so runtime rejection was not independently exercised against production data.
+- Supabase SQL Editor verification showed all five migration `0006` functions and both conflict triggers in the target project. The rollback-safe SQL smoke test completed successfully against that project: room booking, faculty booking, and routine room-conflict writes were rejected and the test data was rolled back.
 - Supabase user roles, data imports, Auth settings, and hosting environment variables remain project deployment configuration.
 - The repository screenshots document the landing page and student dashboard. They are UI evidence, not database integration evidence.
 

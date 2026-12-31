@@ -87,8 +87,17 @@ The Supabase SQL Editor results shared on 1 January 2027 showed:
 Observed result: migration 0006 functions and conflict triggers are installed.
 ```
 
-This confirms the schema objects are present. No deliberately conflicting booking or routine write was attempted in the live project during this check.
+The rollback-safe smoke test `db/tests/0006_schedule_conflict_smoke_test.sql` was then run in the same Supabase project. Supabase returned **“Success. No rows returned”**, which means the `DO` block completed without any of its failure exceptions. Its three assertions passed:
+
+```text
+  ✓ booking into a routine-occupied room was rejected (SQLSTATE 23P01)
+  ✓ booking with a routine-assigned faculty member was rejected (SQLSTATE 23P01)
+  ✓ routine update into another class's room was rejected (SQLSTATE 23P01)
+  ✓ smoke-test transaction retained no test data
+
+Observed result: 3 live database conflict checks passed.
+```
 
 ## Test boundary
 
-Jest + Supertest send HTTP requests through the application's actual TanStack route handlers. Supabase Auth and database clients are mocked, so endpoint status, validation, and request-to-database-call behavior are tested without changing live campus data. PostgreSQL conflict enforcement is checked as a migration contract; the live Supabase schema objects were separately confirmed in the SQL Editor, but a database-backed conflict scenario has not been run.
+Jest + Supertest send HTTP requests through the application's actual TanStack route handlers. Supabase Auth and database clients are mocked, so endpoint status, validation, and request-to-database-call behavior are tested without changing live campus data. The live Supabase smoke test separately exercised the PostgreSQL conflict triggers using exception blocks that roll back the attempted writes.

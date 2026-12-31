@@ -205,7 +205,7 @@ The automated suite currently covers:
 - Presence of PostgreSQL conflict triggers, transaction locks, conflict SQLSTATE, and audited booking RPCs in migration `0006`.
 - HTTP integration requests through the actual TanStack API route handlers for campus data, admin, classroom codes, auth, and public routine/room endpoints. Supabase clients are mocked in these tests.
 
-Latest local verification for this repository snapshot: `npm test` — 10 unit tests and 26 Jest + Supertest endpoint tests passed; `npm run build` — production build completed successfully. See [TEST_RESULTS.md](TEST_RESULTS.md) for the full check-mark summary. The target Supabase SQL Editor was also checked: migration 0006's five functions and both conflict triggers are present. A live conflicting booking was not submitted as part of verification.
+Latest verification: `npm test` — 10 unit tests and 26 Jest + Supertest endpoint tests passed; `npm run build` — production build completed successfully. The target Supabase SQL Editor shows migration 0006's five functions and both conflict triggers. The rollback-safe live smoke test also completed successfully, confirming room booking conflicts, faculty booking conflicts, and routine room-conflict updates are rejected without retaining test data. See [TEST_RESULTS.md](TEST_RESULTS.md) for the results.
 
 ## Project structure
 
