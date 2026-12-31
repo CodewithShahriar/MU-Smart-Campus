@@ -21,6 +21,41 @@ MU Smart Campus brings the university routine, room status, bookings, course off
 
 Shared campus records are stored in Supabase. PostgreSQL triggers reject routine and booking writes that reuse a room or assigned faculty member in the same day and time slot. Routine edits, booking creation/deletion, and admin routine replacement write before/after records to `academic_audit_log`.
 
+## Five project tasks
+
+All five prioritized tasks are implemented. The sections below describe the work and where developers can inspect its implementation or verification evidence.
+
+### 1. Move routine, bookings, and course offers to shared server-side storage — Complete
+
+- Routine entries, room bookings, and course offers use Supabase Postgres tables: `routine_entries`, `room_bookings`, and `course_offers`.
+- The browser reads shared records through `GET /api/campus-data`; faculty edits and booking changes use protected `POST /api/campus-data` actions.
+- Successful writes update the shared database, so another device can load the same current values. Bundled CSV data is used for public routine/room fallback and initial imports, not as the shared edit store.
+
+### 2. Add real sign-in and server-checked roles — Complete
+
+- Supabase Auth handles email/password sign-in; `public.app_user_roles` assigns `student`, `teacher`, or `admin` to an Auth user UUID.
+- The student portal is public read access. Faculty features require a `teacher` or `admin` account, and the admin workspace requires `admin`.
+- API routes check the current Auth session and role on the server before writes. The Supabase secret key stays server-side.
+
+### 3. Reject schedule conflicts on the server — Complete
+
+- PostgreSQL triggers compare normalized day/time, room, and assigned faculty values across published routine entries and room bookings.
+- A room or faculty clash raises SQLSTATE `23P01`; the API returns HTTP `409 Conflict`. Transaction-scoped advisory locks serialize writes for the same time slot to close the simultaneous-request race.
+- The rollback-safe live Supabase smoke test passed room booking, faculty booking, and routine update conflict checks. It retained no test rows.
+
+### 4. Record audit history for schedule changes — Complete
+
+- `academic_audit_log` records actor type and ID, action, entity, entity ID, timestamp, and JSON before/after values.
+- Audited database operations cover routine edits, booking creation/deletion, and admin department routine replacement/reset/restore. Admin data imports also keep restore snapshots in `admin_import_history` for undo.
+- Admins can inspect recent routine and booking audit events in the admin workspace.
+
+### 5. Add automated verification, CI, final evidence, and schema documentation — Complete
+
+- `npm test` runs 10 Node.js unit tests plus 26 Jest + Supertest API route tests (36 passed): conflict behavior, CSV parsing, booking flow, API validation, authentication/role checks, admin operations, and public data endpoints.
+- GitHub Actions runs `npm ci`, `npm test`, and `npm run build` for pushes and pull requests to `main`.
+- The project report and [test results](TEST_RESULTS.md) include project details, repository screenshots, local test/build output, and the observed live Supabase conflict checks.
+- The separate [Database Schema Guide](docs/DATABASE_SCHEMA.md) documents table fields and types, keys/relationships, constraints, indexes, RLS policies, functions/triggers, write flows, and migration order for other developers.
+
 ## Screenshots
 
 ### Landing portal
