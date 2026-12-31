@@ -69,6 +69,26 @@ Result: successful
 
 `.github/workflows/ci.yml` runs `npm ci`, `npm test`, and `npm run build` on pushes and pull requests to `main`. The workflow uses Node.js 24. These results were observed locally; they do not claim a hosted GitHub Actions run or a live Supabase database test.
 
+## Manual Supabase schema verification
+
+The Supabase SQL Editor results shared on 1 January 2027 showed:
+
+```text
+  ✓ public.room_bookings exists
+  ✓ public.academic_audit_log exists
+  ✓ admin_replace_routine_department_audited exists
+  ✓ create_room_booking_audited exists
+  ✓ delete_room_booking_audited exists
+  ✓ enforce_schedule_no_conflicts exists
+  ✓ update_routine_entry_audited exists
+  ✓ routine_entries_no_schedule_conflict trigger exists
+  ✓ room_bookings_no_schedule_conflict trigger exists
+
+Observed result: migration 0006 functions and conflict triggers are installed.
+```
+
+This confirms the schema objects are present. No deliberately conflicting booking or routine write was attempted in the live project during this check.
+
 ## Test boundary
 
-Jest + Supertest send HTTP requests through the application's actual TanStack route handlers. Supabase Auth and database clients are mocked, so endpoint status, validation, and request-to-database-call behavior are tested without changing live campus data. PostgreSQL conflict enforcement is additionally checked as a migration contract; apply migration `0006` and run a database-backed integration test to verify it against the target Supabase project.
+Jest + Supertest send HTTP requests through the application's actual TanStack route handlers. Supabase Auth and database clients are mocked, so endpoint status, validation, and request-to-database-call behavior are tested without changing live campus data. PostgreSQL conflict enforcement is checked as a migration contract; the live Supabase schema objects were separately confirmed in the SQL Editor, but a database-backed conflict scenario has not been run.

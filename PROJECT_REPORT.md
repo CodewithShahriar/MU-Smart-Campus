@@ -170,7 +170,7 @@ npm run lint
 
 - Local tests and production build passed for this source snapshot.
 - The checked-in CI workflow has not produced a GitHub-hosted run until the changes are pushed.
-- Server conflict and audit behavior requires migration `0006` to be applied to the target Supabase project. The local SQL contract test does not prove that a remote database has the migration.
+- Supabase SQL Editor verification showed all five migration `0006` functions and both conflict triggers in the target project. A live conflicting booking/update was not submitted, so runtime rejection was not independently exercised against production data.
 - Supabase user roles, data imports, Auth settings, and hosting environment variables remain project deployment configuration.
 - The repository screenshots document the landing page and student dashboard. They are UI evidence, not database integration evidence.
 
