@@ -273,5 +273,6 @@ tests/               Node.js automated tests
 Apply all database migrations and import the campus datasets before deployment. Add the public Supabase URL/publishable key and server secret key to the hosting environment. Assign at least one Auth account the `admin` role before using `/admin`. Keep the secret key server-only and review Supabase Auth, backup, and access settings before using the portal for official campus operations.
 
 <div align="center">
-  <sub>Developed by <a href="https://github.com/CodewithShahriar">Code with Shahriar</a></sub>
+  <strong>MU Smart Campus</strong><br />
+  <sub>Metropolitan University, Sylhet</sub>
 </div>
