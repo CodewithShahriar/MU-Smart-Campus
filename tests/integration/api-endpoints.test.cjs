@@ -191,6 +191,21 @@ describe("admin endpoints", () => {
     expect(response.body.data[0].dataset).toBe("routine");
   });
 
+  test("POST /api/admin restores a routine snapshot through the audited RPC", async () => {
+    currentUser = { id: "admin-id", email: "admin@example.edu" };
+    currentRole = "admin";
+    rowsByTable.admin_import_history = [{
+      id: 3, dataset: "routine", scope: "CSE", snapshot: [],
+      created_at: "2027-01-01T09:00:00.000Z", undone_at: null,
+    }];
+    rpcResponse = { data: 0, error: null };
+    const response = await api.post("/api/admin").send({ action: "history.undo", id: "3" }).expect(200);
+    expect(response.body.data).toMatchObject({ restored: true, dataset: "routine", scope: "CSE" });
+    expect(db.rpc).toHaveBeenCalledWith("admin_replace_routine_department_audited", expect.objectContaining({
+      p_department: "CSE", p_entries: [], p_actor_id: "admin@example.edu", p_actor_type: "admin",
+    }));
+  });
+
   test("POST /api/admin imports a department routine", async () => {
     currentUser = { id: "admin-id", email: "admin@example.edu" };
     currentRole = "admin";

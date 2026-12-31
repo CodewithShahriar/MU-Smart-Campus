@@ -142,8 +142,8 @@ The automated test suite runs with `npm test`. Node.js tests cover course-offer 
 | CSV parsing | Header CSV, quoted comma field, supplied free-text offer layout, empty input |
 | Booking flow | POST action/payload, successful saved record, server 409 error, malformed success response |
 | Unit tests | `npm test`: 10 passed |
-| API route integration | Jest + Supertest: 26 passed across campus data, admin, classroom-code, auth, and public data routes |
-| Local verification | Combined test result: 36 passed; `npm run build`: successful production build |
+| API route integration | Jest + Supertest: 27 passed across campus data, admin (including audited routine restore), classroom-code, auth, and public data routes |
+| Local verification | Combined test result: 37 passed; `npm run build`: successful production build |
 
 GitHub Actions workflow `.github/workflows/ci.yml` runs `npm ci`, `npm test`, and `npm run build` for pushes and pull requests targeting `main`. The CI badge in README links to the workflow result. The complete check-mark output is in [TEST_RESULTS.md](TEST_RESULTS.md). Migration contract tests check the migration source; Jest + Supertest tests mock Supabase and do not connect to a live database.
 

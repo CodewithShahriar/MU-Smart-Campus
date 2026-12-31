@@ -84,7 +84,7 @@ All five prioritized tasks are implemented. The sections below describe the work
 
 ### 5. Add automated verification, CI, final evidence, and schema documentation — Complete
 
-- `npm test` runs 10 Node.js unit tests plus 26 Jest + Supertest API route tests (36 passed): conflict behavior, CSV parsing, booking flow, API validation, authentication/role checks, admin operations, and public data endpoints.
+- `npm test` runs 10 Node.js unit tests plus 27 Jest + Supertest API route tests (37 passed): conflict behavior, CSV parsing, booking flow, API validation, authentication/role checks, admin operations including audited routine restore, and public data endpoints.
 - GitHub Actions runs `npm ci`, `npm test`, and `npm run build` for pushes and pull requests to `main`.
 - The project report and [test results](TEST_RESULTS.md) include project details, repository screenshots, local test/build output, and the observed live Supabase conflict checks.
 - The separate [Database Schema Guide](docs/DATABASE_SCHEMA.md) documents table fields and types, keys/relationships, constraints, indexes, RLS policies, functions/triggers, write flows, and migration order for other developers.
@@ -151,7 +151,8 @@ The API covers authentication, campus data, routine edits, room bookings, admin 
 | Guide | Contents |
 | --- | --- |
 | [Database schema](docs/DATABASE_SCHEMA.md) | Detailed fields, relationships, constraints, RLS, functions, and indexes |
-| [API endpoints](#api-endpoints) | HTTP routes, methods, and supported operations |
+| [API endpoints](#api-endpoints) | Quick route and method list |
+| [Detailed API reference](docs/API_REFERENCE.md) | Request bodies, response shapes, access rules, actions, and errors |
 | [Supabase setup](#configure-supabase) | Environment keys, migrations, data import, and user roles |
 | [Testing methodology and results](TEST_RESULTS.md) | Automated coverage, live conflict smoke test, and observed results |
 
@@ -249,7 +250,7 @@ The automated suite currently covers:
 - Presence of PostgreSQL conflict triggers, transaction locks, conflict SQLSTATE, and audited booking RPCs in migration `0006`.
 - HTTP integration requests through the actual TanStack API route handlers for campus data, admin, classroom codes, auth, and public routine/room endpoints. Supabase clients are mocked in these tests.
 
-Latest verification: `npm test` — 10 unit tests and 26 Jest + Supertest endpoint tests passed; `npm run build` — production build completed successfully. The target Supabase SQL Editor shows migration 0006's five functions and both conflict triggers. The rollback-safe live smoke test also completed successfully, confirming room booking conflicts, faculty booking conflicts, and routine room-conflict updates are rejected without retaining test data. See [TEST_RESULTS.md](TEST_RESULTS.md) for the results.
+Latest verification: `npm test` — 10 unit tests and 27 Jest + Supertest endpoint tests passed; `npm run build` — production build completed successfully. The target Supabase SQL Editor shows migration 0006's five functions and both conflict triggers. The rollback-safe live smoke test also completed successfully, confirming room booking conflicts, faculty booking conflicts, and routine room-conflict updates are rejected without retaining test data. See [TEST_RESULTS.md](TEST_RESULTS.md) for the results.
 
 ## Project structure
 

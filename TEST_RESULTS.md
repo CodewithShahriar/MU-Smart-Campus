@@ -33,6 +33,7 @@ Integration tests (Jest + Supertest)
   ✓ GET /api/admin — unauthenticated and non-admin access is rejected
   ✓ GET /api/admin — admin receives audit records
   ✓ POST /api/admin — import history list
+  ✓ POST /api/admin — routine snapshot restore calls audited RPC
   ✓ POST /api/admin — department routine import
   ✓ POST /api/admin — course-offer import
   ✓ POST /api/admin — room-block create and delete
@@ -49,10 +50,10 @@ Integration tests (Jest + Supertest)
   ✓ GET /api/public/routine — returns filtered bundled CSV data
   ✓ GET /api/public/rooms — returns bundled CSV data
 
-Integration test result: 26 passed, 26 total
+Integration test result: 27 passed, 27 total
 Test Suites: 1 passed, 1 total
 
-Combined result: 36 passed, 36 total
+Combined result: 37 passed, 37 total
 ```
 
 ## Production build

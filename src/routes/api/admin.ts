@@ -48,8 +48,10 @@ async function saveSnapshot(db: ReturnType<typeof getSupabaseAdminClient>, datas
   return data.id as number;
 }
 
-async function replaceRows(db: ReturnType<typeof getSupabaseAdminClient>, dataset: "routine" | "offers" | "classroom", scope: string, rows: unknown[]) {
-  if (dataset === "routine") return db.rpc("admin_replace_routine_department", { p_department: scope, p_entries: rows });
+async function replaceRows(db: ReturnType<typeof getSupabaseAdminClient>, dataset: "routine" | "offers" | "classroom", scope: string, rows: unknown[], actorId: string) {
+  if (dataset === "routine") return db.rpc("admin_replace_routine_department_audited", {
+    p_department: scope, p_entries: rows, p_actor_id: actorId, p_actor_type: "admin",
+  });
   if (dataset === "offers") return replaceCourseOfferRows(rows as Record<string, unknown>[]);
   return db.rpc("admin_replace_classroom_codes", { p_entries: rows });
 }
@@ -96,8 +98,11 @@ export const Route = createFileRoute("/api/admin")({
             const dataset = item.dataset as "routine" | "offers" | "classroom";
             const current = await readRows(db, dataset, item.scope);
             await saveSnapshot(db, dataset, item.scope, current, auth.user.id);
-            const restored = await replaceRows(db, dataset, item.scope, item.snapshot as unknown[]);
-            if (restored.error) return Response.json({ error: restored.error.message }, { status: 400 });
+            const restored = await replaceRows(db, dataset, item.scope, item.snapshot as unknown[], auth.user.email || auth.user.id);
+            if (restored.error) {
+              const status = "code" in restored.error && restored.error.code === "23P01" ? 409 : 400;
+              return Response.json({ error: restored.error.message }, { status });
+            }
             const { error: markError } = await db.from("admin_import_history").update({ undone_at: new Date().toISOString() }).eq("id", item.id);
             if (markError) return Response.json({ error: markError.message }, { status: 400 });
             return Response.json({ data: { restored: true, dataset, scope: item.scope } });
