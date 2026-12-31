@@ -98,6 +98,6 @@ The rollback-safe smoke test `db/tests/0006_schedule_conflict_smoke_test.sql` wa
 Observed result: 3 live database conflict checks passed.
 ```
 
-## Test boundary
+## Test coverage
 
 Jest + Supertest send HTTP requests through the application's actual TanStack route handlers. Supabase Auth and database clients are mocked, so endpoint status, validation, and request-to-database-call behavior are tested without changing live campus data. The live Supabase smoke test separately exercised the PostgreSQL conflict triggers using exception blocks that roll back the attempted writes.
