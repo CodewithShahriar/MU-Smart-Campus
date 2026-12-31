@@ -111,6 +111,17 @@ flowchart LR
 
 The browser uses the publishable key for its Auth session. Protected writes pass through server API routes, which verify the Supabase user and role. The service key is only used by server code. PostgreSQL is the final authority for schedule conflicts, so simultaneous writes cannot bypass the checks by racing in separate browser sessions.
 
+## API and documentation
+
+The API covers authentication, campus data, routine edits, room bookings, admin operations, and classroom codes. Use these guides for the endpoint list, database structure, setup, and verification results.
+
+| Guide | Contents |
+| --- | --- |
+| [Database schema](#database-schema) | Tables, roles, schedule conflicts, and audit records |
+| [API endpoints](#api-endpoints) | HTTP routes, methods, and supported operations |
+| [Supabase setup](#configure-supabase) | Environment keys, migrations, data import, and user roles |
+| [Testing methodology and results](TEST_RESULTS.md) | Automated coverage, live conflict smoke test, and observed results |
+
 ### API endpoints
 
 | Method and path | Operations |
